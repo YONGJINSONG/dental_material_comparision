@@ -14,15 +14,14 @@ from database import DentalDatabase
 from scraper import DentalScraper
 from scraper_parallel import ParallelDentalScraper
 from bluepharm_ultra_fast import BluepharmUltraFastScraper
-from medicommall_ultra_fast import MedicommallUltraFastScraper
 from medicommall_search_improved import MedicommallSearchImprovedScraper
 from denall_price_improved import DenallPriceImprovedScraper
-from urllib.parse import quote
 
 import pandas as pd
 from datetime import datetime
 import time
 import logging
+from urllib.parse import quote
 
 class OptimizedDentalMaterialApp:
     """치과재료 가격비교 GUI"""
@@ -44,17 +43,20 @@ class OptimizedDentalMaterialApp:
         self.search_mode = tk.StringVar(value="parallel")  # parallel 또는 sequential
         self.max_workers = tk.IntVar(value=3)  # 블루팜코리아 속도 향상을 위해 증가
         
-        # 쿠키 기반 로그인 설정 (자동 로드)
-        self.cookies = self._load_cookies()
-        self.use_cookie_login = tk.BooleanVar(value=True)  # 쿠키 갱신 완료로 True로 변경
-        self.medicommall_gd5sessid = tk.StringVar(value=self.cookies.get('medicommall_gd5sessid', ''))
-        self.denall_jsessionid = tk.StringVar(value=self.cookies.get('denall_jsessionid', ''))
-        self.bluepharm_phpsessid = tk.StringVar(value=self.cookies.get('bluepharm_phpsessid', ''))
-        
-        # 덴올 자동 로그인 설정 (기본값 True로 변경)
+        # 사이트별 로그인 계정 설정
+        self.edent_username = tk.StringVar(value="")
+        self.edent_password = tk.StringVar(value="")
+        self.dvmall_username = tk.StringVar(value="")
+        self.dvmall_password = tk.StringVar(value="")
+        self.denall_username = tk.StringVar(value="")
+        self.denall_password = tk.StringVar(value="")
+        self.medicommall_username = tk.StringVar(value="")
+        self.medicommall_password = tk.StringVar(value="")
+        self.bluepharm_username = tk.StringVar(value="")
+        self.bluepharm_password = tk.StringVar(value="")
+
+        # 덴올 자동 로그인 사용 여부
         self.use_denall_auto_login = tk.BooleanVar(value=True)
-        self.denall_username = tk.StringVar(value="songynjn8")
-        self.denall_password = tk.StringVar(value="syj@767408")
         
         # 이미지 미리보기 관련 초기화
         self.image_cache = {}
@@ -66,18 +68,6 @@ class OptimizedDentalMaterialApp:
         
         # 프로그램 종료 시 정리
         self.root.protocol("WM_DELETE_WINDOW", self.on_closing)
-    
-    def _load_cookies(self):
-        """쿠키 설정 자동 로드"""
-        try:
-            import json
-            with open('cookie_settings.json', 'r', encoding='utf-8') as f:
-                cookies = json.load(f)
-                self.logger.info("쿠키 설정 자동 로드 성공")
-                return cookies
-        except Exception as e:
-            self.logger.warning(f"쿠키 설정 로드 실패: {e}")
-            return {}
     
     def setup_gui(self):
         """GUI 구성"""
@@ -150,11 +140,6 @@ class OptimizedDentalMaterialApp:
         workers_spin = ttk.Spinbox(options_frame, from_=1, to=3, width=5, 
                                  textvariable=self.max_workers)
         workers_spin.pack(side=tk.LEFT, padx=(5, 10))
-        
-        # 쿠키 기반 로그인 옵션
-        self.cookie_login_check = ttk.Checkbutton(options_frame, text="쿠키 로그인 사용", 
-                                           variable=self.use_cookie_login)
-        self.cookie_login_check.pack(side=tk.LEFT, padx=(20, 10))
         
         # 검색 버튼
         self.search_btn = ttk.Button(options_frame, text="검색 시작", command=self.start_search)
@@ -237,175 +222,41 @@ class OptimizedDentalMaterialApp:
         self.search_tree.bind('<<TreeviewSelect>>', self.on_search_item_select)
     
     def setup_login_tab(self):
-        """로그인 설정 탭 (새로 추가)"""
-        # 메인 프레임
+        """로그인 설정 탭"""
         main_frame = ttk.Frame(self.login_frame)
         main_frame.pack(fill=tk.BOTH, expand=True, padx=10, pady=10)
-        
-        # 설명 라벨
-        info_text = """
-쿠키 기반 로그인 설정
 
-이 기능을 사용하면 수동으로 로그인한 후 브라우저에서 쿠키값을 복사하여
-자동 로그인 우회를 할 수 있습니다.
+        info_label = ttk.Label(
+            main_frame,
+            text="사이트별 로그인 아이디/비밀번호만 입력하세요.",
+            justify=tk.LEFT,
+            font=("Consolas", 10),
+        )
+        info_label.pack(pady=(0, 10), anchor='w')
 
-사용 방법:
-1. 브라우저에서 해당 사이트에 수동으로 로그인
-2. 개발자 도구(F12) → Application/Storage → Cookies에서 쿠키값 복사
-3. 아래 입력란에 쿠키값 입력
-4. 검색 시 "쿠키 로그인 사용" 체크박스 선택
-        """
-        
-        info_label = ttk.Label(main_frame, text=info_text, justify=tk.LEFT, font=("Consolas", 9))
-        info_label.pack(pady=10)
-        
-        # 쿠키 입력 프레임
-        cookie_frame = ttk.LabelFrame(main_frame, text="쿠키 설정")
-        cookie_frame.pack(fill=tk.X, padx=10, pady=10)
-        
-        # 메디컴몰 GD5SESSID
-        medicommall_frame = ttk.Frame(cookie_frame)
-        medicommall_frame.pack(fill=tk.X, padx=10, pady=5)
-        
-        ttk.Label(medicommall_frame, text="메디컴몰 GD5SESSID:").pack(side=tk.LEFT)
-        medicommall_entry = ttk.Entry(medicommall_frame, textvariable=self.medicommall_gd5sessid, width=60)
-        medicommall_entry.pack(side=tk.LEFT, padx=(10, 5))
-        
-        self.medicommall_status = ttk.Label(medicommall_frame, text="✅ 쿠키 로그인 지원", foreground="green")
-        self.medicommall_status.pack(side=tk.LEFT, padx=5)
-        
-        # 메디컴몰 쿠키 적용 버튼
-        medicommall_apply_btn = ttk.Button(medicommall_frame, text="쿠키 적용", 
-                                         command=lambda: self.apply_medicommall_cookie())
-        medicommall_apply_btn.pack(side=tk.LEFT, padx=5)
-        
-        # 덴올 JSESSIONID
-        denall_frame = ttk.Frame(cookie_frame)
-        denall_frame.pack(fill=tk.X, padx=10, pady=5)
-        
-        ttk.Label(denall_frame, text="덴올 JSESSIONID:").pack(side=tk.LEFT)
-        denall_entry = ttk.Entry(denall_frame, textvariable=self.denall_jsessionid, width=60)
-        denall_entry.pack(side=tk.LEFT, padx=(10, 5))
-        
-        denall_status = ttk.Label(denall_frame, text="🔄 AJAX 검색 가능", foreground="blue")
-        denall_status.pack(side=tk.LEFT, padx=5)
-        
-        # 블루팜코리아 PHPSESSID
-        bluepharm_frame = ttk.Frame(cookie_frame)
-        bluepharm_frame.pack(fill=tk.X, padx=10, pady=5)
-        
-        ttk.Label(bluepharm_frame, text="블루팜코리아 PHPSESSID:").pack(side=tk.LEFT)
-        bluepharm_entry = ttk.Entry(bluepharm_frame, textvariable=self.bluepharm_phpsessid, width=60)
-        bluepharm_entry.pack(side=tk.LEFT, padx=(10, 5))
-        
-        bluepharm_status = ttk.Label(bluepharm_frame, text="🔄 공개 정보 접근", foreground="blue")
-        bluepharm_status.pack(side=tk.LEFT, padx=5)
-        
-        # 덴올 자동 로그인 설정
-        denall_auto_frame = ttk.LabelFrame(main_frame, text="덴올 자동 로그인 설정")
-        denall_auto_frame.pack(fill=tk.X, padx=10, pady=10)
-        
-        # 자동 로그인 사용 여부 (기본값 True로 변경)
-        auto_login_check = ttk.Checkbutton(denall_auto_frame, text="덴올 자동 로그인 사용", 
-                                         variable=self.use_denall_auto_login)
-        auto_login_check.pack(pady=5)
-        
-        # 덴올 아이디/비밀번호 입력
-        denall_cred_frame = ttk.Frame(denall_auto_frame)
-        denall_cred_frame.pack(fill=tk.X, padx=10, pady=5)
-        
-        ttk.Label(denall_cred_frame, text="덴올 아이디:").pack(side=tk.LEFT)
-        denall_username_entry = ttk.Entry(denall_cred_frame, textvariable=self.denall_username, width=30)
-        denall_username_entry.pack(side=tk.LEFT, padx=(10, 5))
-        
-        ttk.Label(denall_cred_frame, text="비밀번호:").pack(side=tk.LEFT, padx=(20, 5))
-        denall_password_entry = ttk.Entry(denall_cred_frame, textvariable=self.denall_password, width=30, show="*")
-        denall_password_entry.pack(side=tk.LEFT, padx=(5, 5))
-        
-        denall_auto_status = ttk.Label(denall_cred_frame, text="🔄 로그인 필요 시 자동 시도", foreground="blue")
-        denall_auto_status.pack(side=tk.LEFT, padx=5)
-        
-        # 블루팜코리아 자동 로그인 설정
-        bluepharm_auto_frame = ttk.LabelFrame(main_frame, text="블루팜코리아 자동 로그인 설정")
-        bluepharm_auto_frame.pack(fill=tk.X, padx=10, pady=10)
-        
-        # 블루팜코리아 자동 로그인 사용 여부
-        self.use_bluepharm_auto_login = tk.BooleanVar(value=False)
-        bluepharm_auto_login_check = ttk.Checkbutton(bluepharm_auto_frame, text="블루팜코리아 자동 로그인 사용", 
-                                                   variable=self.use_bluepharm_auto_login)
-        bluepharm_auto_login_check.pack(pady=5)
-        
-        # 블루팜코리아 아이디/비밀번호 입력
-        self.bluepharm_username = tk.StringVar(value="")
-        self.bluepharm_password = tk.StringVar(value="")
-        
-        bluepharm_cred_frame = ttk.Frame(bluepharm_auto_frame)
-        bluepharm_cred_frame.pack(fill=tk.X, padx=10, pady=5)
-        
-        ttk.Label(bluepharm_cred_frame, text="블루팜코리아 아이디:").pack(side=tk.LEFT)
-        bluepharm_username_entry = ttk.Entry(bluepharm_cred_frame, textvariable=self.bluepharm_username, width=30)
-        bluepharm_username_entry.pack(side=tk.LEFT, padx=(10, 5))
-        
-        ttk.Label(bluepharm_cred_frame, text="비밀번호:").pack(side=tk.LEFT, padx=(20, 5))
-        bluepharm_password_entry = ttk.Entry(bluepharm_cred_frame, textvariable=self.bluepharm_password, width=30, show="*")
-        bluepharm_password_entry.pack(side=tk.LEFT, padx=(5, 5))
-        
-        bluepharm_auto_status = ttk.Label(bluepharm_cred_frame, text="🔄 로그인 필요 시 자동 시도", foreground="blue")
-        bluepharm_auto_status.pack(side=tk.LEFT, padx=5)
-        
-        # Selenium 자동 로그인 프레임
-        selenium_frame = ttk.LabelFrame(main_frame, text="Selenium 자동 로그인")
-        selenium_frame.pack(fill=tk.X, padx=10, pady=10)
-        
-        selenium_info = ttk.Label(selenium_frame, text="Selenium을 사용하여 자동으로 로그인하고 쿠키를 추출합니다.", 
-                                font=("Consolas", 9))
-        selenium_info.pack(pady=5)
-        
-        # Selenium 자동 로그인 버튼
-        selenium_btn_frame = ttk.Frame(selenium_frame)
-        selenium_btn_frame.pack(pady=5)
-        
-        ttk.Button(selenium_btn_frame, text="Selenium 자동 로그인 실행", 
-                  command=self.run_selenium_login).pack(side=tk.LEFT, padx=5)
-        ttk.Button(selenium_btn_frame, text="생성된 쿠키 로드", 
-                  command=self.load_selenium_cookies).pack(side=tk.LEFT, padx=5)
-        
-        # Selenium 로그인 상태 표시
-        self.selenium_status = ttk.Label(selenium_frame, text="대기 중...", foreground="blue")
-        self.selenium_status.pack(pady=5)
-        
-        # 버튼 프레임
-        button_frame = ttk.Frame(main_frame)
-        button_frame.pack(fill=tk.X, padx=10, pady=10)
-        
-        ttk.Button(button_frame, text="쿠키 설정 저장", command=self.save_cookie_settings).pack(side=tk.LEFT, padx=5)
-        ttk.Button(button_frame, text="쿠키 설정 불러오기", command=self.load_cookie_settings).pack(side=tk.LEFT, padx=5)
-        ttk.Button(button_frame, text="쿠키 테스트", command=self.test_cookie_login).pack(side=tk.LEFT, padx=5)
-        
-        # 쿠키 사용 가이드
-        guide_frame = ttk.LabelFrame(main_frame, text="쿠키 추출 가이드")
-        guide_frame.pack(fill=tk.BOTH, expand=True, padx=10, pady=10)
-        
-        guide_text = """
-1. 메디컴몰 GD5SESSID 추출:
-   - 메디컴몰에 수동 로그인
-   - F12 → Application → Cookies → medicommall.co.kr
-   - GD5SESSID 값 복사
+        credentials_frame = ttk.LabelFrame(main_frame, text="사이트별 계정 설정")
+        credentials_frame.pack(fill=tk.BOTH, expand=True, padx=10, pady=10)
 
-2. 덴올 JSESSIONID 추출:
-   - 덴올에 수동 로그인
-   - F12 → Application → Cookies → denall.com
-   - JSESSIONID 값 복사
+        rows = [
+            ("이덴트", self.edent_username, self.edent_password),
+            ("DV몰", self.dvmall_username, self.dvmall_password),
+            ("덴올", self.denall_username, self.denall_password),
+            ("메디컴몰", self.medicommall_username, self.medicommall_password),
+            ("블루팜코리아", self.bluepharm_username, self.bluepharm_password),
+        ]
 
-3. 블루팜코리아 PHPSESSID 추출:
-   - 블루팜코리아에 수동 로그인
-   - F12 → Application → Cookies → bluepharmkorea.co.kr
-   - PHPSESSID 값 복사 (현재는 작동하지 않음)
-        """
-        
-        guide_label = ttk.Label(guide_frame, text=guide_text, justify=tk.LEFT, font=("Consolas", 8))
-        guide_label.pack(padx=5, pady=5)
-    
+        for idx, (site_name, username_var, password_var) in enumerate(rows):
+            row = ttk.Frame(credentials_frame)
+            row.grid(row=idx, column=0, sticky='ew', padx=10, pady=8)
+
+            ttk.Label(row, text=f"{site_name} 아이디", width=18).pack(side=tk.LEFT)
+            ttk.Entry(row, textvariable=username_var, width=32).pack(side=tk.LEFT, padx=(0, 12))
+
+            ttk.Label(row, text="비밀번호", width=10).pack(side=tk.LEFT)
+            ttk.Entry(row, textvariable=password_var, width=32, show='*').pack(side=tk.LEFT)
+
+        credentials_frame.columnconfigure(0, weight=1)
+
     def setup_inventory_tab(self):
         """재고 관리 탭 설정"""
         # 버튼 프레임
@@ -553,7 +404,7 @@ class OptimizedDentalMaterialApp:
                 (2, 'DV몰', 'https://www.dvmall.co.kr', '', '', '활성화'),
                 (3, '덴올', 'https://www.denall.com', '', '', '활성화'),
                 (4, '메디컴몰', 'https://www.medicommall.co.kr', '', '', '활성화'),
-                (5, '블루팜코리아', 'https://bluepharmkorea.co.kr', 'songynjn', 'Song@1009', '활성화')
+                (5, '블루팜코리아', 'https://bluepharmkorea.co.kr', '', '', '활성화')
             ]
             
             for site in default_sites:
@@ -598,13 +449,6 @@ class OptimizedDentalMaterialApp:
             messagebox.showwarning("경고", "검색할 재료명을 입력하세요.")
             return
         
-        # 쿠키 로그인 사용 여부 확인
-        if self.use_cookie_login.get():
-            # 쿠키값 확인
-            if not self.medicommall_gd5sessid.get() and not self.denall_jsessionid.get():
-                messagebox.showwarning("경고", "쿠키 로그인을 사용하려면 로그인 설정 탭에서 쿠키값을 입력하세요.")
-                return
-        
         # 검색 버튼 비활성화 및 진행 상태 표시
         self.search_btn.config(state='disabled', text='검색 중...')
         self.progress_var.set("검색 준비 중...")
@@ -616,319 +460,160 @@ class OptimizedDentalMaterialApp:
         else:
             self.search_materials_sequential(material_name)
     
-    def search_materials_parallel(self, material_name):
-        """병렬 검색 실행 (최신 업데이트)"""
-        def parallel_search_thread():
-            try:
-                self.progress_var.set("병렬 검색 시작...")
-                self.progress_bar.start()
-                
-                # 활성화된 사이트 목록 가져오기
-                sites = self.get_active_sites()
-                
-                start_time = time.time()
-                all_results = []
-                
-                def search_site(site_info):
-                    """개별 사이트 검색 함수 (최신 업데이트)"""
-                    try:
-                        # 각 스레드마다 별도의 스크래퍼 인스턴스 생성
-                        thread_scraper = DentalScraper(headless=True)
-                        
-                        # 쿠키 로그인 설정 (자동 적용)
-                        if self.cookies:
-                            if site_info['name'] == '메디컴몰' and self.cookies.get('medicommall_gd5sessid'):
-                                thread_scraper.set_medicommall_cookie(self.cookies['medicommall_gd5sessid'])
-                            elif site_info['name'] == '덴올' and self.cookies.get('denall_jsessionid'):
-                                # 덴올은 access_token을 사용하여 쿠키 설정
-                                thread_scraper.set_denall_cookie(self.cookies['denall_jsessionid'])
-                            elif site_info['name'] == '블루팜코리아' and self.cookies.get('bluepharm_phpsessid'):
-                                # 블루팜코리아는 복합 쿠키 문자열을 그대로 전달
-                                thread_scraper.set_bluepharm_cookie(self.cookies['bluepharm_phpsessid'])
-                        
-                        # 덴올 전용 개선된 가격 정보 스크래퍼 사용
-                        if site_info['name'] == '덴올':
-                            try:
-                                denall_scraper = DenallPriceImprovedScraper(headless=True)
-                                
-                                # 덴올 자동 로그인 설정 (로그인 정보 확인)
-                                username = self.denall_username.get()
-                                password = self.denall_password.get()
-                                self.logger.info(f"덴올 로그인 시도: {username}")
-                                self.logger.info(f"덴올 로그인 정보 - 사용자명: {username}, 비밀번호: {'*' * len(password) if password else 'None'}")
-                                self.logger.info(f"덴올 자동 로그인 설정: {self.use_denall_auto_login.get()}")
-                                
-                                if self.use_denall_auto_login.get() and username and password:
-                                    self.logger.info("덴올 로그인 조건 만족 - 로그인 시도")
-                                    if denall_scraper.login(username, password):
-                                        # 쇼핑몰으로 이동
-                                        if denall_scraper.navigate_to_mall():
-                                            # 특정 키워드로 검색
-                                            results = denall_scraper.search_specific_keywords_with_price([material_name])
-                                            denall_scraper.close()
-                                            return results
-                                        else:
-                                            self.logger.warning("덴올 쇼핑몰 접근 실패")
-                                            denall_scraper.close()
-                                            return []
-                                    else:
-                                        self.logger.warning("덴올 로그인 실패")
-                                        denall_scraper.close()
-                                        return []
-                                else:
-                                    self.logger.warning(f"덴올 로그인 정보 없음 - 자동로그인: {self.use_denall_auto_login.get()}, 사용자명: {bool(username)}, 비밀번호: {bool(password)}")
-                                    denall_scraper.close()
-                                    return []
-                            except Exception as e:
-                                self.logger.error(f"덴올 개선된 스크래퍼 실패: {e}")
-                                return []
-                        
-                        # 블루팜코리아 전용 하이브리드 스크래퍼 사용 (XPath 로그인 + CSS 파싱)
-                        if site_info['name'] == '블루팜코리아':
-                            from bluepharm_ultra_fast import BluepharmUltraFastScraper
-                            bluepharm_scraper = BluepharmUltraFastScraper()
-                            results = bluepharm_scraper.search_material(material_name)
-                            bluepharm_scraper.close()
-                            return results
-                        
-                        # 메디컴몰 전용 개선된 검색 스크래퍼 사용
-                        if site_info['name'] == '메디컴몰':
-                            medicommall_scraper = MedicommallSearchImprovedScraper()
-                            results = medicommall_scraper.search_improved(material_name)
-                            return results
-                        
-                        # DV몰 전용 개선된 검색 스크래퍼 사용
-                        if site_info['name'] == 'DV몰':
-                            # DV몰은 새로운 DVMallFastScraper 사용
-                            try:
-                                from dvmall_fast_search import DVMallFastScraper
-                                dvmall_scraper = DVMallFastScraper(headless=True)
-                                results = dvmall_scraper.search_material(material_name)
-                                dvmall_scraper.close()
-                                return results
-                            except Exception as e:
-                                self.logger.error(f"DV몰 검색 실패: {e}")
-                                return []
-                        
-                        # 블루팜코리아 자동 로그인 설정
-                        if site_info['name'] == '블루팜코리아' and self.use_bluepharm_auto_login.get():
-                            if self.bluepharm_username.get() and self.bluepharm_password.get():
-                                thread_scraper.bluepharm_username = self.bluepharm_username.get()
-                                thread_scraper.bluepharm_password = self.bluepharm_password.get()
-                        
-                        # 블루팜코리아 최적화를 위한 짧은 지연
-                        import random
-                        if site_info['name'] == '블루팜코리아':
-                            time.sleep(random.uniform(0.05, 0.2))  # 블루팜코리아는 더 짧은 지연
-                        else:
-                            time.sleep(random.uniform(0.1, 0.5))
-                        
-                        results = thread_scraper.search_material(site_info['name'], material_name)
-                        thread_scraper.close()
-                        return results
-                    except Exception as e:
-                        self.logger.error(f"{site_info['name']} 검색 실패: {e}")
-                        return []
-                
-                with ThreadPoolExecutor(max_workers=self.max_workers.get()) as executor:
-                    # 각 사이트별 검색 작업 제출 (타임아웃 설정)
-                    future_to_site = {
-                        executor.submit(search_site, site): site
-                        for site in sites
-                    }
-                    
-                    # 완료된 작업들 처리 (타임아웃 설정)
-                    completed_count = 0
-                    for future in as_completed(future_to_site):
-                        site = future_to_site[future]
-                        completed_count += 1
-                        try:
-                            self.progress_var.set(f"{site['name']} 검색 완료 ({completed_count}/{len(sites)})")
-                            # DV몰은 더 긴 타임아웃, 다른 사이트는 짧은 타임아웃
-                            timeout = 60 if site['name'] == 'DV몰' else 30
-                            results = future.result(timeout=timeout)
-                            all_results.extend(results)
-                        except Exception as e:
-                            self.logger.error(f"{site['name']} 검색 실패: {e}")
-                
-                results = all_results
-                
-                end_time = time.time()
-                search_time = end_time - start_time
-                
-                # 결과 표시 (무한 루프 방지)
-                if self.root.winfo_exists():
-                    try:
-                        self.root.after(0, lambda: self.display_search_results_optimized(results, search_time, material_name))
-                    except Exception as e:
-                        self.logger.error(f"결과 표시 중 오류: {e}")
-                        if self.root.winfo_exists():
-                            self.root.after(0, lambda: messagebox.showerror("오류", f"결과 표시 중 오류가 발생했습니다:\n{str(e)}"))
-                
-            except Exception as e:
-                error_msg = str(e)
-                self.logger.error(f"병렬 검색 실패: {error_msg}")
-                self.root.after(0, lambda: messagebox.showerror("검색 오류", f"검색 중 오류가 발생했습니다:\n{error_msg}"))
-            finally:
-                # 무한 루프 방지를 위한 안전한 GUI 업데이트
-                if self.root.winfo_exists():
-                    self.root.after(0, lambda: self.progress_bar.stop())
-                    self.root.after(0, lambda: self.progress_var.set("검색 완료"))
-                    self.root.after(0, lambda: self.search_btn.config(state='normal', text='검색 시작'))
-        
-        # 별도 스레드에서 검색 실행 (비동기 방식)
-        search_thread = threading.Thread(target=parallel_search_thread)
-        search_thread.daemon = True
-        search_thread.start()
-        
+    def _safe_ui_update(self, callback):
+        """백그라운드 스레드에서 안전하게 UI 갱신"""
+        if self.root.winfo_exists():
+            self.root.after(0, callback)
 
-    
-    def search_materials_sequential(self, material_name):
-        """순차 검색 실행 (최신 업데이트)"""
-        def sequential_search_thread():
+    def _apply_cookie_to_scraper(self, scraper, site_name):
+        """쿠키 기반 로그인은 제거되어 기본 동작으로 유지"""
+        return
+
+    def _search_single_site(self, site_name, material_name):
+        """사이트별 단일 검색 로직 (병렬/순차 공용)"""
+        if site_name == '덴올':
+            username = self.denall_username.get().strip()
+            password = self.denall_password.get().strip()
+
+            if not (self.use_denall_auto_login.get() and username and password):
+                self.logger.warning(
+                    f"덴올 로그인 정보 없음 - 자동로그인: {self.use_denall_auto_login.get()}, "
+                    f"사용자명: {bool(username)}, 비밀번호: {bool(password)}"
+                )
+                return []
+
+            denall_scraper = DenallPriceImprovedScraper(headless=True)
             try:
-                self.progress_var.set("순차 검색 시작...")
-                self.progress_bar.start()
-                
-                # 활성화된 사이트 목록 가져오기
-                sites = self.get_active_sites()
-                
-                start_time = time.time()
-                all_results = []
-                
-                # 순차적으로 각 사이트 검색
-                for i, site in enumerate(sites):
+                if not denall_scraper.login(username, password):
+                    self.logger.warning('덴올 로그인 실패')
+                    return []
+
+                if not denall_scraper.navigate_to_mall():
+                    self.logger.warning('덴올 쇼핑몰 접근 실패')
+                    return []
+
+                return denall_scraper.search_specific_keywords_with_price([material_name])
+            finally:
+                denall_scraper.close()
+
+        if site_name == '블루팜코리아':
+            bluepharm_scraper = BluepharmUltraFastScraper()
+            try:
+                return bluepharm_scraper.search_material(material_name)
+            finally:
+                bluepharm_scraper.close()
+
+        if site_name == '메디컴몰':
+            medicommall_scraper = MedicommallSearchImprovedScraper()
+            return medicommall_scraper.search_improved(material_name)
+
+        if site_name == 'DV몰':
+            from dvmall_fast_search import DVMallFastScraper
+            dvmall_scraper = DVMallFastScraper(headless=True)
+            try:
+                return dvmall_scraper.search_material(material_name)
+            finally:
+                dvmall_scraper.close()
+
+        # 기본 검색 (이덴트 등)
+        scraper = DentalScraper(headless=True)
+        try:
+            self._apply_cookie_to_scraper(scraper, site_name)
+            return scraper.search_material(site_name, material_name)
+        finally:
+            scraper.close()
+
+    def _run_search_task(self, sites, material_name, parallel=False):
+        """검색 실행 공통 함수"""
+        start_time = time.time()
+        all_results = []
+
+        if parallel:
+            with ThreadPoolExecutor(max_workers=self.max_workers.get()) as executor:
+                future_to_site = {
+                    executor.submit(self._search_single_site, site['name'], material_name): site
+                    for site in sites
+                }
+
+                completed_count = 0
+                total = len(sites)
+                for future in as_completed(future_to_site):
+                    site = future_to_site[future]
+                    completed_count += 1
+                    self._safe_ui_update(
+                        lambda n=site['name'], c=completed_count, t=total:
+                            self.progress_var.set(f"{n} 검색 완료 ({c}/{t})")
+                    )
                     try:
-                        self.progress_var.set(f"{site['name']} 검색 중... ({i+1}/{len(sites)})")
-                        
-                        # 스크래퍼 인스턴스 생성
-                        scraper = DentalScraper(headless=True)
-                        
-                        # 쿠키 로그인 설정
-                        if self.use_cookie_login.get():
-                            if site['name'] == '메디컴몰' and self.medicommall_gd5sessid.get():
-                                scraper.set_medicommall_cookie(self.medicommall_gd5sessid.get())
-                            elif site['name'] == '덴올' and self.denall_jsessionid.get():
-                                # 덴올은 access_token을 사용하여 쿠키 설정
-                                scraper.set_denall_cookie(self.denall_jsessionid.get())
-                            elif site['name'] == '블루팜코리아' and self.bluepharm_phpsessid.get():
-                                # 블루팜코리아는 복합 쿠키 문자열을 그대로 전달
-                                scraper.set_bluepharm_cookie(self.bluepharm_phpsessid.get())
-                        
-                        # 덴올 전용 개선된 가격 정보 스크래퍼 사용
-                        if site['name'] == '덴올':
-                            try:
-                                denall_scraper = DenallPriceImprovedScraper(headless=True)
-                                
-                                # 덴올 자동 로그인 설정 (로그인 정보 확인)
-                                username = self.denall_username.get()
-                                password = self.denall_password.get()
-                                self.logger.info(f"덴올 로그인 시도: {username}")
-                                self.logger.info(f"덴올 로그인 정보 - 사용자명: {username}, 비밀번호: {'*' * len(password) if password else 'None'}")
-                                self.logger.info(f"덴올 자동 로그인 설정: {self.use_denall_auto_login.get()}")
-                                
-                                if self.use_denall_auto_login.get() and username and password:
-                                    self.logger.info("덴올 로그인 조건 만족 - 로그인 시도")
-                                    if denall_scraper.login(username, password):
-                                        # 쇼핑몰으로 이동
-                                        if denall_scraper.navigate_to_mall():
-                                            # 특정 키워드로 검색
-                                            results = denall_scraper.search_specific_keywords_with_price([material_name])
-                                            all_results.extend(results)
-                                            denall_scraper.close()
-                                            continue
-                                        else:
-                                            self.logger.warning("덴올 쇼핑몰 접근 실패")
-                                            denall_scraper.close()
-                                            continue
-                                    else:
-                                        self.logger.warning("덴올 로그인 실패")
-                                        denall_scraper.close()
-                                        continue
-                                else:
-                                    self.logger.warning(f"덴올 로그인 정보 없음 - 자동로그인: {self.use_denall_auto_login.get()}, 사용자명: {bool(username)}, 비밀번호: {bool(password)}")
-                                    denall_scraper.close()
-                                    continue
-                            except Exception as e:
-                                self.logger.error(f"덴올 개선된 스크래퍼 실패: {e}")
-                                continue
-                        
-                        # 블루팜코리아 전용 하이브리드 스크래퍼 사용 (XPath 로그인 + CSS 파싱)
-                        if site['name'] == '블루팜코리아':
-                            from bluepharm_ultra_fast import BluepharmUltraFastScraper
-                            bluepharm_scraper = BluepharmUltraFastScraper()
-                            results = bluepharm_scraper.search_material(material_name)
-                            all_results.extend(results)
-                            bluepharm_scraper.close()
-                            continue
-                        
-                        # 메디컴몰 전용 개선된 검색 스크래퍼 사용
-                        if site['name'] == '메디컴몰':
-                            medicommall_scraper = MedicommallSearchImprovedScraper()
-                            results = medicommall_scraper.search_improved(material_name)
-                            all_results.extend(results)
-                            continue
-                        
-                        # DV몰 전용 개선된 검색 스크래퍼 사용
-                        if site['name'] == 'DV몰':
-                            # DV몰은 새로운 DVMallFastScraper 사용
-                            try:
-                                from dvmall_fast_search import DVMallFastScraper
-                                dvmall_scraper = DVMallFastScraper(headless=True)
-                                results = dvmall_scraper.search_material(material_name)
-                                dvmall_scraper.close()
-                                all_results.extend(results)
-                            except Exception as e:
-                                self.logger.error(f"DV몰 검색 실패: {e}")
-                            continue
-                        
-                        # 블루팜코리아 자동 로그인 설정
-                        if site['name'] == '블루팜코리아' and self.use_bluepharm_auto_login.get():
-                            if self.bluepharm_username.get() and self.bluepharm_password.get():
-                                scraper.bluepharm_username = self.bluepharm_username.get()
-                                scraper.bluepharm_password = self.bluepharm_password.get()
-                        
-                        # 다른 사이트는 일반 검색
-                        results = scraper.search_material(site['name'], material_name)
-                        
-                        all_results.extend(results)
-                        
-                        scraper.close()
-                        
+                        all_results.extend(future.result())
                     except Exception as e:
                         self.logger.error(f"{site['name']} 검색 실패: {e}")
-                        continue
-                
-                end_time = time.time()
-                search_time = end_time - start_time
-                
-                # 결과 표시 (무한 루프 방지)
-                if self.root.winfo_exists():
-                    try:
-                        self.root.after(0, lambda: self.display_search_results_optimized(all_results, search_time, material_name))
-                    except Exception as e:
-                        self.logger.error(f"결과 표시 중 오류: {e}")
-                        if self.root.winfo_exists():
-                            self.root.after(0, lambda: messagebox.showerror("오류", f"결과 표시 중 오류가 발생했습니다:\n{str(e)}"))
-                
+        else:
+            total = len(sites)
+            for i, site in enumerate(sites, start=1):
+                self._safe_ui_update(
+                    lambda n=site['name'], idx=i, t=total:
+                        self.progress_var.set(f"{n} 검색 중... ({idx}/{t})")
+                )
+                try:
+                    all_results.extend(self._search_single_site(site['name'], material_name))
+                except Exception as e:
+                    self.logger.error(f"{site['name']} 검색 실패: {e}")
+
+        return all_results, time.time() - start_time
+
+    def search_materials_parallel(self, material_name):
+        """병렬 검색 실행"""
+        def parallel_search_thread():
+            try:
+                self._safe_ui_update(lambda: self.progress_var.set('병렬 검색 시작...'))
+
+                sites = self.get_active_sites()
+                results, search_time = self._run_search_task(sites, material_name, parallel=True)
+
+                self._safe_ui_update(
+                    lambda: self.display_search_results_optimized(results, search_time, material_name)
+                )
             except Exception as e:
                 error_msg = str(e)
-                self.logger.error(f"순차 검색 실패: {error_msg}")
-                self.root.after(0, lambda: messagebox.showerror("검색 오류", f"검색 중 오류가 발생했습니다:\n{error_msg}"))
+                self.logger.error(f'병렬 검색 실패: {error_msg}')
+                self._safe_ui_update(
+                    lambda: messagebox.showerror('검색 오류', f'검색 중 오류가 발생했습니다\n{error_msg}')
+                )
             finally:
-                # 무한 루프 방지를 위한 안전한 GUI 업데이트
-                if self.root.winfo_exists():
-                    self.root.after(0, lambda: self.progress_bar.stop())
-                    self.root.after(0, lambda: self.progress_var.set("검색 완료"))
-                    self.root.after(0, lambda: self.search_btn.config(state='normal', text='검색 시작'))
-        
-        # 별도 스레드에서 검색 실행 (비동기 방식)
-        search_thread = threading.Thread(target=sequential_search_thread)
-        search_thread.daemon = True
-        search_thread.start()
-        
+                self._safe_ui_update(self.progress_bar.stop)
+                self._safe_ui_update(lambda: self.progress_var.set('검색 완료'))
+                self._safe_ui_update(lambda: self.search_btn.config(state='normal', text='검색 시작'))
 
-    
+        search_thread = threading.Thread(target=parallel_search_thread, daemon=True)
+        search_thread.start()
+
+    def search_materials_sequential(self, material_name):
+        """순차 검색 실행"""
+        def sequential_search_thread():
+            try:
+                self._safe_ui_update(lambda: self.progress_var.set('순차 검색 시작...'))
+
+                sites = self.get_active_sites()
+                results, search_time = self._run_search_task(sites, material_name, parallel=False)
+
+                self._safe_ui_update(
+                    lambda: self.display_search_results_optimized(results, search_time, material_name)
+                )
+            except Exception as e:
+                error_msg = str(e)
+                self.logger.error(f'순차 검색 실패: {error_msg}')
+                self._safe_ui_update(
+                    lambda: messagebox.showerror('검색 오류', f'검색 중 오류가 발생했습니다\n{error_msg}')
+                )
+            finally:
+                self._safe_ui_update(self.progress_bar.stop)
+                self._safe_ui_update(lambda: self.progress_var.set('검색 완료'))
+                self._safe_ui_update(lambda: self.search_btn.config(state='normal', text='검색 시작'))
+
+        search_thread = threading.Thread(target=sequential_search_thread, daemon=True)
+        search_thread.start()
+
     def get_active_sites(self):
         """활성화된 사이트 목록 반환 (최신 업데이트)"""
         # 선택된 사이트에 따라 필터링
@@ -1086,228 +771,6 @@ class OptimizedDentalMaterialApp:
             except:
                 pass
     
-    def save_cookie_settings(self):
-        """쿠키 설정 저장"""
-        try:
-            import json
-            settings = {
-                'medicommall_gd5sessid': self.medicommall_gd5sessid.get(),
-                'denall_jsessionid': self.denall_jsessionid.get(),
-                'bluepharm_phpsessid': self.bluepharm_phpsessid.get()
-            }
-            
-            with open('cookie_settings.json', 'w', encoding='utf-8') as f:
-                json.dump(settings, f, ensure_ascii=False, indent=2)
-            
-            messagebox.showinfo("저장 완료", "쿠키 설정이 저장되었습니다.")
-            
-        except Exception as e:
-            self.logger.error(f"쿠키 설정 저장 실패: {e}")
-            messagebox.showerror("저장 실패", f"쿠키 설정 저장 중 오류가 발생했습니다:\n{str(e)}")
-    
-    def load_cookie_settings(self):
-        """쿠키 설정 불러오기"""
-        try:
-            import json
-            import os
-            
-            if not os.path.exists('cookie_settings.json'):
-                messagebox.showinfo("알림", "저장된 쿠키 설정이 없습니다.")
-                return
-            
-            with open('cookie_settings.json', 'r', encoding='utf-8') as f:
-                settings = json.load(f)
-            
-            self.medicommall_gd5sessid.set(settings.get('medicommall_gd5sessid', ''))
-            self.denall_jsessionid.set(settings.get('denall_jsessionid', ''))
-            self.bluepharm_phpsessid.set(settings.get('bluepharm_phpsessid', ''))
-            
-            messagebox.showinfo("불러오기 완료", "쿠키 설정을 불러왔습니다.")
-            
-        except Exception as e:
-            self.logger.error(f"쿠키 설정 불러오기 실패: {e}")
-            messagebox.showerror("불러오기 실패", f"쿠키 설정 불러오기 중 오류가 발생했습니다:\n{str(e)}")
-    
-    def apply_medicommall_cookie(self):
-        """메디컴몰 쿠키 적용 함수"""
-        if not self.medicommall_gd5sessid.get().strip():
-            messagebox.showwarning("경고", "메디컴몰 GD5SESSID를 입력해주세요.")
-            return
-        
-        try:
-            # 스크래퍼 초기화
-            scraper = DentalScraper(headless=False)
-            if not scraper.driver:
-                messagebox.showerror("오류", "WebDriver 초기화에 실패했습니다.")
-                return
-            
-            # 쿠키 적용
-            success = scraper.set_medicommall_cookie(self.medicommall_gd5sessid.get().strip())
-            
-            if success:
-                self.medicommall_status.config(text="✅ 쿠키 로그인 성공", foreground="green")
-                messagebox.showinfo("성공", "메디컴몰 쿠키가 성공적으로 적용되었습니다!")
-            else:
-                self.medicommall_status.config(text="❌ 쿠키 로그인 실패", foreground="red")
-                messagebox.showwarning("경고", "메디컴몰 쿠키 적용에 실패했습니다. 쿠키값을 확인해주세요.")
-            
-        except Exception as e:
-            self.medicommall_status.config(text="❌ 쿠키 적용 오류", foreground="red")
-            messagebox.showerror("오류", f"메디컴몰 쿠키 적용 중 오류가 발생했습니다:\n{str(e)}")
-        finally:
-            if 'scraper' in locals():
-                scraper.close()
-
-    def test_cookie_login(self):
-        """쿠키 로그인 테스트"""
-        try:
-            if not self.use_cookie_login.get():
-                messagebox.showwarning("경고", "쿠키 로그인을 활성화한 후 테스트하세요.")
-                return
-            
-            # 테스트할 사이트 선택
-            test_sites = []
-            if self.medicommall_gd5sessid.get():
-                test_sites.append("메디컴몰")
-            if self.denall_jsessionid.get():
-                test_sites.append("덴올")
-            if self.bluepharm_phpsessid.get():
-                test_sites.append("블루팜코리아")
-            
-            if not test_sites:
-                messagebox.showwarning("경고", "테스트할 쿠키값이 없습니다.")
-                return
-            
-            # 테스트 실행
-            def test_thread():
-                try:
-                    self.progress_var.set("쿠키 로그인 테스트 중...")
-                    self.progress_bar.start()
-                    
-                    results = []
-                    for site in test_sites:
-                        try:
-                            scraper = DentalScraper(headless=True)
-                            
-                            if site == "메디컴몰":
-                                scraper.set_medicommall_cookie(self.medicommall_gd5sessid.get())
-                            elif site == "덴올":
-                                # 덴올은 access_token 사용
-                                scraper.set_denall_cookie(self.denall_jsessionid.get())
-                            elif site == "블루팜코리아":
-                                # 블루팜은 복합 쿠키 사용
-                                scraper.set_bluepharm_cookie(self.bluepharm_phpsessid.get())
-                            
-                            # 간단한 검색 테스트
-                            test_results = scraper.search_material(site, "마스크")
-                            scraper.close()
-                            
-                            if test_results:
-                                results.append(f"✅ {site}: 로그인 성공 ({len(test_results)}개 상품)")
-                            else:
-                                results.append(f"❌ {site}: 로그인 실패 또는 상품 없음")
-                                
-                        except Exception as e:
-                            results.append(f"❌ {site}: 오류 - {str(e)}")
-                    
-                    # 결과 표시
-                    result_text = "\n".join(results)
-                    self.root.after(0, lambda: messagebox.showinfo("쿠키 테스트 결과", result_text))
-                    
-                except Exception as e:
-                    self.root.after(0, lambda: messagebox.showerror("테스트 실패", f"쿠키 테스트 중 오류가 발생했습니다:\n{str(e)}"))
-                finally:
-                    self.root.after(0, lambda: self.progress_bar.stop())
-                    self.root.after(0, lambda: self.progress_var.set("테스트 완료"))
-            
-            test_thread = threading.Thread(target=test_thread)
-            test_thread.daemon = True
-            test_thread.start()
-            
-        except Exception as e:
-            self.logger.error(f"쿠키 테스트 실패: {e}")
-            messagebox.showerror("테스트 실패", f"쿠키 테스트 중 오류가 발생했습니다:\n{str(e)}")
-    
-    def run_selenium_login(self):
-        """Selenium 자동 로그인 스크립트 실행"""
-        import subprocess
-        import sys
-        self.selenium_status.config(text="Selenium 자동 로그인 실행 중...", foreground="orange")
-        self.root.update_idletasks()
-        try:
-            # subprocess로 selenium_login_automation.py 실행
-            result = subprocess.run([sys.executable, 'selenium_login_automation.py'], capture_output=True, text=True, timeout=300)
-            if result.returncode == 0:
-                self.selenium_status.config(text="Selenium 자동 로그인 완료! 쿠키를 로드하세요.", foreground="green")
-            else:
-                self.selenium_status.config(text=f"실패: {result.stderr}", foreground="red")
-        except Exception as e:
-            self.selenium_status.config(text=f"실행 오류: {e}", foreground="red")
-
-    def load_selenium_cookies(self):
-        """selenium_login_automation.py에서 생성된 쿠키를 자동으로 불러와 GUI에 반영"""
-        import json
-        loaded = False
-        debug_info = []
-        
-        try:
-            # 메디컴몰 쿠키
-            with open('medicommall_cookies.json', 'r', encoding='utf-8') as f:
-                cookies = json.load(f)
-                if 'GD5SESSID' in cookies:
-                    self.medicommall_gd5sessid.set(cookies['GD5SESSID'])
-                    loaded = True
-                    debug_info.append(f"메디컴몰 GD5SESSID: {cookies['GD5SESSID'][:20]}...")
-        except Exception as e:
-            debug_info.append(f"메디컴몰 쿠키 로드 실패: {e}")
-            
-        try:
-            # 덴올 쿠키 - access_token 사용
-            with open('denall_cookies.json', 'r', encoding='utf-8') as f:
-                cookies = json.load(f)
-                if 'access_token' in cookies:
-                    self.denall_jsessionid.set(cookies['access_token'])
-                    loaded = True
-                    debug_info.append(f"덴올 access_token: {cookies['access_token'][:20]}...")
-                else:
-                    debug_info.append("덴올 access_token 없음")
-        except Exception as e:
-            debug_info.append(f"덴올 쿠키 로드 실패: {e}")
-            
-        try:
-            # 블루팜코리아 쿠키 - PHPSESSID와 추가 인증 쿠키들
-            with open('bluepharm_cookies.json', 'r', encoding='utf-8') as f:
-                cookies = json.load(f)
-                if 'PHPSESSID' in cookies:
-                    # PHPSESSID와 추가 인증 쿠키들을 조합
-                    auth_cookies = []
-                    if 'AuthShopCOOKIEID' in cookies:
-                        auth_cookies.append(f"AuthShopCOOKIEID={cookies['AuthShopCOOKIEID']}")
-                    if 'AuthIndividualMember' in cookies:
-                        auth_cookies.append(f"AuthIndividualMember={cookies['AuthIndividualMember']}")
-                    if 'AuthCounterCOOKIEID' in cookies:
-                        auth_cookies.append(f"AuthCounterCOOKIEID={cookies['AuthCounterCOOKIEID']}")
-                    
-                    combined_cookies = f"{cookies['PHPSESSID']}; {'; '.join(auth_cookies)}"
-                    self.bluepharm_phpsessid.set(combined_cookies)
-                    loaded = True
-                    debug_info.append(f"블루팜 PHPSESSID: {cookies['PHPSESSID']}")
-                    debug_info.append(f"블루팜 인증 쿠키: {len(auth_cookies)}개")
-                else:
-                    debug_info.append("블루팜 PHPSESSID 없음")
-        except Exception as e:
-            debug_info.append(f"블루팜 쿠키 로드 실패: {e}")
-            
-        if loaded:
-            self.selenium_status.config(text="쿠키 자동 로드 완료!", foreground="green")
-            # 디버그 정보를 메시지박스로 표시
-            debug_text = "\n".join(debug_info)
-            messagebox.showinfo("쿠키 로드 완료", f"쿠키가 성공적으로 로드되었습니다.\n\n{debug_text}")
-        else:
-            self.selenium_status.config(text="쿠키 파일을 찾을 수 없습니다.", foreground="red")
-            messagebox.showerror("쿠키 로드 실패", "쿠키 파일을 찾을 수 없습니다.")
-    
-    # 기타 메서드들 (기존 GUI와 동일)
     def add_material_dialog(self):
         """재료 추가 다이얼로그"""
         dialog = tk.Toplevel(self.root)

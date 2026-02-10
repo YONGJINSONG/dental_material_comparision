@@ -1,0 +1,3202 @@
+<html lang="ko" class="hydrated"><head>
+	<title>전문의약품 인공지능형 온라인스토어 블루팜코리아</title>
+	<meta charset="UTF-8"><style data-styles="">ion-icon{visibility:hidden}.hydrated{visibility:inherit}</style>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta name="description" content="병원 전문의약품, 의료용품 NO.1 온라인 스토어, 국내외 제약사 공식 온라인 판매처">
+	<meta name="keywords" content="블루팜코리아, 블루팜, 전문의약품, 의약품, 병원, 병의원, 원내의약품, 의료용품, 의료소모품, 의료기기, 의약외품, 블루엠텍, 블루엠택, 블루앰텍, 블루앰택, 처방전, bluemtec, bluepharmkorea">
+	<meta property="og:title" content="전문의약품 인공지능형 온라인스토어 블루팜코리아">
+	<!-- <meta property="og:image" content="https://bluepharmkorea.co.kr/skin/site/basic/img/intro/logo.png" /> -->
+	<meta property="og:image" content="https://bluepharmkorea.co.kr/upfiles/banner/pharm_og_img.jpg">
+	<meta property="og:description" content="병원 전문의약품, 의료용품 NO.1 온라인 스토어, 국내외 제약사 공식 온라인 판매처">
+	<meta name="naver-site-verification" content="8dab9f8f737a31b84d037bc8b10b76966f323249">
+	<meta name="facebook-domain-verification" content="29qctvcrnj1w19xnc2zdjlxbu1ytbf">
+	<link rel="icon" href="https://bluepharmkorea.co.kr/upfiles/banner/3313152324.png" type="image/x-icon">
+	<link rel="stylesheet" href="//bluepharmkorea.co.kr/skin/site/basic/css/common.css?ver=20250718122905">
+	<link rel="stylesheet" href="//bluepharmkorea.co.kr/skin/site/basic/css/intro.new.css?ver=20250718122905">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.4.6/css/swiper.min.css">
+	<script async="" src="//fs.bizspring.net/fs4/logger.v4.1.js"></script><script async="" src="//fs.bizspring.net/fs4/bstrk.1.js"></script><script async="" defer="" src="https://cdn.megadata.co.kr/dist/prod/enp_tracker_self_hosted.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.4.6/js/swiper.min.js"></script>
+	<script type="text/javascript" src="https://code.jquery.com/jquery-1.12.0.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/react/17.0.2/umd/react.production.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/17.0.2/umd/react-dom.production.min.js"></script>
+	<script src="https://cdn.skypack.dev/react"></script>
+	<script src="https://cdn.skypack.dev/react-dom"></script>
+
+	<script type="text/javascript" src="//bluepharmkorea.co.kr/skin/site/basic/js/intro.new.js?ver=20250718122905"></script>
+	<script src="https://developers.kakao.com/sdk/js/kakao.js"></script>
+	<script type="text/javascript" src="/include/js/jquery/jquery.validate.js?"></script>
+<script type="text/javascript" async="" src="https://ssl.pstatic.net/melona/libs/gfp-nac-module/synchronizer.js"></script><script async="" src="https://static.hotjar.com/c/hotjar-2432637.js?sv=6"></script><script async="" src="https://script.hotjar.com/modules.3128f1ee3ce5b65c4961.js" charset="utf-8"></script></head>
+
+<body style="">
+	<!-- wrap -->
+	<div class="wrap" style="padding-top: 0px;">
+		<script>
+			function linkfacebook() {
+				var url = window.document.location.href;
+				window.open("http://www.facebook.com/sharer/sharer.php?u=" + url);
+			}
+
+			function linktwitter() {
+				var url = window.document.location.href;
+				var sendText = "블루팜코리아";
+				window.open("https://twitter.com/intent/tweet?text=" + sendText + "&url=" + url);
+			}
+
+			function linkkakao() {
+				var url = window.document.location.href;
+
+
+				if (Kakao.isInitialized() == false) {
+					//초기화
+					Kakao.init('d982f59e2cbf1e8d48d545b39f10de6b'); //javascript api key
+
+				}
+
+				Kakao.Link.sendDefault({
+					objectType: 'feed',
+					content: {
+						title: '블루팜코리아',
+						description: '전문의약품 인공지능형 e커머스 플랫폼 블루팜코리아',
+						imageUrl: 'https://bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img07.png',
+						link: {
+							mobileWebUrl: url,
+							webUrl: url,
+						},
+					},
+					buttons: [{
+						title: '블루팜코리아로 이동',
+						link: {
+							mobileWebUrl: url,
+							webUrl: url,
+						},
+					}, ],
+					// 카카오톡 미설치 시 카카오톡 설치 경로이동
+					installTalk: true,
+				})
+			}
+
+			function linkkakaostroy() {
+				var sendurl = window.document.location.href;
+				const urlParams = new URL(sendurl).searchParams;
+				const return_access_token = urlParams.get('code');
+
+
+				if (Kakao.isInitialized() == false) {
+					//초기화
+					Kakao.init('d982f59e2cbf1e8d48d545b39f10de6b'); //javascript api key
+				}
+
+				//카카오 로그인
+				Kakao.Auth.login({
+					success: function(authObj) {
+						//카카오스토리 권한 동의 이후 토큰 갱신
+						if (return_access_token) {
+							var settings = {
+								"url": "https://kauth.kakao.com/oauth/token?grant_type=authorization_code&client_id=60ac5ea5656ca7dcd3d62e42dbf2f0b6&redirect_uri=https://bluepharmkorea.co.kr/&code=" + return_access_token,
+								"method": "POST",
+								"timeout": 0,
+							};
+
+							$.ajax(settings).done(function(response) {
+
+							});
+							Kakao.Auth.setAccessToken(response.refresh_token);
+							//code 파라메터 사용이후 url 초기화
+							history.pushState(null, null, "https://bluepharmkorea.co.kr/");
+						} else {
+							//기존 로그인 토큰
+							Kakao.Auth.setAccessToken(authObj.access_token);
+						}
+
+
+						//카카오스토리 사용자인지 확인
+						Kakao.API.request({
+								url: '/v1/api/story/isstoryuser',
+							})
+							.then(function(response) {
+								console.log(response);
+								if (response.isStoryUser == true) {
+									//카카오스토리 작성 권한 동의 여부 확인
+									Kakao.API.request({
+											url: '/v2/user/scopes',
+										})
+										.then(function(response) {
+											var isstoryscoped = false;
+											for (var i = 0; i < response.scopes.length; i++) {
+												if (response.scopes[i].id == "story_publish") {
+													if (response.scopes[i].agreed == true) {
+														isstoryscoped = true;
+														break;
+													}
+												}
+											}
+											if (isstoryscoped == true) {
+												//카카오스토리 작성 동의 되어있음.
+												//웹 페이지 스크랩하기
+												Kakao.API.request({
+														url: '/v1/api/story/linkinfo',
+														data: {
+															url: sendurl,
+														},
+													})
+													.then(function(scrappedLink) {
+														//스크랩한 정보로 링크 스토리 쓰기
+														return Kakao.API.request({
+															url: '/v1/api/story/post/link',
+															data: {
+																link_info: scrappedLink,
+															},
+														});
+													})
+													.then(function(response) {
+														alert("카카오스토리에 공유되었습니다.");
+
+													})
+													.catch(function(error) {
+                            // alert(error.code + " 카카오스토리 공유에 실패했습니다."); // 23.07.14 웹취약점 조치 ay
+                            alert("카카오스토리 공유에 실패했습니다.");
+													});
+											} else {
+												//카카오스토리 작성 동의 안되어있음.
+												if (confirm("카카오스토리 글작성에 필요한 권한이 동의되어 있지않습니다.\n권한에 동의 하시겠습니까?\n동의 완료 후 다시 시도해주세요.") == true) {
+													Kakao.Auth.authorize({
+														redirectUri: 'https://bluepharmkorea.co.kr/',
+														scope: 'story_publish',
+													})
+												}
+											}
+
+										})
+										.catch(function(error) {
+											console.log(error);
+										});
+
+								} else {
+									alert(" 카카오스토리에 가입된 사용자만 이용가능합니다.");
+								}
+							})
+							.catch(function(error) {
+								console.log(error);
+							});
+
+					},
+					fail: function(err) {
+						alert(JSON.stringify(err))
+					},
+				})
+
+
+			}
+
+			function linknaverblog() {
+				var sendurl = window.document.location.href;
+				var encodeUrl = encodeURIComponent(sendurl);
+				var encodeTitle = encodeURIComponent("전문의약품 인공지능형 e커머스 플랫폼 블루팜코리아");
+
+				var link = 'http://blog.naver.com/openapi/share?url=' + encodeUrl + "&title=" + encodeTitle;
+				window.open(link, 'share', 'width=500, height=500');
+			}
+
+			function linknaverband() {
+				var sendurl = window.document.location.href;
+				var encodeUrl = encodeURIComponent(sendurl);
+				window.open("http://www.band.us/plugin/share?body=전문의약품 인공지능형 e커머스 플랫폼 블루팜코리아\n" + sendurl + "&route=" + sendurl, "share_band", "width=410, height=540, resizable=no");
+
+			}
+
+			function linkCopy() {
+				var url = ''; // <a>태그에서 호출한 함수인 clip 생성
+				var textarea = document.createElement("textarea");
+				//url 변수 생성 후, textarea라는 변수에 textarea의 요소를 생성
+
+				document.body.appendChild(textarea); //</body> 바로 위에 textarea를 추가(임시 공간이라 위치는 상관 없음)
+				url = window.document.location.href; //url에는 현재 주소값을 넣어줌
+				textarea.value = url; // textarea 값에 url를 넣어줌
+				textarea.select(); //textarea를 설정
+				document.execCommand("copy"); // 복사
+				document.body.removeChild(textarea); //extarea 요소를 없애줌
+
+				alert("URL이 복사되었습니다.") // 알림창
+			}
+		</script>
+
+
+		<div class="popup_ie_end" style="display: none;"> 
+			<div class="ie_end">
+				<div class="sec_cont">
+					<img src="https://bluepharmkorea.co.kr/skin/site/basic/img/intro/ie/img01.png" alt="Internet Explorer 지원 종료">
+					<div class="box_info">
+						<div class="txt">
+							<p>
+								인터넷 익스플로러(이하 IE11) 지원이<br>
+								<strong>2022년 6월 15일부로 공식 종료</strong>되어,<br>
+								블루팜코리아 이용시 <font>개인정보 유출 및 오류</font>가 발생될 수 있습니다.<br><br>
+								엣지(Edge IE), 크롬(Chrome), 웨일(Whale)<br>
+								브라우져로 이용해주시기 바랍니다.
+							</p>
+						</div>
+
+						<div class="link">
+							<a href="https://www.microsoft.com/ko-kr/edge/home?form=MA13FJ" target="_blank">
+								<div class="edge">엣지 브라우져 바로가기</div>
+							</a>
+							<a href="https://www.google.co.kr/chrome/" target="_blank">
+								<div class="chrome">크롬 브라우져 바로가기</div>
+							</a>
+							<a href="https://whale.naver.com/" target="_blank">
+								<div class="whale">웨일 브라우져 바로가기</div>
+							</a>
+						</div>
+					</div>
+					<div class="ie_end_close">
+						<img src="https://bluepharmkorea.co.kr/skin/site/basic/img/intro/ie/icon_close2.png" alt="닫기">
+						<span>닫기</span>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script>
+			$(".ie_end_close").click(function() {
+				$(".popup_ie_end .sec_cont").css("top", "30px")
+				$(".popup_ie_end").fadeOut()
+			});
+		</script>
+
+
+		<!-- pass_pop -->
+		<div class="intro_pass_popup" style="display:none;">
+			<div class="ipp_inner">
+				<div class="ipp_bg"></div>
+				<div class="ipp_con">
+					<div class="pass_box">
+						<div class="pass_close">
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/pass_close.png">
+						</div>
+						<div class="tel_box">
+							<p>* 고객상담 문의전화 : 1522-2159</p>
+						</div>
+
+						<div class="topBox" style="padding-bottom: 0px">
+							<span>빠른 이용환경과 더욱 더 편리함으로 업그레이된</span>
+							<h2>새로운 블루팜코리아를 만나보세요.</h2>
+							<p>새로운 블루팜코리아를 이용하기 위해<br>비밀번호 변경이 필수적으로 필요합니다.</p>
+							<p style=" color: yellow;">다음과 한메일은 메일이 정상 발송 되지 않을수 있습니다.</p>
+						</div>
+
+						<div class="botBox">
+							<div class="idBox">
+								<h2>아이디</h2>
+								<input type="text" class="id" name="ckid" id="ckid" value="" placeholder="아이디를 입력해주세요." readonly="">
+								<a href="javascript:memberinfo();">
+									<div class="btn">확인</div>
+								</a>
+							</div>
+
+							<div class="certifBox" style="display:none;">
+
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script>
+			$(".pass_close").click(function() {
+				$(".intro_pass_popup").fadeOut(300);
+			});
+
+
+
+			function memberinfo() {
+				var ckid = $("#ckid").val();
+				$.ajax({
+					type: "POST",
+					url: "./program/member.pwch.php",
+					data: {
+						id: ckid,
+						_mode: "newpw"
+					},
+					success: function(msg) {
+						$(".certifBox").html("");
+						$(".certifBox").html(msg);
+						$(".certifBox").show();
+					},
+					error: function(xhr, status, error) {
+						alert(error);
+					}
+				});
+			}
+		</script>
+
+		<!-- 메디게이트 회원 재등록 안내 팝업 -->
+		<link rel="stylesheet" href="//bluepharmkorea.co.kr/skin/site/basic/css/intro.popup.css?ver=20250718122905">
+
+<div class="popup_common">
+	<div class="bg"></div>
+	<div class="pop_layer">
+		<div class="pop_container" id="pop_medi01">
+			<div class="sec_tit">
+				<p>제휴 서비스 종료 안내</p>
+				<div class="btn_close"></div>
+			</div>
+
+			<div class="sec_cont">
+				<div class="box01">
+					<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/medigate/logo.jpg">
+					<p>제휴 서비스 종료 안내</p>
+				</div>
+				<div class="box02">
+					<p>메디게이트와의 제휴 종료로 인해<br>자동로그인 서비스가 중지 됨을 안내 드리오니<br>회원님의 양해 부탁드립니다.</p>
+					<p>본인 인증 후 회원정보 입력시, 기존에 적립된<br>예치금과 포인트는 동일하게 사용 가능합니다.</p>
+					<p>감사합니다.</p>
+				</div>
+				<div class="btn_submit" onclick="mdg_popContainerShow('02');">
+					<p>본인 인증하기</p>
+					<span class="arrow"></span>
+				</div>
+			</div>
+		</div>
+
+		<div class="pop_container" id="pop_medi02">
+			<div class="sec_tit">
+				<p>회원 재등록</p>
+				<div class="btn_close"></div>
+			</div>
+
+			<div class="sec_cont">
+				<div class="cont_tit">
+					<p>본인 인증</p>
+					<span>메디게이트 회원정보로 블루팜코리아에서<br>사용하시던 회원님의 정보를 찾아드릴게요.</span>
+					<div class="paging">
+						<span>
+							<font>1</font> / 2
+						</span>
+					</div>
+				</div>
+				<form name="mdg_auth_sms" id="mdg_auth_sms">
+					<input type="hidden" name="m_idx" id="mdg_auth_idx" value="">
+					<input type="hidden" name="_mode" id="mdg_auth_mode" value="">
+					<div class="cont_form">
+						<div class="form_container">
+							<div class="inputBx">
+								<i>이름</i>
+								<p><input type="text" name="name" id="mdg_auth_name" placeholder="이름을 입력해주세요"></p>
+							</div>
+							<div class="inputBx">
+								<i>의사면허번호</i>
+								<p><input type="text" name="license_no" id="mdg_auth_lno" placeholder="- 없이 입력해주세요"></p>
+							</div>
+							<div class="inputBx full_width authTel">
+								<i>휴대폰번호</i>
+								<p>
+									<input type="text" oninput="this.value = this.value.replace(/[^0-9]/g, '').replace(/(\..*)\./g, '$1');" name="tel" id="mdg_auth_tel" placeholder="- 없이 입력해주세요">
+									<a href="javascript:telCertify()" class="btn">
+										<span>인증번호 전송</span>
+									</a>
+								</p>
+							</div>
+							<div class="inputBx full_width authNum">
+								<p>
+									<input type="text" oninput="this.value = this.value.replace(/[^0-9]/g, '').replace(/(\..*)\./g, '$1');" name="auth_num" id="mdg_auth_num" placeholder="인증번호를 입력해주세요">
+								</p><div class="timer"></div>
+								<p></p>
+							</div>
+						</div>
+
+						<div class="btn_submit" onclick="authcheck(); return false;">
+							<p>다음</p>
+							<span class="arrow"></span>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+
+		<div class="pop_container" id="pop_medi03">
+			<div class="sec_tit">
+				<p>회원 재등록</p>
+				<div class="btn_close"></div>
+			</div>
+
+			<div class="sec_cont">
+				<div class="cont_tit">
+					<p>회원정보 입력</p>
+					<span>블루팜코리아에서 새롭게 사용하실<br>아이디와 비밀번호를 입력해주세요.</span>
+					<div class="paging">
+						<span>
+							<font>2</font> / 2
+						</span>
+					</div>
+				</div>
+				<form name="mdg_modi_frm" id="mdg_modi_frm" novalidate="novalidate">
+					<input type="hidden" name="m_idx" id="mdg_modi_idx" value="">
+					<input type="hidden" name="_mode" value="mdg_modify">
+					<input type="hidden" name="mdg_submit_chk" id="mdg_submit_chk" value="">
+					<div class="cont_form">
+						<div class="form_container">
+							<div class="inputBx full_width">
+								<i>ID</i>
+								<p>
+									<input type="text" name="join_id" class="js_join_id" id="mdg_modi_uid" placeholder="사용하실 ID를 입력해주세요">
+									<input type="hidden" name="join_id_check" class="js_join_id_check" id="mdg_modi_uid_chk" value="">
+									<a href="javascript:void(0);" class="btn js_id_overlap_check">
+										<span>중복체크</span>
+									</a>
+								</p>
+							</div>
+							<div class="inputBx full_width">
+								<i>PW</i>
+								<p><input type="password" name="join_pw" class="js_join_pw" id="mdg_modi_pw" placeholder="비밀번호를 입력해주세요" autocomplete="new-password"></p>
+							</div>
+							<div class="inputBx full_width ">
+								<i>PW 확인</i>
+								<p><input type="password" name="join_repw" class="js_join_repw" id="mdg_modi_repw" placeholder="비밀번호를 한번 더 입력해주세요" autocomplete="new-password"></p>
+							</div>
+						</div>
+
+						<div class="btn_submit" onclick="javascript:$('#mdg_modi_frm').submit();">
+							<p>정보 입력 완료</p>
+							<span class="arrow"></span>
+						</div>
+					</div>
+				</form>
+
+				<div class="box_loading" id="mdg_box_loading">
+					<div>
+						<div class="loading"></div>
+						<div class="box_txt">
+							<p>회원정보 변경중입니다.</p>
+							<!--span>빅데이터기반 AI 큐레이션 서비스</span-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="pop_container" id="pop_medi04">
+			<div class="sec_tit">
+				<p>회원 재등록</p>
+				<div class="btn_close"></div>
+			</div>
+
+			<div class="sec_cont">
+				<div class="cont_tit">
+					<p>블루팜코리아<br>회원 등록 완료</p>
+					<span>재등록된 회원 정보를 확인해주세요.</span>
+				</div>
+
+				<div class="cont_form">
+					<div class="form_container">
+						<div class="inputBx full_width">
+							<i>ID</i>
+							<p><input type="text" name="" id="rst_in_id" value="" readonly=""></p>
+						</div>
+						<div class="inputBx">
+							<i>이름</i>
+							<p><input type="text" name="" id="rst_in_name" value="" readonly=""></p>
+						</div>
+						<div class="inputBx ">
+							<i>의사면허번호</i>
+							<p><input type="text" name="" id="rst_D_license_no" value="" readonly=""></p>
+						</div>
+						<div class="inputBx full_width ">
+							<i>휴대폰번호</i>
+							<p><input type="text" name="" id="rst_in_tel2" value="" readonly=""></p>
+						</div>
+					</div>
+
+					<div class="btn_submit ok" onclick="mdg_popCommonHide();">
+						<p>확인</p>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+	<script>
+		$(".popup_common .btn_close").click(function() {
+			mdg_popCommonHide();
+		});
+
+
+		var countInterval;
+
+		function countDown(times) {
+			var second = times;
+			countInterval = setInterval(function() {
+				if (second == 0) {
+					clearInterval(countInterval);
+				} else {
+					second--;
+				}
+				var min = parseInt((second) / 60);
+				var sec = second % 60;
+				if (sec < 10) {
+					sec = "0" + sec;
+				}
+				$(".timer").text("0" + min + ":" + sec);
+			}, 1000);
+		}
+
+		//인증문자 발송
+		function telCertify() {
+
+			var m_name = $("#mdg_auth_name").val();
+			var m_tel = $("#mdg_auth_tel").val();
+			var m_license_no = $("#mdg_auth_lno").val();
+
+
+
+			if (m_name == "") {
+				alert("이름을 입력해주세요.");
+				$("#mdg_auth_name").focus();
+				return false;
+			}
+
+
+			if (m_license_no == "") {
+				alert("의사면허번호를 입력해주세요.");
+				$("#mdg_auth_lno").focus();
+				return false;
+			}
+
+			if (m_tel == "") {
+				alert("휴대폰번호를 입력해주세요.");
+				$("#mdg_auth_tel").focus();
+				return false;
+			}
+
+			$("#mdg_auth_idx").val("");
+			$("#mdg_auth_mode").val("mdg_auth_sms");
+			var auth_data = $("#mdg_auth_sms").serialize();
+
+
+			$.ajax({
+				url: "//bluepharmkorea.co.kr/program/member.mdgate.modify.pro.php",
+				type: "POST",
+				data: auth_data,
+				dataType: "json",
+				cache: false,
+				success: function(data) {
+
+					if (data.rst == 'success') {
+						$("#mdg_auth_idx").val(data.m_idx);
+
+						clearInterval(countInterval);
+						$(".timer").text("03:00");
+						countDown(180);
+
+						$(".inputBx.authTel .btn span").text("재요청");
+						$(".inputBx.authNum #mdg_auth_num").val("").focus();
+
+					}
+					$("#mdg_auth_mode").val("");
+					alert(data.msg);
+				},
+
+
+			});
+
+
+		}
+
+		//인증번호 확인
+		function authcheck() {
+
+			if ($("#mdg_auth_idx").val() == '') {
+				alert("인증문자를 발송해주세요.");
+				$("#mdg_auth_idx").focus();
+				return false;
+			}
+			if ($("#mdg_auth_num").val() == '' || $('#mdg_auth_num').val().length != 4) {
+				alert("인증번호 4자리를 입력해주세요.");
+				$("#mdg_auth_num").focus();
+				return false;
+			}
+
+			$("#mdg_auth_mode").val("mdg_auth_chk");
+			var auth_data = $("#mdg_auth_sms").serialize();
+
+
+			$.ajax({
+				url: "//bluepharmkorea.co.kr/program/member.mdgate.modify.pro.php",
+				type: "POST",
+				data: auth_data,
+				dataType: "json",
+				cache: false,
+				success: function(data) {
+
+					$("#mdg_auth_mode").val("");
+
+					if (data.rst == 'success') {
+						$("#mdg_modi_idx").val(data.m_idx);
+						mdg_popContainerShow('03');
+					} else {
+
+						alert(data.msg);
+						return false;
+					}
+
+				},
+
+
+			});
+		}
+
+		function startCountDown(seconds, callback) {
+			callback();
+			countInterval = setInterval(callback, seconds * 1000);
+			return countInterval;
+		}
+
+		//팝업 OPEN
+		function mdg_popCommonshow() {
+			mdg_popContainerShow('01');
+			$(".popup_common").fadeIn();
+			$("html,body").css("overflow", "hidden");
+		}
+
+		//팝업 CLOSE
+		function mdg_popCommonHide() {
+			//아이디, 패스워드 변경중에는 닫을수없음
+			if( $("#mdg_submit_chk").val() == 1 ){
+				alert("회원정보 변경 중에는 닫을 수 없습니다.\n잠시만 기다려주세요.");
+				return false;				
+
+			}
+
+			input_reset();
+			$(".popup_common").fadeOut();
+			$("html,body").css("overflow", "auto");
+		}
+
+
+		//팝업 -> 컨텐츠영역 오픈
+		function mdg_popContainerShow(idx) {
+			$(".inputBx.authTel .btn span").text("인증번호 전송");
+			var c_id = "#pop_medi" + idx;
+			$(".pop_container").hide();
+			$(c_id).show();
+
+		}
+
+		//input값 초기화
+		//현재 팝업 CLOSE시 실행
+		function input_reset() {
+
+			//인증문자발송 폼INPUT 초기화
+			$("#mdg_auth_idx").val('');
+			$("#mdg_auth_name").val('');
+			$("#mdg_auth_lno").val('');
+			$("#mdg_auth_tel").val('');
+			$("#mdg_auth_num").val('');
+
+			//회원정보입력 폼INPUT 초기화
+			$("#mdg_modi_idx").val('');
+			$("#mdg_modi_uid").val('');
+			$("#mdg_submit_chk").val('');			
+			$("#mdg_modi_uid_chk").val('');
+			$("#mdg_modi_pw").val('');
+			$("#mdg_modi_repw").val('');
+		}
+
+
+		// 아이디 중복체크
+		$(document).on('click', '.js_id_overlap_check', function(e) {
+			e.preventDefault();
+			var _id = $('.js_join_id').val();
+			_id = _id.trim();
+			$('.js_join_id').val(_id);
+			if (!_id) {
+				alert('아이디를 입력해주세요.');
+				$('.js_join_id').focus();
+				return false;
+			}
+
+			//        var idReg = /^(?=.*\d)(?=.*[a-zA-Z])[0-9a-zA-Z]{6,20}$/g;
+			var idReg = /^[a-zA-Z]+[a-z0-9A-Z]{5,19}$/g;
+			if (!idReg.test($("input[name=join_id]").val())) {
+				alert("아이디는 영문자로 시작하는 6~20자 영문자 또는 숫자이어야 합니다.");
+				//alert('아이디는 영문, 숫자로 6자~20자 이내로 입력해주세요.');
+				return false;
+			}
+
+
+
+			$.ajax({
+				data: {
+					_mode: 'id_check',
+					_id: _id
+				},
+				type: 'POST',
+				cache: false,
+				url: '//bluepharmkorea.co.kr/program/member.join.pro.php',
+				success: function(data) {
+
+					// 전달된 데이터를 array로 변환
+					try {
+						var result = $.parseJSON(data);
+					} catch (e) {
+						alert('통신중 에러가 발생하였습니다.');
+						if (typeof console === 'object') console.log(data);
+						return;
+					}
+
+					if (result['msg']) {
+						var msg = result['msg'];
+						msg = msg.replace(/\\n/gi, '\n');
+					}
+					if (result['alert']) {
+						var re_alert = result['alert'];
+						re_alert = re_alert.replace(/\\n/gi, '\n');
+					}
+
+					if (result['result'] == 'success') {
+						$('.js_join_id_check').val(1);
+						alert(msg);
+
+						// alert 안내가 있다면
+						if (re_alert && re_alert != '') alert(re_alert);
+					} else {
+						$('.js_join_id_check').val('');
+						alert(msg);
+
+						// 아이디 항목에 포커스 주기
+						$('.js_join_id').focus();
+
+						// 다시 들어간 포커스를 글자 맨뒤로 밀기 위한 처리
+						$('.js_join_id').val('');
+						$('.js_join_id').val(_id);
+
+						// alert 안내가 있다면
+						if (re_alert && re_alert != '') alert(re_alert);
+					}
+				}
+			});
+		});
+
+		// 아이디 중복체크 후 입력 값 바뀌면 다시 검증
+		$('.js_join_id').keyup(function() {
+			$('.js_join_id_check').val('');
+		});
+
+
+
+		$(document).ready(function() {
+			// - 휴대폰 검증
+			jQuery.validator.addMethod("htel_check", function(value, element) {
+				//var pattern = /^01([0|1|6|7|8|9]?)-?([0-9]{3,4})-?([0-9]{4})$/;
+				var pattern = /^(01[016789]{1}|02|0[3-9]{1}[0-9]{1})?([0-9]{3,4})?([0-9]{4})$/;
+
+				return this.optional(element) || pattern.test(value);
+
+			}, "휴대폰번호 형식이 유효하지않습니다.");
+
+			// - 영문+숫자 - 특정위치에서 alphanumeric가 증발하는 경우 있음으로 재지정
+			jQuery.validator.addMethod("alphanumeric", function(value, element) {
+				var pattern = /[0-9a-zA-Z]/i;
+
+				var chk_num = value.search(/[0-9]/g);
+				var chk_eng = value.search(/[a-z]/ig);
+
+				if (chk_num < 0 || chk_eng < 0) {
+					return false;
+				}
+
+				return this.optional(element) || pattern.test(value);
+			}, "영문, 숫자로 입력해주세요");
+
+			// - 이메일 검증
+			jQuery.validator.addMethod("email_check", function(value, element) {
+				var pattern = /[0-9a-zA-Z][_0-9a-zA-Z-]*@[_0-9a-zA-Z-]+(\.[_0-9a-zA-Z-]+){1,2}$/i;
+				return this.optional(element) || pattern.test(value);
+			}, "이메일 형식이 유효하지않습니다.");
+
+			// - 전화번호 검증
+			jQuery.validator.addMethod("tel_check", function(value, element) {
+
+				if (value.length == 8) {
+					var pattern = /^\d{4}\d{4}$/;
+				} else {
+					var pattern = /^\d{2,3}\d{3,4}\d{4}$/;
+				}
+
+				return this.optional(element) || pattern.test(value);
+			}, "전화번호 형식이 유효하지않습니다.");
+
+			// - 영문+숫자 - 특정위치에서 alphanumeric가 증발하는 경우 있음으로 재지정
+			jQuery.validator.addMethod("alphanumeric", function(value, element) {
+				var pattern = /[0-9a-zA-Z]/i;
+
+				var chk_num = value.search(/[0-9]/g);
+				var chk_eng = value.search(/[a-z]/ig);
+
+				if (chk_num < 0 || chk_eng < 0) {
+					return false;
+				}
+
+				return this.optional(element) || pattern.test(value);
+			}, "영문, 숫자로 입력해주세요");
+
+			// 벨리데이션
+			$('#mdg_modi_frm').validate({
+				ignore: 'input[type=text]:hidden',
+				rules: {
+					join_id: {
+						required: true,
+						minlength: 6						,
+							maxlength: 20						
+					},
+					join_id_check: {
+						required: true
+					},
+					join_pw: {
+						required: true,
+						minlength: 6												,
+							upper_alpha: 1												,
+							special_string: 1						,
+						alphanumeric: true
+					},
+					join_repw: {
+						required: true,
+						minlength: 6												,
+							upper_alpha: 1												,
+							special_string: 1						,
+						equalTo: '.js_join_pw',
+						alphanumeric: true
+					},
+
+				},
+				messages: {
+					join_id: {
+						required: '아이디를 입력해주세요',
+						minlength: '아이디는 최소 6자 이상 입력해주세요'
+						,
+							maxlength: '아이디는 최대 20자 이하로 입력해주세요'
+						
+,
+						alphanumeric: '아이디는 영문, 숫자로 입력해주세요'
+					},
+					join_id_check: {
+						required: '아이디 중복검사를 해주세요'
+					},
+					join_pw: {
+						required: '비밀번호를 입력해주세요',
+						minlength: '비밀번호는 6자 이상 입력해주세요'
+												,
+							upper_alpha: '비밀번호에는 대문자가 1개 이상 포함되어야합니다'
+												,
+							special_string: '비밀번호에는 특수문자(~!@#$%^&*()_+|<>?:{})가 1개 이상 포함되어야합니다'
+						,
+						alphanumeric: '비밀번호는 영문, 숫자로 입력해주세요'
+					},
+					join_repw: {
+						required: '비밀번호 확인을 입력해주세요',
+						minlength: '비밀번호는 6자 이상 입력해주세요'
+												,
+							upper_alpha: '비밀번호에는 대문자가 1개 이상 포함되어야합니다'
+												,
+							special_string: '비밀번호에는 특수문자(~!@#$%^&*()_+|<>?:{})가 1개 이상 포함되어야합니다'
+						,
+						equalTo: '비밀번호가 일치하지않습니다',
+						alphanumeric: '비밀번호는 영문, 숫자로 입력해주세요'
+					},
+
+				},
+				submitHandler: function(form) {
+
+					if ($("#mdg_submit_chk").val() == 1) {
+						alert("회원정보 변경중입니다.\n잠시만 기다려주세요.");
+						return false;
+					}
+
+
+					if ($("#mdg_modi_idx").val() == '') {
+						alert("잘못된 접근입니다.");
+						return false;
+					}
+
+					$("#mdg_submit_chk").val(1);
+					$("#mdg_box_loading").show();
+
+					var frm_data = $("#mdg_modi_frm").serialize();
+					$.ajax({
+						url: "//bluepharmkorea.co.kr/program/member.mdgate.modify.pro.php",
+						type: "POST",
+						data: frm_data,
+						dataType: "json",
+
+						success: function(data) {
+
+							$("#mdg_submit_chk").val('');
+							$("#mdg_box_loading").hide();
+							if (data.rst == 'success') {
+
+								$.each ( data.rst_m_info , function (index, el) {
+									$("#rst_"+index).val(el);
+
+								});
+								mdg_popContainerShow('04');
+
+							} else {
+
+								alert(data.msg);
+								return false;
+							}
+
+
+						},
+
+
+					});
+
+
+				},
+			});
+
+
+		});
+		</script>
+
+</div>		<!-- 메디게이트 회원 재등록 안내 팝업 -->
+
+		<div class="loginWrap" style="top: 0px;">
+			<div class="logBox">
+				<div class="logContent">
+					<div class="log_c_title">
+						<font>병원과 의사만을 위한</font>
+						<p>블루팜코리아 온라인 스토어</p>
+						<span>국내 1위 전문의약품 &amp; 의약외품 브랜드스토어</span>
+					</div>
+					<div class="log_c_cont">
+						<div class="bannerSlide">
+							<div class="swiper-container introSw swiper-container-horizontal swiper-container-autoheight">
+								<div class="swiper-wrapper" style="height: 451px; transform: translate3d(-470px, 0px, 0px); transition-duration: 0ms;"><div class="swiper-slide swiper-slide-duplicate swiper-slide-prev" data-swiper-slide-index="4" style="width: 470px;">
+												<a href="javascript:void(0)" onclick="new_banner_random_click('797' , '2-1-1' ,'', '_blank', 'C');">
+													<img src="https://bluepharmkorea.co.kr/upfiles/banner/512289781.jpg">
+												</a>
+											</div>
+																				<div class="swiper-slide swiper-slide-active" data-swiper-slide-index="0" style="width: 470px;">
+												<a href="javascript:void(0)" onclick="new_banner_random_click('2435' , '2-1-1' ,'https://bluepharmkorea.co.kr/?pn=vaccine/vaccine', '_blank', 'C');">
+													<img src="https://bluepharmkorea.co.kr/upfiles/banner/1751007019_DXsEF_.jpg">
+												</a>
+											</div>
+										
+																				<div class="swiper-slide swiper-slide-next" data-swiper-slide-index="1" style="width: 470px;">
+												<a href="javascript:void(0)" onclick="new_banner_random_click('802' , '2-1-1' ,'/?pn=detail_page/bluemembers', '_blank', 'C');">
+													<img src="https://bluepharmkorea.co.kr/upfiles/banner/1742260130_hsIep_.jpg">
+												</a>
+											</div>
+										
+																				<div class="swiper-slide" data-swiper-slide-index="2" style="width: 470px;">
+												<a href="javascript:void(0)" onclick="new_banner_random_click('801' , '2-1-1' ,'https://edrug.humedix.kr/', '_blank', 'C');">
+													<img src="https://bluepharmkorea.co.kr/upfiles/banner/1741049186_i9spU_.jpg">
+												</a>
+											</div>
+										
+																				<div class="swiper-slide openMove" data-swiper-slide-index="3" style="width: 470px;">
+												<a href="javascript:void(0)" onclick="new_banner_random_click('800' , '2-1-1' ,'', '_blank', 'C');">
+													<img src="https://bluepharmkorea.co.kr/upfiles/banner/1740545901_DZZoz_.jpg">
+												</a>
+											</div>
+										
+																				<div class="swiper-slide swiper-slide-duplicate-prev" data-swiper-slide-index="4" style="width: 470px;">
+												<a href="javascript:void(0)" onclick="new_banner_random_click('797' , '2-1-1' ,'', '_blank', 'C');">
+													<img src="https://bluepharmkorea.co.kr/upfiles/banner/512289781.jpg">
+												</a>
+											</div>
+										
+																	<div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-active" data-swiper-slide-index="0" style="width: 470px;">
+												<a href="javascript:void(0)" onclick="new_banner_random_click('2435' , '2-1-1' ,'https://bluepharmkorea.co.kr/?pn=vaccine/vaccine', '_blank', 'C');">
+													<img src="https://bluepharmkorea.co.kr/upfiles/banner/1751007019_DXsEF_.jpg">
+												</a>
+											</div></div>
+								<div class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets"><span class="swiper-pagination-bullet swiper-pagination-bullet-active" tabindex="0" role="button" aria-label="Go to slide 1"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 2"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 3"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 4"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 5"></span></div>
+							<span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+						</div>
+						<div class="newsLinkSlide">
+							<div class="nlTop">
+								<div class="newsSources">
+									<p style="display: block;">공감언론 뉴시스</p>
+								    <p style="display: none;">공감언론 뉴시스</p>
+									<p style="display: none;">공감언론 뉴시스</p>
+									<!--p>이투데이</p>
+									<p>P팜뉴스</p>
+									<p>MedicalTimes</p-->
+								</div>
+								<ul class="newsPage"><li class="on"></li><li></li><li></li></ul>
+							</div>
+							<div class="swiper-container newsLinkSw swiper-container-vertical swiper-container-autoheight">
+								<div class="swiper-wrapper" style="height: 88px; transform: translate3d(0px, -88px, 0px); transition-duration: 0ms;"><div class="swiper-slide swiper-slide-duplicate swiper-slide-prev" data-swiper-slide-index="2" style="height: 88px;">
+										<a href="https://www.newsis.com/view/NISX20250429_0003157516" target="_blank">
+											<div class="imgBox"><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/news_link_img48.jpg"></div>
+											<div class="txtBox">
+												<h2>블루엠텍, 의약품 유통업계 후불결제 서비스 출시</h2>
+												<p>[2025.04.29]</p>
+											</div>
+										</a>
+									</div>
+								    <div class="swiper-slide swiper-slide-active" data-swiper-slide-index="0" style="height: 88px;">
+										<a href="https://www.newsis.com/view/NISX20250630_0003232132" target="_blank">
+											<div class="imgBox"><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/news_link_img41.jpg"></div>
+											<div class="txtBox">
+												<h2>블루엠텍, AI 내재화 지원 사업 최종 선정</h2><br>
+												<p>[2025.06.30]</p>
+											</div>
+										</a>
+									</div>
+								    <!-- 메디포뉴스 -->
+									<div class="swiper-slide swiper-slide-next" data-swiper-slide-index="1" style="height: 88px;">
+										<a href="https://www.newsis.com/view/NISX20250507_0003165470" target="_blank">
+											<div class="imgBox"><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/news_link_img41.jpg"></div>
+											<div class="txtBox">
+												<h2>블루엠텍 "지난달 위고비 유통 매출 60억 달성"</h2><br>
+												<p>[ 2025.05.07 ]</p>
+											</div>
+										</a>
+									</div>
+									<!-- 이투데이 -->
+									<div class="swiper-slide swiper-slide-duplicate-prev" data-swiper-slide-index="2" style="height: 88px;">
+										<a href="https://www.newsis.com/view/NISX20250429_0003157516" target="_blank">
+											<div class="imgBox"><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/news_link_img48.jpg"></div>
+											<div class="txtBox">
+												<h2>블루엠텍, 의약품 유통업계 후불결제 서비스 출시</h2>
+												<p>[2025.04.29]</p>
+											</div>
+										</a>
+									</div>
+								    <!-- 이투데이 -->
+									
+									
+								<div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-active" data-swiper-slide-index="0" style="height: 88px;">
+										<a href="https://www.newsis.com/view/NISX20250630_0003232132" target="_blank">
+											<div class="imgBox"><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/news_link_img41.jpg"></div>
+											<div class="txtBox">
+												<h2>블루엠텍, AI 내재화 지원 사업 최종 선정</h2><br>
+												<p>[2025.06.30]</p>
+											</div>
+										</a>
+									</div></div>
+							<span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+						</div>
+						<ul class="siteInfoBox">
+							<li>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/new/logIcon01.png">
+								<p>01</p>
+								<span>블루팜코리아 <b>(의약품 냉장배송)</b></span>
+								<font>국내외 최다 전문의약품 취급</font>
+							</li>
+							<li>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/new/logIcon02.png">
+								<p>02</p>
+								<span>뷰티 에스테틱 존</span>
+								<font>필러/톡신, 화장품, 미용기기 등</font>
+							</li>
+							<li>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/new/logIcon03.png">
+								<p>03</p>
+								<span>메디컬 디바이스 존</span>
+								<font>진단기기, 의료기기, 의료용품 등</font>
+							</li>
+							<li>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/new/logIcon04.png">
+								<p>04</p>
+								<span>쇼핑&amp;플레이</span>
+								<font>골프, 여행, 사무용품, 가전 등</font>
+							</li>
+							<li>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/new/logIcon06.png">
+								<p>05</p>
+								<span>바로배송 서비스</span>
+								<font>오늘 주문, 오늘 도착<br><span>서울 전 지역 서비스 중, 순차적 지역 확대 예정</span></font>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="logForm">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/new/logo.png" class="lfLogo" alt="블루팜코리아 병의원 의약품 전문 쇼핑몰">
+										<form action="/program/member.login.pro.php" class="js_login_form" method="post" autocomplete="off">
+						<input type="hidden" name="_mode" value="login">
+						<input type="hidden" name="_submode" value="relogin">
+						<input type="hidden" name="_rurl" value="/">
+
+						<div class="lfInput">
+							<input type="text" class="text" id="login_id" name="login_id" required="" tabindex="1" placeholder="아이디">
+							<input type="password" class="text" id="login_password" name="login_password" value="" placeholder="비밀번호" required="" tabindex="2">
+						</div>
+						<div class="idSave">
+							<label><input type="checkbox" class="checkbox" name="login_id_chk" value="Y" id="saveId">아이디 기억하기</label>
+						</div>
+						<div class="lfBtn">
+							<div class="logSubmit"><button type="submit"><em>로그인</em></button></div>
+							<span class="joinMove">회원가입</span>
+							</div>
+						<div class="lfLink">
+							<a href="/?pn=member.find.form"><span>아이디/비밀번호 찾기</span></a>
+													</div>
+					</form>
+
+					<div class="customer">
+						<div>
+							<p>고객 상담</p>
+							<span>
+								<font>Tel. 1522-2159</font><br>E-mail. cs@bluemtec.com
+							</span>
+						</div>
+						<strong>상담: 평일 09~17시(13~14시 제외) / 휴무 : 토,일 및 공휴일</strong>
+					</div>
+					<div class="logCopy">ⓒ BLUEMTEC All RIGHTS RESERVED.</div>
+				</div>
+			</div>
+			<div class="scrollIcon">
+				<div class="icon"></div>
+				<p>미리보기</p>
+			</div>
+			<div class="logBgBox">
+				<div id="bg3">
+					<div class="logo"></div>
+					<div class="color"></div>
+				</div>
+							</div>
+		</div>
+
+		<div class="landingWrap">
+			<div class="lwHeader">
+				<div class="inner">
+					<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/new/landingLogo.png">
+					<ul class="lwTab">
+						<li class="on"><span>블루팜코리아 소개</span></li>
+						<li><span>차별화된 서비스</span></li>
+						<li><span>회원혜택</span></li>
+						<!--li><a href="https://bluemtec.com/" target="_blank">회사소개</a></li-->
+						<li><a href="https://bluemtec.com/ad/" target="_blank">광고 및 제휴</a></li>
+						<li class="new"><span>프리미엄 개원존</span></li>
+					</ul>
+					<div class="moveBtn">
+						<div class="logMove">
+							<div>
+								<p>로그인</p>
+							</div>
+						</div>
+						<div class="lwJoinMove">
+							<div>
+								<p>회원가입</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="lwContainer">
+				<div class="lwContent show" style="display: block;">
+					<div class="i01_visual iContent">
+						<div class="visualInner inner">
+							<p>국내 최초 병의원전용<br>원내 전문의약품<br>온라인 스토어<br>블루팜코리아</p>
+							<div class="vis_join_btn">
+																	<span>* 해당하는 회원유형을 선택해주세요.</span>
+									<a href="/?pn=member.join.agree.renew&amp;join_type=business">
+										<div class="vis_j_btn">
+											<font>병원회원으로 가입하기</font>
+											<b>사업자정보와 요양기관번호가 필요하며,<br>모든 서비스 이용하실 수 있습니다.</b>
+											<div></div>
+										</div>
+									</a>
+									<div class="vis_j_btn vis_j_info_btn">
+										<font>의사회원으로 가입하기</font>
+										<b>의사면허를 소지한 비사업자회원으로<br>전문의약품 구매를 제외한 이용이 가능합니다.</b>
+										<div></div>
+									</div>
+															</div>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_visual_bg.png" class="i01_visual_bg">
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_visual_1.png" class="i01_visual_img">
+						</div>
+					</div>
+					<div class="i01_cont01 iContent inner">
+						<p class="i01_c1_title">인공지능형 의약품 플랫폼 <span>블루팜코리아</span>는?</p>
+						<div class="i01_c1_info">
+							<div>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_icon01.png">
+								<p>원내 의약품/백신류 <span>국내 최다</span> 취급</p>
+								<font>블루팜코리아는 1만여개 이상의 다양한 원내의약품과<br>국내외 유명 제약사의 승인된 온라인 공식판매처로서 다양한 백신류를<br>오프라인 대비 합리적인 가격으로, <b>필요한 수량만큼만(소량/대량 구매)</b><br>구매하실 수 있어 경제적입니다.</font>
+							</div>
+							<div>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_icon02.png">
+								<p>의료용품/ 라이프스타일 운영</p>
+								<font>원내의약품 외 병·의원에서 필요하신 모든 의료용품과 소모품, 건강기능식품,<br>사무용품 구매뿐 아니라 라이프스타일(여행, 스포츠, 생활용품, 가전, 건강식품 등)<br>서비스까지 편리하고, 할인된 가격으로 이용하실 수 있습니다.<br>블루팜코리아는 회원님의 병원 운영과 더불어 즐겁고 건강한 생활까지 생각합니다!</font>
+							</div>
+						</div>
+					</div>
+					<div class="i01_cont08 iContent">
+						<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_bg.jpg" class="bgImg">
+						<div class="i01_c8_inner inner">
+							<p>전국 어디로든,<br>완벽한 <span>콜드체인 배송 시스템</span> 구축<br><span>실시간 배송조회</span> 서비스 제공</p>
+							<font>블루팜코리아의 완벽한 콜드체인 배송시스템으로<br>주문하신 생물학적 제제, 냉장 의약품의 실시간 조회가 가능하며<br>안전하게 수령하실 수 있습니다. (온도 로그 제공)</font>
+							<ul>
+								<li><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img08_1.jpg"></li>
+								<li><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img08_2.jpg"></li>
+								<li><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img08_3.jpg"></li>
+								<li><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img08_4.jpg"></li>
+							</ul>
+						</div>
+					</div>
+					<div class="i01_cont09 iContent">
+						<div class="i01_c9_title">
+							<p><span>공식 제휴를</span> 통한 <span>브랜드관</span> 운영</p>
+							<font>블루팜코리아는 국내외 다양한 제약사와의 공식 제휴를 통해 경쟁력있는 가격으로 의약품을 공급합니다.<br>블루팜코리아에서 보다 안전하고 믿을 수 있는 제품으로 구매비용을 절감하세요<i>!</i></font>
+						</div>
+						<div class="i01_c9_info inner">
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo01.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo02.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo03.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo04.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo05.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo06.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo07.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo08.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo10.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo11.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo12.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo13.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo14.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo15.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo16.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo17.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo32.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo19.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo20.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo21.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo23.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo24.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo25.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo18.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo27.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo28.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo29.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo30.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo31.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo33.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo34.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo35.jpg"></div>
+							<div><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/brand/logo36.jpg"></div>
+						</div>
+						<div class="bgBox">
+							<div></div>
+							<div></div>
+							<div></div>
+							<div></div>
+						</div>
+					</div>
+					<div class="i01_cont03 iContent">
+						<div class="i01_c3_inner inner">
+							<p>매월, 매주, 매시간 쏟아지는<br>수많은 혜택과 프로모션,<br>갑자기 찾아오는 타임딜까지<br><span>어떤 이벤트도 놓치지 마세요<i>!</i></span></p>
+							<font>블루팜코리아에는 매월 새로운 상품리스트로 기획전을 선보입니다.<br>정기적인 먼슬리 이벤트 외에도 위클리 이벤트, 오늘의 특가, 타임딜,<br>상담만 진행해도 사은품을 증정하는 등 다양한 프로모션을 진행합니다.</font>
+							<div class="i01_c_img_box">
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img01_1.png">
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img01_2.png">
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img01_3.png">
+							</div>
+						</div>
+					</div>
+					<div class="i01_cont04 iContent">
+						<div class="i01_c4_inner inner">
+							<p>최신 진료/처방 트렌드?<br>슬기로운 의료생활<br><span>웹심포지움 서비스<i>!</i></span></p>
+							<font>블루팜코리아에는 각 분야 최고의 의료 전문가들이 참여해<br>다양한 질환과 진료들의 주제들에 관한 최신 지견 및<br>진료 노하우를 공유하는 웹심포지움 서비스를 제공하고 있습니다.<br>듣고 싶은 강의를 선택만 해주세요!</font>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img02.png">
+							<div class="rightBox"></div>
+						</div>
+					</div>
+					<div class="i01_cont06 iContent">
+						<div class="i01_c6_inner inner">
+							<p>블루팜코리아에 대해 <span>더 자세히</span> 알고 싶으신가요?</p>
+							<div class="i01_c6_join_btn">
+								<a href="/?pn=member.join.agree.renew&amp;join_type=business">
+									<div class="i01_c6_j_btn">
+										<font>병원회원으로 가입하기</font>
+										<b>사업자정보와 요양기관번호가 필요하며,<br>모든 서비스 이용하실 수 있습니다.</b>
+										<div></div>
+									</div>
+								</a>
+								<a href="/?pn=member.join.agree.renew&amp;join_type=individual">
+									<div class="i01_c6_j_btn">
+										<font>의사회원으로 가입하기</font>
+										<b>의사면허를 소지한 비사업자회원으로<br>전문의약품 구매를 제외한 이용이 가능합니다.</b>
+										<div></div>
+									</div>
+								</a>
+							</div>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img04.png">
+						</div>
+						<div class="i01_c6_fake_left"></div>
+						<div class="i01_c6_fake_right"></div>
+					</div>
+					<div class="i01_cont07 iContent iContLast">
+						<div class="i01_c7_inner inner">
+							<div class="i01_c7_title">
+								<p>블루팜코리아 <span>
+										<font>앱 다운로드</font> 받기
+									</span></p>
+								<b>블루팜코리아 어플이 출시되었습니다.<br>할인 정보, 타임세일 알림, 깜짝 이벤트 등 실시간 혜택 안내<i>!</i><br>이제는 모바일 어플로 더욱 더 편리하게 이용하세요<i>!</i></b>
+								<strong>*모바일로 QR코드 스캔시 앱 다운로드 페이지로 이동합니다.</strong>
+							</div>
+							<div class="linkWrap">
+								<ul class="qrLink">
+									<li>
+										<p>블루팜코리아</p>
+										<div class="qr">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img07.png">
+										</div>
+									</li>
+									<li>
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/googlePlay.jpg" class="text">
+										<div class="qr">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/googlePlayQR.png">
+										</div>
+									</li>
+									<li>
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/appStore.jpg" class="text">
+										<div class="qr">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/appStoreQR.png">
+										</div>
+									</li>
+								</ul>
+								<ul class="snsLink">
+									<li>URL 공유</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linkfacebook(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_fb.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linktwitter(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_twitter.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linkkakao(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_katalk.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linkkakaostroy(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_kastory.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linknaverblog(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_blog.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linknaverband(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_band.png">
+										</a>
+									</li>
+									<li>
+										<a href="#none" onclick="linkCopy(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_link.png">
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="lwContent">
+					<div class="i02_visual iContent">
+						<div class="visualInner inner">
+							<p>오직, 블루팜코리아에서만<br>제공하는 서비스가 있습니다.</p>
+							<span>원하시는 의약품과 대체의약품을 보다 <font>빠르게 찾고</font><br>한번의 클릭으로 <font>간편하게 결제</font>하실 수 있습니다.<br>행정원장 <font>블루미</font>를 활용한 다양한 정보 분석도 가능하며<br>
+								<font>다양한 자체 프로모션과 커머스 상품</font>도 확인해보세요!
+							</span>
+
+							<div class="vis_img_box">
+								<div class="circle">
+									<div class="circleLeft">
+										<div class="ccov">
+											<div></div>
+										</div>
+									</div>
+									<div class="circleRight">
+										<div class="ccov">
+											<div></div>
+										</div>
+									</div>
+									<div class="sideCircle1"></div>
+									<div class="sideCircle2"></div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="i02_cont01 iContent">
+						<p>원하시는 제품을 보다 빠르게 찾아드려요<i>!</i></p>
+						<div class="i02_c1_info inner">
+							<div>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img01_1.png">
+								<span>01 동일성분검색</span>
+								<font>검색하신 의약품과 동일성분의 의약품을 찾아드립니다.<br>한 눈에 비교하여 원하시는 상품을 선택, 구매하실 수 있습니다.</font>
+							</div>
+							<div>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img01_3.png">
+								<span>02 이지서치존</span>
+								<font>진료과별 주요 질병 및 질환에 대한 주요 의약품을<br>클릭만으로 간편하고 다양하게 확인할 수 있는 서비스입니다.</font>
+							</div>
+						</div>
+					</div>
+
+															
+					<div class="i02_cont08 iContent">
+						<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_c8_bg.jpg" class="bgImg">
+						<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_c8_bg.png" class="bgImg2">
+						<div class="i02_c8_inner inner">
+							<p>골프, 여행, 생활용품까지<br><span>쇼핑 &amp; 플레이</span> 하세요<i>!</i></p>
+							<font>블루팜코리아에는 의약품 관련 상품 외에도<br>골프/ 여행/ 전자제품/ 식품/ 기프티콘 등 다양한 커머스 상품과<br>웹툰/OTT 제휴 서비스도 준비되어 있습니다.<br>매월 다양한 할인 이벤트 혜택도 경험해보세요!</font>
+							<div class="i02_c8_img_box">
+								<div class="giftBox">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_02.png" class="img2">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_02_line.png" class="img2_line">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_03.png" class="img3">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_04.png" class="img4">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_05.png" class="img5">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_06.png" class="img6">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_07.png" class="img7">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_08.png" class="img8">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_09.png" class="img9">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_10.png" class="img10">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_11.png" class="img11">
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_12.png" class="img12">
+								</div>
+								<div class="character">
+									<div class="img1"></div>
+									<div class="img1_sd"></div>
+								</div>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_13.png" class="img13">
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_14.png" class="img14">
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_15.png" class="img15">
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_16.png" class="img16">
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img08_17.png" class="img17">
+							</div>
+
+						</div>
+					</div>
+					<div class="i02_cont09 iContent">
+						<div class="i02_c9_inner">
+							<p><span>블루팜코리아 라이브 방송</span><br>할인과 혜택은 더 크게<i>!</i><br>시청만해도 사은품이 와르르<i>!</i></p>
+							<font>블루팜코리아는 전문 의약품 브랜드와의 공식 제휴를 통해<br>다양한 블.라.방 프로모션을 진행합니다.<br>비대면으로 자세한 제품 정보와 사은품을 확인하시고<br>합리적인 가격에 구매하세요!</font>
+							<div class="i02_c9_slide">
+								<div class="swiper-container i02_c9_sw swiper-container-horizontal swiper-container-autoheight">
+									<div class="swiper-wrapper" style="transition-duration: 0ms;"><div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-active" data-swiper-slide-index="3">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_4.jpg">
+										</div><div class="swiper-slide swiper-slide-duplicate" data-swiper-slide-index="4">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_5.jpg">
+										</div><div class="swiper-slide swiper-slide-duplicate" data-swiper-slide-index="5">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_6.jpg">
+										</div>
+										<div class="swiper-slide" data-swiper-slide-index="0">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_1.jpg">
+										</div>
+										<div class="swiper-slide" data-swiper-slide-index="1">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_2.jpg">
+										</div>
+										<div class="swiper-slide" data-swiper-slide-index="2">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_3.jpg">
+										</div>
+										<div class="swiper-slide" data-swiper-slide-index="3">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_4.jpg">
+										</div>
+										<div class="swiper-slide" data-swiper-slide-index="4">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_5.jpg">
+										</div>
+										<div class="swiper-slide" data-swiper-slide-index="5">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_6.jpg">
+										</div>
+									<div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-active" data-swiper-slide-index="0">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_1.jpg">
+										</div><div class="swiper-slide swiper-slide-duplicate" data-swiper-slide-index="1">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_2.jpg">
+										</div><div class="swiper-slide swiper-slide-duplicate" data-swiper-slide-index="2">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img09_3.jpg">
+										</div></div>
+								<span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+							</div>
+						</div>
+					</div>
+					<div class="i02_cont02 iContent">
+						<div class="i02_c2_inner inner">
+							<p>복잡하고 번거로운 결제?<br>이제 NO<i>!</i><br><span>간편한 블루페이</span> 하세요<i>!</i></p>
+							<font>블루페이는 블루팜코리아만의 간편 결제 수단입니다.<br>회원님의 ID로 블루팜코리아 내 모든 의약품과 의약외품, 컨텐츠를<br>번거로운 인증절차 없이 1초 클릭만으로 간편하게 결제하실 수 있습니다.<br>블루팜에서 안전하고 편리하게 주문하세요<i>!</i></font>
+							<b>* 최초 1회 결제정보 등록 필요</b>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img02.png" class="i02_c2_img">
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_icon01.png" class="i02_c2_icon">
+							<div class="rightBox"></div>
+						</div>
+					</div>
+					<div class="i02_cont03 iContent">
+						<div class="i02_c3_inner inner">
+							<p>깜빡하신 <span>NIP 환급금도</span><br>블루팜코리아에서<br>하나도 놓치지않고 <span>돌려드립니다<i>!</i></span></p>
+							<font>블루팜코리아에서 주문하신 제품 중 보건소에 신고하신 국가필수예방접종(NIP) 중<br>상환결정된 수량은 하나도 놓치지 않고 돌려드립니다<i>!</i><br>대상 의약품을 모르셔도 지정 의료기관이라면 팝업으로 안내드리며<br>정확하고 간편한 환급을 위해 NIP환급조회 서비스를 제공합니다.</font>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img03.png">
+						</div>
+					</div>
+					<div class="i02_cont05 iContent">
+						<div class="i02_c5_inner inner">
+							<p>블루팜코리아에 대해 <span>더 자세히</span> 알고싶으신가요?</p>
+							<div class="i02_c5_join_btn">
+								<a href="/?pn=member.join.agree&amp;join_type=business">
+									<div class="i02_c5_j_btn">
+										<font>병원회원으로 가입하기</font>
+										<b>사업자정보와 요양기관번호가 필요하며,<br>모든 서비스 이용하실 수 있습니다.</b>
+										<div></div>
+									</div>
+								</a>
+								<a href="/?pn=member.join.agree&amp;join_type=individual">
+									<div class="i02_c5_j_btn">
+										<font>의사회원으로 가입하기</font>
+										<b>의사면허를 소지한 비사업자회원으로<br>전문의약품 구매를 제외한 이용이 가능합니다.</b>
+										<div></div>
+									</div>
+								</a>
+							</div>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i02_img05.png">
+						</div>
+						<div class="i02_c5_fake_left"></div>
+						<div class="i02_c5_fake_right"></div>
+					</div>
+					<div class="i02_cont06 iContent iContLast">
+						<div class="i02_c6_inner inner">
+							<div class="i02_c6_title">
+								<p>블루팜코리아 <span>
+										<font>앱 다운로드</font> 받기
+									</span></p>
+								<b>블루팜코리아 어플이 출시되었습니다.<br>할인 정보, 타임세일 알림, 깜짝 이벤트 등 실시간 혜택 안내<i>!</i><br>이제는 모바일 어플로 더욱 더 편리하게 이용하세요<i>!</i></b>
+								<strong>*모바일로 QR코드 스캔시 앱 다운로드 페이지로 이동합니다.</strong>
+							</div>
+							<div class="linkWrap">
+								<ul class="qrLink">
+									<li>
+										<p>블루팜코리아</p>
+										<div class="qr">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img07.png">
+										</div>
+									</li>
+									<li>
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/googlePlay.jpg" class="text">
+										<div class="qr">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/googlePlayQR.png">
+										</div>
+									</li>
+									<li>
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/appStore.jpg" class="text">
+										<div class="qr">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/appStoreQR.png">
+										</div>
+									</li>
+								</ul>
+								<ul class="snsLink">
+									<li>URL 공유</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linkfacebook(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_fb.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linktwitter(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_twitter.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linkkakao(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_katalk.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linkkakaostroy(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_kastory.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linknaverblog(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_blog.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linknaverband(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_band.png">
+										</a>
+									</li>
+									<li>
+										<a href="#none" onclick="linkCopy(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_link.png">
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="lwContent">
+					<div class="i03_visual iContent">
+						<div class="visualInner inner">
+							<div class="visTxt">
+								<p>신규가입시 할인쿠폰 지급<i>!</i><br>멤버십, 예치금, 포인트제도, 제휴카드 혜택 등<br>다채롭게 준비했습니다.</p>
+								<span>블루팜코리아에서 준비한 통 큰 혜택 모두 받아보세요<i>!</i></span>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_vis_icon.png">
+							</div>
+							<div class="visBgBox">
+								<div class="line1"></div>
+								<div class="line2"></div>
+								<div class="line3"></div>
+								<div class="line4"></div>
+								<div class="line5"></div>
+								<div class="line6"></div>
+								<div class="line7"></div>
+								<div class="line8"></div>
+								<div class="line9"></div>
+								<div class="line10"></div>
+								<div class="circle"></div>
+
+								<div class="text-box">
+									<div class="text-wrap">
+										<svg width="781" height="140" viewBox="0 0 781 140" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="hi-there" enable-background="new 0 0 404.7 354">
+											<text class="text1" x="0" y="96">B</text>
+											<text class="text2" x="99" y="96">l</text>
+											<text class="text3" x="139" y="96">u</text>
+											<text class="text4" x="226" y="96">e</text>
+											<text class="text5" x="319" y="96">p</text>
+											<text class="text6" x="412" y="96">h</text>
+											<text class="text7" x="500" y="96">a</text>
+											<text class="text8" x="594" y="96">r</text>
+											<text class="text9" x="662" y="96">m</text>
+										</svg>
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_vis_txt_img.png" class="txt_img">
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_vis_txt_icon.png" class="txt_icon">
+									</div>
+								</div>
+
+							</div>
+
+						</div>
+					</div>
+					<div class="i03_cont01 iContent">
+						<div class="i03_c1_inner inner">
+							<p><span>블루팜코리아 신규가입</span>시<br><span>회원 축하 할인쿠폰</span> 지급<i>!</i><br><span>상품 할인 혜택 지금 받아가세요<i>!</i></span></p>
+							<font>블루팜코리아는 신규 가입 시,<br>회원 축하 할인쿠폰을 지급합니다.<br>회원님을 위한 다양한 혜택을 놓치지 마세요<i>!</i></font>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img01_1.png" class="i03_c1_img01">
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img01_2.png" class="i03_c1_img02">
+						</div>
+					</div>
+					<div class="i03_cont08 iContent">
+						<div class="i03_c8_inner inner">
+							<p>내가 원하는 <span>멤버십 혜택</span><br><span>BLUEMEMBERS</span>에서<br>이제 <span>직접 선택하세요<i>!</i></span></p>
+							<font>블루멤버스는 블루팜코리아만의 특별한 멤버십으로<br>나에게 맞는 포인트 적립률과 쿠폰 혜택을 직접 선택하실 수 있습니다.<br>원하는 혜택 선택하시고 똑똑한 구매하세요<i>!</i></font>
+							<ul>
+								<li>
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img08_1.png">
+									<b>GOLD</b>
+								</li>
+								<li>
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img08_2.png">
+									<b>PLATINUM</b>
+								</li>
+								<li>
+									<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img08_3.png">
+									<b>DIAMOND</b>
+								</li>
+							</ul>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img08_4.png" class="bgImg">
+						</div>
+					</div>
+
+										
+					<div class="i03_cont03 iContent">
+						<p>예치금 서비스 &amp; 포인트 혜택 운영</p>
+						<span>예치금 충전시 <font>충전 금액의 최대 5%의 추가 적립금을 지급합니다.</font><br>결제정보 입력/승인 필요없이 클릭 한 번으로 간편하고 빠르게 구매까지 완벽!</span>
+						<div class="i03_c3_cont">
+							<div class="i03_c3_c_box">
+								<div><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img03_1.jpg"></div>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img03_4.png" class="icon">
+							</div>
+							<div class="i03_c3_c_box">
+								<div><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img03_2.jpg"></div>
+							</div>
+							<div class="i03_c3_c_box">
+								<div><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img03_3.jpg"></div>
+							</div>
+						</div>
+					</div>
+					<div class="i03_cont04 iContent">
+						<div class="i03_c4_inner inner">
+							<p>병·의원을 위한 막강 대표카드<br><span>블루팜코리아</span> X <span>IBK기업은행</span><br><span>제휴카드로 캐시백</span> 받으세요<i>!</i></p>
+							<font><b>혜택 01.</b>결제 건당 캐시백 최대 1.5% or 포인트 1% 캐시백</font>
+							<font><b>혜택 02.</b>골프 무료부킹/ 공항 라운지 서비스</font>
+							<font><b>혜택 03.</b>무이자할부 혜택</font>
+							<font><b>혜택 04.</b>통신, 주유, 영화, 외식, 놀이공원 할인 등</font>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img04_1.png" class="i03_c4_img01">
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img04_2.png" class="i03_c4_img02">
+						</div>
+					</div>
+					<div class="i03_cont06 iContent">
+						<div class="i03_c6_inner inner">
+							<p>블루팜코리아에 대해 <span>더 자세히</span> 알고싶으신가요?</p>
+							<div class="i03_c6_join_btn">
+																	<a href="/?pn=member.join.agree&amp;join_type=business">
+										<div class="i03_c6_j_btn">
+											<font>병원회원으로 가입하기</font>
+											<b>사업자정보와 요양기관번호가 필요하며,<br>모든 서비스 이용하실 수 있습니다.</b>
+											<div></div>
+										</div>
+									</a>
+									<a href="/?pn=member.join.agree&amp;join_type=individual">
+										<div class="i03_c6_j_btn">
+											<font>의사회원으로 가입하기</font>
+											<b>의사면허를 소지한 비사업자회원으로<br>전문의약품 구매를 제외한 이용이 가능합니다.</b>
+											<div></div>
+										</div>
+									</a>
+															</div>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i03_img06.png">
+						</div>
+						<div class="i03_c6_fake_left"></div>
+						<div class="i03_c6_fake_right"></div>
+					</div>
+					<div class="i03_cont07 iContent iContLast">
+						<div class="i03_c7_inner inner">
+							<div class="i03_c7_title">
+								<p>블루팜코리아 <span>
+										<font>앱 다운로드</font> 받기
+									</span></p>
+								<b>블루팜코리아 어플이 출시되었습니다.<br>할인 정보, 타임세일 알림, 깜짝 이벤트 등 실시간 혜택 안내<i>!</i><br>이제는 모바일 어플로 더욱 더 편리하게 이용하세요<i>!</i></b>
+								<strong>*모바일로 QR코드 스캔시 앱 다운로드 페이지로 이동합니다.</strong>
+							</div>
+							<div class="linkWrap">
+								<ul class="qrLink">
+									<li>
+										<p>블루팜코리아</p>
+										<div class="qr">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i01_img07.png">
+										</div>
+									</li>
+									<li>
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/googlePlay.jpg" class="text">
+										<div class="qr">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/googlePlayQR.png">
+										</div>
+									</li>
+									<li>
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/appStore.jpg" class="text">
+										<div class="qr">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/appStoreQR.png">
+										</div>
+									</li>
+								</ul>
+								<ul class="snsLink">
+									<li>URL 공유</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linkfacebook(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_fb.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linktwitter(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_twitter.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linkkakao(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_katalk.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linkkakaostroy(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_kastory.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linknaverblog(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_blog.png">
+										</a>
+									</li>
+									<li>
+										<a class="snsIco" href="#none" onclick="linknaverband(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_band.png">
+										</a>
+									</li>
+									<li>
+										<a href="#none" onclick="linkCopy(); return false;">
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/ico_link.png">
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="lwContent">
+					<script src="//bluepharmkorea.co.kr/skin/site/basic/landing/js/gsap-3.6.0.min.js"></script>
+					<script src="//bluepharmkorea.co.kr/skin/site/basic/landing/js/ScrollToPlugin-3.4.2.min.js"></script>
+					<script src="//bluepharmkorea.co.kr/skin/site/basic/landing/js/ScrollTrigger-3.4.2.min.js"></script>
+
+					<div class="i04_visual iContent">
+						<div class="visualInner">
+							<div>
+								<p><em>블루팜코리아</em>만이 제공 가능한</p>
+								<b>프리미엄 개원 서비스</b>
+								<span>국내외 다양한 제약사와 협력하여 쌓아온 의약품 취급과<br>유통에 대한 깊은 경험으로 당신만을 위한 서비스를 준비했습니다!</span>
+							</div>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_visual.png" class="vImg">
+						</div>
+					</div>
+
+					<div class="i04_cont01 iContent">
+						<div class="i04_c01_cg">
+							<div>부동산</div>
+							<div>채용</div>
+							<div>의료기기</div>
+							<div>마케팅</div>
+						</div>
+						<div class="i04_title">
+							<p>개원 시 이것 저것 신경 쓸 것도 많은데</p>
+							<b>초기에 필요한 <em>다양한 원내의약품과 용품</em> 준비를<br><em>한 번에, 편리하게</em> 할 수 있을까요?</b>
+						</div>
+						<div class="i04_c1_wrap inner">
+							<div class="i04_sb_wrap">
+								<div class="i04_sb_box sb01"><p>시간이 부족해...</p></div>
+								<div class="i04_sb_box sb02"><p>이게 저렴한게 맞을까?</p></div>
+								<div class="i04_sb_box sb02"><p>여러 사람 만나기 귀찮고~</p></div>
+								<div class="i04_sb_box sb01"><p>신경 쓸 것도 많은데 이것까지?</p></div>
+							</div>
+							<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_img01.png">
+						</div>
+					</div>
+					
+					<div class="i04_02_03_wrap">
+						<div class="i04_cont02 iContent">
+							<div class="i04_c2_bg">
+								<div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+								<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_arrow.png" class="arrow">
+							</div>
+							<div class="inner">
+								<div class="i04_title">
+									<p>블루팜코리아와 함께라면</p>
+									<b><em>전문적이고 편리하게</em> 할 수 있습니다!</b>
+								</div>
+								<div class="i04_c2_wrap">
+									<div class="i04_c2_box">
+										<div>
+											<p>전문적인<br>스페셜리스트가<br>함께합니다.</p>
+											<em>전 진료과별 다양한 의약품 취급,<br>유통에 관련된 다년간 경험을 보유한<br>스페셜리스트가 배정됩니다.</em>
+											<b>Specialized</b>
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_img02_1.png">
+										</div>
+									</div>
+									<div class="i04_c2_box">
+										<div>
+											<p>개원에 필요한<br>모든 의약품을 편리하게<br>준비 가능합니다.</p>
+											<em>제약사 및 유통사에게 직접 문의해야 할<br>번거로운 과정인 의약품 가격비교,<br>비용 절감 등의 과정을 해결해드립니다.</em>
+												<b>Convenient</b>
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_img02_2.png">
+										</div>
+									</div>
+									<div class="i04_c2_box">
+										<div>
+											<p>병의원 경영에 효율적으로,<br>지속적인 도움이<br>될 수 있습니다.</p>
+											<em>블루팜코리아의 전문 스페셜리스트가<br>개원부터 효율적 운영에 필요한<br>모든 분야에 관하여 지속적인 사후<br>지원을 약속합니다.</em>
+											<b>Efficient</b>
+											<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_img02_3.png">
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="i04_cont03 iContent">
+							<div class="i04_c3_wrap inner">
+								<div class="i04_title">
+									<p>블루팜코리아만이 할 수 있는</p>
+									<b>프리미엄 개원 서비스를 통해<br><em>차별화된 서비스</em>를 확인하세요.</b>
+									<span>블루팜코리아는 최초 개원에 필요한<br>전문 스페셜리스트가 방문하여 맞춤형 설계를 합니다.<br>이 후 온라인을 통해 편리하고 효율적으로 병의원 경영에 도움이 될 수 있는 방안을 제안합니다.</span>
+								</div>
+								<div class="i04_c3_cont">
+																		<div class="i04_c3_box">
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_c3_icon02.png">
+										<p>상담이 필요하다면?<br>찾아가는 방문서비스</p>
+										<em>원내의약품 스페셜리스트가<br>직접 방문하여 맞춤 상담을<br>진행합니다.</em>
+										<div>
+											<a href="javascript:oz_codipop_open()">바로가기</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="i04_cont04 iContent">
+						<div class="i04_title">
+							<b><em>개원의를 위해 준비한<br></em>서비스 프로세스</b>
+						</div>
+						<div class="i04_c4_wrap">
+							<div class="icon">
+								<span>
+									<b><em>1 ~ 3일 이내(영업일 기준)</em> 수도권 방문</b>
+								</span>
+								<dl>
+									<dd><div><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_c4_icon01.png"></div></dd>
+									<dd><div><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_c4_icon02.png"></div></dd>
+									<dd><div><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_c4_icon03.png"></div></dd>
+									<dd><div><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_c4_icon04.png"></div></dd>
+									<dd><div><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_c4_icon05.png"></div></dd>
+									<dd><div><img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_c4_icon06.png"></div></dd>
+								</dl>
+							</div>
+							<div class="txt inner">
+								<dl>
+									<dd>
+										<b>온라인 신청</b>
+										<em>아래 버튼을 통해<br>신청해주세요.</em>
+									</dd>
+									<dd>
+										<b>전문<br>스페셜리스트</b>
+										<em>원내의약품<br>전문 스페셜리스트와<br>함께합니다.</em>
+									</dd>
+									<dd>
+										<b>일정 확인</b>
+										<em>유선(또는 이메일)으로<br>일정을 확인합니다.</em>
+									</dd>
+									<dd>
+										<b>찾아가는<br>서비스</b>
+										<em>스페셜리스트가<br>직접 방문합니다.</em>
+									</dd>
+									<dd>
+										<b>의약품<br>초기 세팅</b>
+										<em>가격 비교부터<br>비용 절감까지<br>One-Stop!</em>
+									</dd>
+									<dd>
+										<b>사후관리</b>
+										<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/index/i04_icon03_3_7.png">
+										<em>온라인을 통해<br>필수구비품목을<br>관리하세요.</em>
+									</dd>
+								</dl>
+							</div>
+						</div>
+					</div>
+
+					
+					<div class="i04_cont06">
+						<div class="bg"></div>
+						<div class="txt">
+							<p>꽃길 같은 앞 날을 위해<br>블루팜코리아가 함께합니다.</p>
+							<em>블루팜코리아만이 제공 가능한 프리미엄 개원 서비스<br>지금 바로 신청해 주세요!</em>
+						</div>
+					</div>
+					
+					<div class="i04_fix_btn">
+						<div>
+							<p>지금 바로 <em>One-Stop 세팅</em> 신청해보세요!</p>
+							<a href="javascript:oz_codipop_open()"><b>신청하기</b></a>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+
+				<div class="wrap_chatbot">
+			<button type="button" class="btn_chatbot">
+				<div class="icon">
+					<img src="//bluepharmkorea.co.kr/skin/site/basic/img/main/new/icon_chatbot.png" alt="">
+				</div>
+			</button>
+
+			<div class="tooltip">
+				<button type="button" class="btn_tooltip_close"></button>
+				<p class="txt_welcome">궁금한 내용이 있으신가요?</p>
+				<p class="txt_welcome_sub">
+				전화 보다 빠른 채팅으로 문의하세요				</p>
+			</div>
+			<script>
+				$(".btn_tooltip_close").click(function(){
+					$(".wrap_chatbot .tooltip").fadeOut(300);
+				});
+			</script>
+		</div>
+		<div class="popup_chatbot sel_type">
+			<div class="area_sel_type">
+				<div class="box_top">
+					<h2 class="tit">1:1 상담</h2>
+
+					<button type="button" class="btn_pop_close" onclick="popChatClose();"></button>
+				</div>
+
+				<div class="cont">
+					<div class="box_type renew">
+						<ul class="lst_type">
+							<li class="item">
+								<button type="button" class="btn_sel_type kakao" clicktype="kakao">
+									<div class="chatbot_inner">
+										<div class="icon">
+											 <p class="tit_btn">실시간 AI 챗봇 상담 바로가기</p>
+										</div>
+										<div class="tit_txt">
+											<p class="txt_btn">
+												<em class="txt">PC&amp;모바일 카카오톡을 통해 전화 문의보다 빠른 상담이 가능 합니다.</em><br>
+												<em class="strong">챗봇을 이용하여 주문 및 배송 조회를 직접 확인 해보세요</em><br>
+												<em class="notice">* 카카오톡 PC버전을 설치(<a href="https://www.kakaocorp.com/page/service/service/KakaoTalk" target="_blank">바로가기</a>)하시면 편리하게 이용하실 수 있습니다.</em><br>
+												<em class="notice" style="color: #000;">* 우측 QR코드를 스캔하시면 모바일로도 상담이 가능합니다.</em>
+											</p>
+										</div>
+									</div>
+									<div class="qrcode"></div>
+								</button>
+							</li>
+							<li class="qna" style="display:none;">
+								<p>1:1 온라인 문의 <a href="#"><font>바로가기&gt;</font></a></p><br>
+								<span>문의 글을 남겨주시면 순차적으로 답변을 드리겠습니다.</span>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="popup_chatbot inquiry_board">
+			<div class="area_inquiry_board">
+				<div class="box_top">
+					<h2 class="tit">1:1 문의 게시판</h2>
+
+					<button type="button" class="btn_pop_back" onclick="popChatMove('inquiry_board', 'sel_type');"></button>
+					<button type="button" class="btn_pop_close" onclick="popChatClose();"></button>
+				</div>
+				<form action="#" method="post">
+					<fieldset>
+						<div class="cont">
+							<ul class="lst_input">
+								<li class="item">
+									<h3 class="tit_input ess">문의 제목</h3>
+									<div class="box_input title">
+										<input type="text" name="_boardtitle" placeholder="문의제목을 입력해주세요" value="">
+									</div>
+								</li>
+								<li class="item">
+									<h3 class="tit_input ess">문의 내용</h3>
+									<div class="box_input textarea">
+										<textarea name="_boardcontent" placeholder="내용을 입력해주세요"></textarea>
+									</div>
+									<p class="txt_notice">* 글 등록 시 주민번호, 계좌번호와 같은 개인정보 입력은 삼가주시기 바랍니다.</p>
+								</li>
+								<li class="item">
+									<h3 class="tit_input">첨부파일</h3>
+									<div class="wrap_upload">
+										<div class="inner_upload">
+											<div class="box_input upload">
+												<input type="text" class="file_root" readonly="">
+												<label for="upload_file1">파일찾기</label>
+												<input type="file" name="addFile[]" id="upload_file1" class="upload_file" accept=".zip,.xls,.xlsx,.pdf,.ppt,.pptx,.doc,.docx,.hwp, .jpg, .gif, .png, .jpeg">
+											</div>
+											<a href="#" class="btn_file add">+ 추가</a>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+
+						<button type="button" class="btn_complete" onclick="popCheatSave();">문의 등록하기</button>
+					</fieldset>
+				</form>
+			</div>
+		</div>
+		<div class="popup_chatbot complete">
+			<div class="area_complete">
+				<div class="box_top">
+					<h2 class="tit">1:1 문의 게시판</h2>
+
+					<button type="button" class="btn_pop_back" onclick="popChatMove('complete', 'inquiry_board');"></button>
+					<button type="button" class="btn_pop_close" onclick="popChatClose();"></button>
+				</div>
+				<div class="cont">
+					<div class="img"></div>
+					<p class="txt_main">문의 등록이 완료되었습니다:)</p>
+					<p class="txt_sub">
+						영업시간 내 담당자가 확인 후 순차적으로 답변 드리겠습니다.<br>
+						문의량이 증가하거나 확인 절차가 길어지는 경우 <br>
+						답변이 지연될 수 있는 점 양해 부탁드리며 <br>
+						카카오 상담챗을 이용하시면 좀 더 빠른 응대가 가능합니다.<br>
+						감사합니다.<br>
+					</p>
+
+					<a href="/?pn=mypage.inquiry.list" class="link_inquiry_list">내 문의내역 보러가기&nbsp;&nbsp;&gt;</a>
+				</div>
+				<button type="button" class="btn_complete" onclick="popChatMove('complete', 'sel_type');">처음으로</button>
+			</div>
+		</div>
+		<div class="bg_popup_chatbot" onclick="popChatClose();"></div>
+		<script>
+			$(document).ready(function() {
+				if($('#login_id').val() != ''){
+					$('#login_password').focus();
+				}
+			});
+
+			// 챗봇 팝업 오픈
+			$(document).on("click", ".btn_chatbot, .btn_go_kakao", function () {
+				$(".popup_chatbot.sel_type").fadeIn(300);
+				$(".bg_popup_chatbot").fadeIn(300);
+			});
+
+			function popChatClose(){
+				$(".popup_chatbot").fadeOut(300);
+				$(".bg_popup_chatbot").fadeOut(300);
+			}
+			
+			$(".btn_sel_type").click(function(){
+				if($(this).attr("clicktype") == "kakao"){
+					window.open("https://bizmessage.kakao.com/chat/open/@블루팜코리아?bot=true&event=test");
+				}else{
+					// $(".popup_chatbot.sel_type").fadeOut(300);
+					// $(".popup_chatbot.inquiry_board").fadeIn(300);
+				}
+			});
+
+			function popChatMove(prev, next){
+				$(".popup_chatbot." + prev).fadeOut(300);
+				$(".popup_chatbot." + next).fadeIn(300);
+			}
+
+			function popChatComplete(){
+				$(".popup_chatbot.inquiry_board").fadeOut(300);
+				$(".popup_chatbot.complete").fadeIn(300);
+			}
+
+			function popCheatSave(){
+				if(!$("input[name=_boardtitle]").val()){
+					alert("문의 제목을 입력해주세요.");
+					return false;
+				}
+				if(!$("textarea[name=_boardcontent]").val()){
+					alert("문의 내용을 입력해주세요.");
+					return false;
+				}			
+
+				
+				var formData = new FormData();
+
+				var filecnt = 0;
+				$(".upload_file").each(function(){
+					filecnt++;
+					$($(this)[0].files).each(function(index,file){
+						formData.append('addFile'+filecnt+'[]',file);
+					});	
+				});
+
+				formData.append('_filecnt',filecnt);
+
+				formData.append('_title',$("input[name=_boardtitle]").val());
+				formData.append('_content',$("textarea[name=_boardcontent]").val());
+				formData.append('_mode',"add_pop");
+
+				url = '//bluepharmkorea.co.kr/program/mypage.inquiry.pro.php';
+
+				$.ajax({
+					url : url,
+					type : "POST",
+					processData : false, //파일전송시 필수
+					contentType : false, //파일전송시 필수
+					enctype : "multipart/form-data",
+					data : formData,
+					dataType: 'JSON',
+					success : function(data){
+						if(data.rst == "success"){
+							popChatComplete();
+							// 입력값 초기화
+							$("input[name=_title]").val("");
+							$("textarea[name=_content]").val("");
+							$("input[name=_content]").val("");
+							$(".upload_file").val("");
+							$("#chatbot_kakao").prop("checked",true);
+							$(".inner_upload").html('<div class="box_input upload"><input type="text" class="file_root" readonly><label for="upload_file1">파일찾기</label><input type="file" name="addFile[]" id="upload_file1" class="upload_file"></div><a href="#" class="btn_file add">+ 추가</a>');						
+						}else{
+							alert(data.msg);
+						}
+					}
+				});			
+			}
+
+			$(document).on("change", ".upload_file", function() {
+				let fileName = $(this).val();
+				$(this).parents(".box_input").find(".file_root").val(fileName);
+			});
+
+			$(document).on('click',".btn_file.add",function(){
+				var fileboxcnt= $(".popup_chatbot .area_inquiry_board .inner_upload").length;
+				let inputCount = $(".popup_chatbot .area_inquiry_board .inner_upload").length + 1;
+
+				// 가장 마지막 박스에 첨부가 되어있어야 추가 가능
+				if(!$("#upload_file"+fileboxcnt).val()){
+					alert("파일을 첨부하고 추가해주세요.");
+					return false;
+				}
+
+				$(".popup_chatbot .area_inquiry_board .wrap_upload").append('<div class="inner_upload"><div class="box_input upload"><input type="text" class="file_root" readonly><label for="upload_file' + inputCount + '">파일찾기</label><input type="file" name="addFile[]" id="upload_file' + inputCount + '" class="upload_file" accept=".zip,.xls,.xlsx,.pdf,.ppt,.pptx,.doc,.docx,.hwp, .jpg, .gif, .png, .jpeg"></div><a href="#" class="btn_file del">- 삭제</a></div>');
+
+				return false;
+			});
+
+			$(document).on("click", ".btn_file.del", function() {
+				$(this).parents('.inner_upload').remove();
+
+				return false;
+			});
+		</script>
+			</div>
+	<!--// wrap -->
+	
+	<!--
+	<link type="text/css" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.css" rel="stylesheet" />
+	<link rel="stylesheet" href="//bluepharmkorea.co.kr/skin/site/basic/landing/css/datepicker.css">
+	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+
+	<div class="coordiAppPopup">
+		<div class="caInner">
+			<div class="caLayout">
+				<div class="caTitle">
+					<p>특별 개원 코디네이팅 신청</p>
+					<a href="javascript:caPopclose()"></a>
+				</div>
+				<form>
+					<div class="caForm">
+						<div class="ca_f_input">
+							<p class="ess">성함</p>
+							<input type="text" />
+						</div>
+						<div class="ca_f_input">
+							<p class="ess">연락처</p>
+							<input type="text" class="tel" maxlength="13" placeholder="숫자만 입력"/>
+						</div>
+						<div class="ca_f_input">
+							<p class="ess">개원지역(예정 포함)</p>
+							<input type="text" />
+						</div>
+						<div class="ca_f_input">
+							<p class="ess">연락가능 시간</p>
+							<input type="text" />
+						</div>
+						<div class="ca_f_input">
+							<p class="ess">개원 예정일</p>
+							<input type="text" class="datepicker" placeholder="YYYY.MM.DD" readonly/>
+						</div>
+						<div class="ca_f_input">
+							<p>기타 요청사항</p>
+							<input type="text" />
+						</div>
+					</div>
+					<div class="caBtn">
+						<a href="javascript:caPopclose()">취소</a>
+						<a href="">신청하기</a>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+	-->
+
+	
+<link href="//bluepharmkorea.co.kr/skin/site/basic/css/cupertino/jquery.ui.all.css?ver=20240226111056" rel="stylesheet" type="text/css">
+<link type="text/css" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.css" rel="stylesheet">
+<link rel="stylesheet" href="//bluepharmkorea.co.kr/skin/site/basic/landing/css/datepicker.css">
+<script type="text/javascript" src="//bluepharmkorea.co.kr/skin/site/basic/js/jquery-ui-1.11.4.min.js"></script>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+
+
+<div class="codiPop" id="oz_codiPop" style="display: none;">
+    <div class="codi_inner">
+	     <div class="formTit">
+		    프리미엄 개원 서비스 신청
+		   <div class="close"><img src="//bluepharmkorea.co.kr/skin/site/basic/img/common/popup_close.png" class="codi_close"></div>
+		  </div>
+		 <div class="codiForm">
+			<form name="oz_premium_frm" id="oz_premium_frm" method="POST">
+				<input type="hidden" name="_mode" class="ozp_mode" value="sales_request">
+
+				 <div class="formUl">
+					 <ul>
+					    <li>
+							<p class="codi_st">성함<span>*</span></p>
+							<input type="text" id="ozp_name" name="ozp_name" value="" autocomplete="off">
+					    </li>
+						<li>
+							 <p class="codi_st">연락처<span>*</span></p>
+							<input type="text" id="ozp_tel" name="ozp_tel" class="tel" value="" maxlength="13" placeholder="숫자만 입력" style="ime-mode:disabled;" autocomplete="off">
+						</li>
+						<li>
+							 <p class="codi_st">개원지역(예정포함)<span>*</span></p>
+							<input type="text" id="ozp_open_area" name="ozp_open_area" value="" autocomplete="off">
+						</li>
+						<li>
+							 <p class="codi_st">연락가능 시간<span>*</span></p>
+							<input type="text" id="ozp_contact_time" name="ozp_contact_time" value="" autocomplete="off">
+						</li>
+						<li>
+							 <p class="codi_st">개원예정일</p>
+							<input type="text" id="ozp_open_date" class="startDate hasDatepicker" name="ozp_open_date" value="" placeholder="YYYY.MM.DD" readonly="">
+						</li>
+						<li>
+							<p class="codi_st">기타 요청사항</p>
+							<input type="text" id="ozp_content" name="ozp_content" value="" autocomplete="off">
+
+						</li>
+					 </ul>
+				 </div>
+				 <div class="agreeBox">
+					 <div>
+					   <label>
+						   <input type="checkbox" name="agree_chk" id="ozp_agree_chk" value="" autocomplete="off">
+					       <span>(필수)개인정보 수집 및 활용에 모두 동의</span>
+					  </label>
+					</div>
+				 </div>
+			 </form>
+		</div>
+		<div class="request_btn">
+			<a href="javascript:oz_premium_submit();"><div>신청하기</div></a>
+		</div>
+	</div>
+
+	<!-- 개인정보취급방침 동의 팝업 -->
+	 <div class="popup" id="popAgree">
+			<div class="tit">
+				<p>개인정보 수집 · 활용 동의</p>
+				<span>블루팜코리아는 프리미엄 개원 서비스 신청을 위해 고객님의 개인정보 수집, 이용 및 제공에 대한 동의를 받고 있습니다.</span>
+				<a href="javascript:agree_popClose()">
+					<img src="//bluepharmkorea.co.kr/skin/site/basic/webinar/skchemicals/img/common/popClose.png">
+				</a>
+			</div>
+
+			<div class="cont">
+
+			     <div class="agree_chkall">
+				   <label>
+				     <input type="checkbox" name="agree_chkall" id="agree_chkall" value=""> <span>개인정보 수집 및 활용에 모두 동의</span>
+				   </label>
+				</div>
+
+				<div class="agree_chk">
+					<div class="agreeBox">	
+					<div>
+						<label>
+							<input type="checkbox" class="sub_chk" name="agree_chk2" value="">
+							<span><font>(필수)</font> 개인정보 수집 · 이용에 대한 동의</span>
+						</label>
+						<div class="aDetail"><img src="//bluepharmkorea.co.kr/skin/site/basic/webinar/handok/img/common/agree_arrow.png"></div>
+					</div>
+					<div class="agreeCon">
+						 <p>당사는 「개인정보보호법」,「정보통신망 이용촉진 및 정보 보호 등에 관한 법률」에 따라 귀하의 개인정보를 다음과 같이 수집·이용하고자 합니다.</p>
+						 <ul class="agreeList">
+						    <li><span>- 개인정보의 수집·이용 목적</span> : 본인확인, 상담을 위한 정보 확인</li>
+							<li><span>- 제공할 개인정보의 내용</span> : 성명, 연락처, 연락가능한 시간, 개원예정일</li>
+							<li><span>- 개인정보 보유 및 이용 기간</span> : 관계 법령의 규정에 따라 귀하의 개인정보를 보존하여야하는 경우가 아닌 한, 종료일로 부터 1년</li>
+						 </ul>
+					</div>
+				  </div>
+				  <div class="agreeBox">		
+					<div>
+						<label>
+							<input type="checkbox" name="agree_chk3" class="sub_chk" value="">
+							<span><font>(필수)</font> 개인정보 제공에 대한 동의</span>
+						</label>
+						<div class="aDetail"><img src="//bluepharmkorea.co.kr/skin/site/basic/webinar/handok/img/common/agree_arrow.png"></div>
+					</div>
+					<div class="agreeCon">
+						 <p>당사는 「개인정보보호법」,「정보통신망 이용촉진 및 정보 보호 등에 관한 법률」에 따라 귀하의 개인정보를 다음과 같이 제3자에게 제공하고자 합니다.</p>
+						 <ul class="agreeList">
+							<li><span>- 제공받는 자</span> : 블루엠텍</li>
+							<li><span>- 개인정보를 제공받는자의 이용 목적</span> : 본인확인, 상담을 위한 정보 확인</li>
+							<li><span>- 제공할 개인정보의 내용</span> : 성명, 연락처, 연락가능한 시간, 개원예정일</li>
+							<li>
+								<span>- 제공받는 자의 개인정보 보유 및 이용 기간</span> : 관계 법령의 규정에 따라 귀하의 개인정보를 보존하여야하는 경우가 아닌 한,<br>
+								<span class="em">종료일로 부터 1년</span>
+							</li>
+						 </ul>
+					</div>
+					</div>
+					<div class="agreeBox">
+					<div>
+						<label>
+							<input type="checkbox" name="sms_chk" class="sub_chk" value="">
+							<span><font>(필수)</font> 마케팅 정보 수신에 동의</span>
+						</label>
+						<div class="aDetail"><img src="//bluepharmkorea.co.kr/skin/site/basic/webinar/handok/img/common/agree_arrow.png"></div>
+					</div>
+					<div class="agreeCon">
+						 <ul class="agreeList">
+						    <li><span>- 상담을 위한 연락 방법</span> : 전화, 문자(SMS), 이메일, 팩스, 앱푸시</li>
+						 </ul>
+				     </div>
+					</div>
+				</div>
+
+				<div class="botm_tit">
+				    <p>동의를 거부하는 경우에 대한 안내</p>
+					<span>서비스의 이용을 위한 필수적인 동의이므로, 동의하지 않을 시 해당 서비스를 이용하실 수 없습니다.</span>
+				</div>
+
+				<div class="btnPop_wrap">
+					<!--div onclick="javascript:popClose2()">취소</div-->
+					<div class="agree_ok" onclick="agree_ok();">확인</div>
+				</div>
+
+			</div>
+		</div>
+<script>
+
+	function agree_ok() {
+		if( $("#ozp_agree_chk").is(":checked") ){
+			$(".codiPop #popAgree").fadeOut(400);
+		}else{
+			alert("개인정보 이용을 동의해주세요.");
+		}	
+	}
+
+    $("input[name=agree_chk]").click(function() {
+		$(this).attr("checked", false);
+		arr_chk_reset();
+		agree_popopen();
+	});
+
+
+	//전체동의
+	$("#agree_chkall").on("change",function(){
+
+		if( $(this).is(":checked") ){
+			$(".sub_chk").prop("checked",true);
+			$("#ozp_agree_chk").prop("checked",true);
+		}else{
+			$(".sub_chk").prop("checked",false);
+			$("#ozp_agree_chk").prop("checked",false);
+		}
+	});
+	$(".sub_chk").on("change",function(){
+		if( !$(this).is(":checked")){
+			if( $("#agree_chkall" ).is(":checked")  ){
+				$("#agree_chkall").prop("checked",false);
+				$("#ozp_agree_chk").prop("checked",false);
+
+			}
+		}else{
+
+			var all_chk = 'Y';			
+			$( ".sub_chk" ).each( function() {
+				if( !$(this).is(":checked")){
+					all_chk = 'N';
+				}
+			});
+			if( all_chk == 'Y'){
+				$("#ozp_agree_chk").prop("checked",true);
+				$("#agree_chkall").prop("checked",true);
+			}
+		}
+	});
+	function oz_premium_submit(){
+
+        if ($('#ozp_name').val() == '') {
+            alert("성함을 입력해주세요.");
+            $('#ozp_name').focus();
+            return false;
+        }	
+
+        if ($('#ozp_tel').val() == '') {
+            alert("연락처를 입력해주세요.");
+            $('#ozp_tel').focus();
+            return false;
+        }	
+
+
+        if ($('#ozp_open_area').val() == '') {
+            alert("개원지역을 입력해주세요.");
+            $('#ozp_open_area').focus();
+            return false;
+        }	
+
+
+        if ($('#ozp_contact_time').val() == '') {
+            alert("연락가능 시간을 입력해주세요.");
+            $('#ozp_contact_time').focus();
+            return false;
+        }	
+
+        if ($('#ozp_agree_chk').is(":checked") == false) {
+            alert("개인정보 수집 및 활용에 모두 동의를 하여 주세요.");
+            return false;
+        }
+
+        var ckid = $("#oz_premium_frm").serialize();
+
+        $.ajax({
+            url: "//bluepharmkorea.co.kr/program/openzone_premium.pro.php",
+            type: "POST",
+			dataType: "JSON",
+            data: ckid,
+            success: function (data) {
+
+
+                var result_msg = $.trim(data.msg);
+                alert(result_msg);
+
+				if( data.rst == 'success' ){
+						                					$('#oz_codiPop').fadeOut(300);
+									}
+
+
+
+            }
+			/*
+            ,
+            error: function (xhr, status, error) {
+                alert(error);
+            }
+			*/
+        });
+
+
+	}
+	
+	function oz_codipop_open(){
+		$('#oz_codiPop').fadeIn(300);		
+	}
+
+	function agree_popopen() {
+		$(".codiPop #popAgree").fadeIn(400);
+	}
+
+	function arr_chk_reset() {
+		$("input[name=agree_chkall]").attr("checked", false);
+
+		$("input[name=agree_chk2]").attr("checked", false);
+		$("input[name=agree_chk3]").attr("checked", false);
+		$("input[name=sms_chk]").attr("checked", false);
+		$("#ozp_agree_chk").prop("checked",false);		
+
+	}
+
+	function agree_popClose() {
+		$(".codiPop #popAgree").fadeOut(400);
+		arr_chk_reset();
+	}
+
+	$(".aDetail").click(function(){
+		if($(this).parent("div").next("div.agreeCon").css("display")=="none"){
+			$(".agreeCon").stop().slideUp(300);
+			$(".aDetail img").removeClass("detailOn");
+			$(this).parent("div").next("div.agreeCon").stop().slideDown(300);
+			$(this).children("img").addClass("detailOn");
+			
+		}else {
+			$(".agreeCon").stop().slideUp(300);
+			$(".aDetail img").removeClass("detailOn");
+		}
+	});
+
+	$('.codi_close').click(function(){
+		$('#oz_codiPop').fadeOut(300);
+	});
+
+</script>
+	<!--// 개인정보취급방침 동의 팝업 -->
+	<script>
+
+$(function() {	
+
+	if($(".startDate").length > 0) {
+		$(".startDate").datepicker({
+			closeText: "닫기",
+			prevText: "이전달",
+			nextText: "다음달",
+			currentText: "오늘",
+			monthNames: ["1월", "2월", "3월", "4월", "5월", "6월", "7월", "8월", "9월", "10월", "11월", "12월"],
+			monthNamesShort: ["1월", "2월", "3월", "4월", "5월", "6월", "7월", "8월", "9월", "10월", "11월", "12월"],
+			dayNames: ["일요일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"],
+			dayNamesShort: ["일", "월", "화", "수", "목", "금", "토"],
+			dayNamesMin: ["일", "월", "화", "수", "목", "금", "토"],
+			weekHeader: "주",
+			dateFormat: "yy.mm.dd", 
+			firstDay: 0,
+			isRTL: false,
+			showMonthAfterYear: true,
+			showOtherMonths: true,
+			yearSuffix: "년 ",
+			changeYear: true,
+			changeMonth: true,
+		});
+	}
+	if($(".tel").length > 0) {
+		$(".tel").keyup(function(){
+			chk_tel(this.value, $(this));
+		});
+	}
+	function chk_tel(str, obj) {
+        str = str.replace(/[^0-9]/g, '');
+        var tmp = '';
+
+        if (str.substring(0, 2) == "02") {
+            if (str.length < 3) {
+                obj.val(str);
+            } else if (str.length < 6) {
+                tmp += str.substr(0, 2);
+                tmp += '-';
+                tmp += str.substr(2);
+                obj.val(tmp);
+            } else if (str.length < 10) {
+                tmp += str.substr(0, 2);
+                tmp += '-';
+                tmp += str.substr(2, 3);
+                tmp += '-';
+                tmp += str.substr(5);
+                obj.val(tmp);
+            } else {
+                tmp += str.substr(0, 2);
+                tmp += '-';
+                tmp += str.substr(2, 4);
+                tmp += '-';
+                tmp += str.substr(6, 4);
+                obj.val(tmp);
+            }
+        } else if (str.length == 8) {
+            tmp += str.substr(0, 4);
+            tmp += '-';
+            tmp += str.substr(4);
+            obj.val(tmp);
+        } else {
+            if (str.length < 4) {
+                obj.val(str);
+            } else if (str.length < 7) {
+                tmp += str.substr(0, 3);
+                tmp += '-';
+                tmp += str.substr(3);
+                obj.val(tmp);
+            } else if (str.length < 11) {
+                tmp += str.substr(0, 3);
+                tmp += '-';
+                tmp += str.substr(3, 3);
+                tmp += '-';
+                tmp += str.substr(6);
+                obj.val(tmp);
+            } else {
+                tmp += str.substr(0, 3);
+                tmp += '-';
+                tmp += str.substr(3, 4);
+                tmp += '-';
+                tmp += str.substr(7);
+                obj.val(tmp);
+            }
+        }
+    }
+
+});
+
+</script>
+ <script type="text/javascript">
+ $(document).ready(function(){
+ 
+   $("input:text[numberOnly]").on("keyup", function() {
+      $(this).val($(this).val().replace(/[^0-9]/g,""));
+   });
+   
+ });
+ </script>
+</div>
+	<div class="ji_popup">
+		<div class="ji_p_layout">
+			<div class="ji_title">
+				<p>블루팜코리아 가입 안내</p>
+				<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/common/jPopClose.png" class="jiClose">
+			</div>
+			<div class="ji_cont">
+				<img src="//bluepharmkorea.co.kr/skin/site/basic/landing/img/common/popIcon.png">
+				<p><span>의사회원으로 가입 시,<br>전문의약품을 제외한 상품구매</span>와 이용이 가능합니다.<br>의사회원으로 가입하시겠습니까?</p>
+				<div class="ji_btn">
+					<a href="/?pn=member.join.agree.renew&amp;join_type=individual">
+						<div>
+							<font>Yes<i>!</i></font><br>[의사회원으로 가입합니다.]
+						</div>
+					</a>
+					<a href="/?pn=member.join.agree.renew&amp;join_type=business">
+						<div>
+							<font>No<i>!</i></font><br>[병원회원으로 가입합니다.]
+						</div>
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+
+
+
+
+
+
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"> </script>
+<script type="text/javascript">
+	if (!wcs_add) var wcs_add = {};
+	wcs_add["wa"] = "s_15f596afdac9";
+	if (!_nasa) var _nasa = {};
+	if (window.wcs) {
+		wcs.inflow();
+		wcs_do(_nasa);
+	}
+</script>
+
+
+<script type="application/ld+json">
+	{
+		"@context": "http://schema.org",
+		"@type": "Person",
+		"name": "전문의약품 인공지능형 온라인스토어 블루팜코리아",
+		"url": "https://bluepharmkorea.co.kr/",
+		"sameAs": [
+			"https://blog.naver.com/bluepharmkor/222663591440",
+			"https://www.facebook.com/Bluepharmkorea",
+			"https://play.google.com/store/apps/details?id=com.coupang.mobile",
+			"http://pf.kakao.com/_DWcwu"
+		]
+	}
+<!-- Enliple Tracker Start -->
+<script defer async src="https://cdn.megadata.co.kr/dist/prod/v2/mtm.js?adverId=bluepharm&device=W">
+</script>
+<script type="text/javascript">
+	(function(a, g, e, n, t) {
+		a.enp = a.enp || function() {
+			(a.enp.q = a.enp.q || []).push(arguments)
+		};
+		n = g.createElement(e);
+		n.async = !0;
+		n.defer = !0;
+		n.src = "https://cdn.megadata.co.kr/dist/prod/enp_tracker_self_hosted.min.js";
+		t = g.getElementsByTagName(e)[0];
+		t.parentNode.insertBefore(n, t)
+	})(window, document, "script");
+	enp('create', 'common', 'bluepharm', {
+		device: 'W'
+	}); // W:웹, M: 모바일, B: 반응형
+	enp('send', 'common', 'bluepharm');
+</script>
+<!-- Enliple Tracker End -->
+
+
+
+<div class="sideBannerEnd"></div>
+
+<script>
+	function showPopup() {
+		window.open("//bluepharmkorea.co.kr/skin/site/basic/partner.form.popup.php", "a", "width=710, height=860, left=100, top=50, scrollbars=yes, resizable=no, toolbars=no, menubar=no");
+	}
+
+	$(function () {
+		$("#go_inquiry").on("click", function() {
+			window.location.href = "/?pn=mypage.inquiry.list";
+		});
+	})
+</script>
+
+<footer class="footer">
+	<div class="link_wrap">
+		<div class="inner">
+			<div class="f_etc_link">
+				<a href="http://bluemtec.com/" target="_blank">회사소개</a>
+				<a href="/?pn=pages.view&amp;type=agree&amp;data=privacy" class="privacy">개인정보처리방침</a>
+				<a href="/?pn=pages.view&amp;type=agree&amp;data=agree">이용약관</a>
+				<a href="https://bluemtec.com/ad/" target="_blank">광고문의</a>
+				<a onclick="pop_show()">입점 및 제휴문의</a>
+				<a href="https://bluemtecmail.cafe24.com" target="_blank">윤리경영제보</a>
+							<!-- <a href="http://xn--m-vc1fl6k.net/" target="_blank">파트너스 관리</a> -->
+			</div>
+			<div class="f_site_link">
+				<div class="f_sl_btn">관련 사이트 바로가기</div>
+				<div class="f_sl_list">
+					<a href="http://www.bluelabs.co.kr/" target="_blank">
+						<p>블루랩스</p>
+					</a>
+					<a href="http://bluemtec.com/" target="_blank">
+						<p>블루엠텍</p>
+					</a>
+					<!-- <a href="http://xn--m-vc1fl6k.net/" target="_blank">
+						<p>블루엠넷</p>
+					</a> -->
+					<a href="http://bluemtec.com/logis" target="_blank">
+						<p>물류센터</p>
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="f_info_wrap">
+		<div class="inner">
+			<img src="//bluepharmkorea.co.kr/skin/site/basic/img/common/bt_logo.jpg" alt="블루팜코리아 병의원 의약품 전문 쇼핑몰" class="bt_logo">
+			<img src="//bluepharmkorea.co.kr/skin/site/basic/img/common/bt_kosdaq.png" alt="코스닥 상장법인" class="bt_kosdaq">
+			<div class="f_info_content">
+				<div>
+					<p>회사명 : (주)블루엠텍</p>
+					<p>대표자 : 김현수</p>
+				</div>
+				<div>
+					<p>(블루엠텍 판교) 경기도 성남시 수정구 창업로40번길 30 판교IT센터 B동 1층 116호</p>
+				</div>
+								<div>
+					<p>(물류센터) 경기도 평택시 청북읍 드림산단1로 45</p>
+				</div>
+				<div>
+				    					<p>대표전화 : 1522-2159 <a href="#" class="btn_go_kakao" onclick="return false;">상담원 문의</a></p>
+											<p>팩스 : 031-203-1987</p>
+										<p>개인정보보호 책임자 : 남봉호</p>
+				</div>
+				<div>
+											<p>사업자등록번호 : 588-87-00059</p>
+						<a href="#none" onclick="window.open('http://www.ftc.go.kr/info/bizinfo/communicationViewPopup.jsp?wrkr_no=5888700059', 'communicationViewPopup', 'width=750, height=700;'); return false;">사업자 정보확인</a>
+						<p>통신판매업 신고번호 : 2020-용인기흥-0408호</p>
+									</div>
+				<div>
+					<p>의약품도매상허가번호 : 제 2023-3910168-00001 호</p>
+					<p>건강기능식품 유통판매업 영업신고번호 : 제 2016-0263747호</p>
+				</div>
+				<strong>COPYRIGHT (c) BLUEMTEC All RIGHTS RESERVED.</strong>
+				<strong class="txt_notice">본 사이트내 모든 이미지 및 컨텐츠 등은 저작권법 제4조에 의한 저작물로서 소유권은 주식회사 블루엠텍에 있으며, 무단 도용시 법적인 제재를 받을 수 있습니다.</strong>
+			</div>
+			<div class="f_mark">
+				<div>
+					<div class="img">
+						<img src="//bluepharmkorea.co.kr/skin/site/basic/img/common/bt_logo_isms.jpg?ver=3">
+					</div>
+					<div class="info">
+						<p>정보보호 관리체계인증<br>[인증범위] 온라인 서비스 운영<br>(블루팜코리아, 쿨팜, 블루엠텍, 블루피드, 블루랩스, 블루닥)</p>
+						<small>(2024.12.18~2027.12.17)</small>
+					</div>
+				</div>
+				<div>
+					<div class="img">
+						<img src="//bluepharmkorea.co.kr/skin/site/basic/img/common/bt_logo_mss.png">
+					</div>
+					<div class="info">
+						<p>혁신성장 벤처기업인증</p>
+						<small>(제20220113030105호)</small>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<div class="popup_inquiry">
+	<div class="inq_box">
+		<div class="tit">
+			<h2>입점 및 제휴문의</h2>
+			<div class="btn_close">
+				<span><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/close2.png"></span>
+			</div>
+		</div>
+
+		<div class="cont">
+			<div class="info_box">
+				<div class="img"><img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/inquiry_img01.jpg"></div>
+				<div class="txtBox">
+					<div class="txt">
+						<h2>
+							<font>블루팜코리아</font>의 e-커머스 사업과<br>함께 성장하세요!
+						</h2>
+						<p>
+							블루팜코리아는 <font>상호간 시너지 극대화</font>를 위한<br>
+							다양한 입점 및 제휴 제안에 귀기울이고 있습니다.<br>
+							문의를 주시면 최대한 빠르게 답변드리겠습니다.
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="contact_box">
+				<div>
+					<img src="//bluepharmkorea.co.kr/skin/site/basic/img/intro/inquiry_icon01.png">
+					<p>biz@bluemtec.com</p>
+				</div>
+							</div>
+
+			<div class="txt_box">
+				<p>의약품, 의약용품, 헬스 및 건강용품 입점 / 그외 광고 및 각종 제휴 문의</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+<style>
+	.payco_none {
+		display: none !important;
+	}
+</style>
+
+<script>
+	$(".popup_inquiry .btn_close").click(function() {
+		pop_hide();
+	});
+	$("body").click(function(e) { 
+		if($(".popup_inquiry").css("display")=="block"){
+			if($(e.target).parents('.f_etc_link').length < 1 && !$(e.target).hasClass('f_etc_link')){   
+				pop_hide();
+			}
+		}
+	});
+	function pop_hide() {
+		$(".popup_inquiry").hide();
+	};
+
+	function pop_show() {
+		$(".popup_inquiry").show();
+	}
+</script>
+
+
+<link rel="stylesheet" href="//bluepharmkorea.co.kr/skin/site/basic/css/all.css?ver=420250718120">
+
+
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule="" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+<!-- /◆푸터 -->
+
+<div class="js_footer_position"></div>
+
+<!-- 재입고알림 팝업 wrap -->
+<div id="restock_alert_wrap"></div>
+<!-- container -->
+<iframe name="common_frame" width="150" height="150" frameborder="0" style="display:none;"></iframe>
+<!-- validate setting-->
+
+<script>
+
+	// -- 재입고알림 팝업 관련 스크립트 START
+
+	// 팝업닫기
+	function restock_pop_close(type) {
+
+		if( type == 'week' ){
+			app_restock_setCookie("restock_pop", "Y", 7);
+		}
+		$('.restock_alert').fadeOut();
+		$('#restock_pop_dim').fadeOut();
+	}
+	
+	// 팝업 쿠키 AJAX
+	// 외부도메인 때문에 php로 처리
+	function app_restock_setCookie( name, value, expiredays ) {
+		
+		
+		$.ajax({
+			type: "POST",
+			url: "//bluepharmkorea.co.kr/program/popup.cookie.pro.php",
+			dataType: "JSON",
+			data: {
+				_mode: "app_restock",
+
+			},
+			success: function (data) {
+				console.log(data);
+				$('#restock_iframe_container').html(data.iframe);
+			},
+
+		});			
+		
+
+
+
+	}
+
+
+	// -- 재입고알림 팝업 관련 스크립트 END
+</script>
+<div id="restock_iframe_container"></div>
+<script src="/include/js/jquery.validate.setDefault.js" type="text/javascript"></script>
+<script src="//bluepharmkorea.co.kr/include/js/common.footer.js?v=250605" type="text/javascript"></script>
+<script type="text/javascript">
+	$(document).ready(function() {
+
+		// 카트에 담긴 상품을 페이지 전체적으로 일괄 적용한다. class명은 glb_cart_cnt 이다.
+		// 인자 : 카트상품갯수, 상품갯수가 0일때 보이게 할것인지(show), 안보이게 할것인지(hide - 기본값)
+		glb_cart_cnt_update('0', 'show'); // /include/js/shop.js
+
+		/* ---------- defaultVluae 관련 js ---------- */
+		input_dv_insert();
+		$("input[type=text],input[type=password], textarea").focus(function() {
+			dv = $(this).attr("defaultValue");
+			rv = $(this).val();
+			if (rv == dv) $(this).val("");
+		});
+
+		$("input[type=text],input[type=password], textarea").blur(function() {
+			dv = $(this).attr("defaultValue");
+			rv = $(this).val();
+			if (!rv) $(this).val(dv);
+		});
+		/* ---------- // defaultVluae 관련 js ---------- */
+
+		if ($('.js_wish_cnt').length > 0) $('.js_wish_cnt').text('8'); // 찜한상품 개수 반영
+	});
+
+	$(document).on('click', '.js_wish', function(e) {
+		e.preventDefault();
+		var _pcode = $(this).data('pcode');
+		var _ptype = $(this).data('ptype'); //24.09.20 상품 / 프로토콜 구분 추가 임윤서
+		var su = $(this);
+					if (confirm("로그인 후 이용가능합니다.\n로그인 하시겠습니까?") == false) {
+				return false;
+			}
+			location.href = '/?pn=member.login.form&_rurl=%2F%3F';
+			return;
+			});
+
+	$(document).on('click', '.qbWish', function(e) {
+		e.preventDefault();
+		var _pcode = $(this).data('pcode');
+		var _ptype = $(this).data('ptype'); //24.09.11 상품 / 프로토콜 구분 추가 임윤서
+		var su = $(this).children("a");
+					if (confirm("로그인 후 이용가능합니다.\n로그인 하시겠습니까?") == false) {
+				return false;
+			}
+			location.href = '/?pn=member.login.form&_rurl=%2F%3F';
+			return;
+			});
+
+	$(document).on('click', '.js_restocked', function(e) {
+		e.preventDefault();
+		var _pcode = $(this).data('pcode');
+		var _ptype = $(this).data('ptype'); //24.09.20 상품 / 프로토콜 구분 추가 임윤서
+		var su = $(this);
+					if (confirm("로그인 후 이용가능합니다.\n로그인 하시겠습니까?") == false) {
+				return false;
+			}
+			location.href = '/?pn=member.login.form&_rurl=%2F%3F';
+			return;
+			});
+
+	$(document).on('click', '.js_restocked_list', function(e) {
+		e.preventDefault();
+		var _pcode = $(this).data('pcode');
+		var _ptype = $(this).data('ptype'); //24.09.20 상품 / 프로토콜 구분 추가 임윤서
+		var su = $(this);
+					if (confirm("로그인 후 이용가능합니다.\n로그인 하시겠습니까?") == false) {
+				return false;
+			}
+			location.href = '/?pn=member.login.form&_rurl=%2F%3F';
+			return;
+			});
+
+	$(document).on('click', '.qbAlarm', function(e) {
+		e.preventDefault();
+		var _pcode = $(this).data('pcode');
+		var _ptype = $(this).data('ptype'); //24.09.09 상품 / 프로토콜 구분 추가 임윤서
+		var su = $(this).children("a");
+					if (confirm("로그인 후 이용가능합니다.\n로그인 하시겠습니까?") == false) {
+				return false;
+			}
+			location.href = '/?pn=member.login.form&_rurl=%2F%3F';
+			return;
+			});
+
+
+
+	// 간단보기 버튼 설정
+	$('body').delegate('.js_quick_view', 'click', function(e) {
+		e.preventDefault();
+		var Pcode = $(this).data('pcode');
+		$.get('//bluepharmkorea.co.kr/program/ajax.quick_view.php?qpcode=' + Pcode, function(data) {
+			$('body').append(data);
+			$('.js_quick_view_box').fadeIn();
+		});
+	});
+
+			// -- 로그인공통 로그인 필요할경우
+		$(document).on('click', '.js_login', function() {
+			if (confirm("로그인 후 이용가능합니다.\n로그인 하시겠습니까?") == false) {
+				return false;
+			}
+			location.href = "/?pn=member.login.form&_rurl=%2F%3F";
+			return false;
+		});
+	
+	// 특정영역에서만 스크롤이 가능하도록 처리
+	$('.js_scroll_fix').on('mousewheel', function(e) {
+		var _event = e.originalEvent;
+		var wDelta = _event.wheelDelta || _event.detail;
+		if (wDelta >= 120) this.scrollTop -= 50;
+		else if (wDelta <= -120) this.scrollTop += 50;
+		return false;
+	});
+
+	// 이미지 onerror 처리
+	$('img').error(function() {
+		$(this).unbind('error');
+		$(this).attr('src', '//bluepharmkorea.co.kr/skin/site/basic/images/skin/blank.gif');
+	});
+	$(document).ajaxComplete(function() {
+		$('img').error(function() {
+			$(this).unbind('error');
+			$(this).attr('src', '//bluepharmkorea.co.kr/skin/site/basic/images/skin/blank.gif');
+		});
+	});
+	//$(document).ready(function(){
+	//	// back-key에의해 페이지 이동 시 이전 프로세스 실행 방지
+	//	var iframe = document.createElement('iframe');
+	//	iframe.name = 'common_frame';
+	//	iframe.frameborder = '0';
+	//	//iframe.style = 'display:none';
+	//	iframe.style.display = "none";
+	//	iframe.width = '0';
+	//	iframe.height = '0';
+	//	document.body.appendChild(iframe);
+	//});
+</script>
+
+
+<!-- Hotjar Tracking Code for https://bluepharmkorea.co.kr -->
+<script>
+	(function(h, o, t, j, a, r) {
+		h.hj = h.hj || function() {
+			(h.hj.q = h.hj.q || []).push(arguments)
+		};
+		h._hjSettings = {
+			hjid: 2432637,
+			hjsv: 6
+		};
+		a = o.getElementsByTagName('head')[0];
+		r = o.createElement('script');
+		r.async = 1;
+		r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+		a.appendChild(r);
+	})(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+</script>
+<!-- Hotjar Tracking Code for https://bluepharmkorea.co.kr -->
+
+
+
+
+
+<script>
+var bench = new Array();
+bench['inc.header.php'] = '0.0008초'; 
+bench['intro.php'] = '0.0005초'; 
+bench['소모 메모리'] = '661.9K';
+</script>
+
+
+
+<!-- LOGGER(TM) TRACKING SCRIPT V.40 FOR logger.co.kr / 111634 : COMBINE TYPE / DO NOT ALTER THIS SCRIPT. -->
+<script type="text/javascript">var _TRK_LID = "111634";var _L_TD = "ssl.logger.co.kr";var _TRK_CDMN = ".bluepharmkorea.co.kr";</script>
+<script type="text/javascript">var _CDN_DOMAIN = location.protocol == "https:" ? "https://fs.bizspring.net" : "http://fs.bizspring.net";
+(function (b, s) { var f = b.getElementsByTagName(s)[0], j = b.createElement(s); j.async = true; j.src = "//fs.bizspring.net/fs4/bstrk.1.js"; f.parentNode.insertBefore(j, f); })(document, "script");
+</script>
+<noscript><img alt="Logger Script" width="1" height="1" src="http://ssl.logger.co.kr/tracker.1.tsp?u=111634&amp;js=N"/></noscript>
+<!-- END OF LOGGER TRACKING SCRIPT -->
+
+
+
+<div id="ui-datepicker-div" class="ui-datepicker ui-widget ui-widget-content ui-helper-clearfix ui-corner-all"></div><iframe id="_hjSafeContext_28253265" title="_hjSafeContext" tabindex="-1" aria-hidden="true" src="about:blank" style="display: none !important; width: 1px !important; height: 1px !important; opacity: 0 !important; pointer-events: none !important;"></iframe></body></html>

@@ -1,0 +1,976 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script async="" src="https://member.denall.com/idp/api/auth/sso-token/DenJOB?callback=jQuery190009131374609136034_1752294498873&amp;_=1752294498874"></script>
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta http-equiv="Cache-Control" content="no-cache">
+	<meta http-equiv="Expires" content="-1">
+	<meta http-equiv="Pragma" content="no-cache">
+	<link href="/css/renewal/font.css?ver=20180409" rel="stylesheet" type="text/css">
+    	<link href="/css/renewal/common.css?ver=20200225" rel="stylesheet" type="text/css">
+	<link href="/css/renewal/etc.css?ver=20180409" rel="stylesheet" type="text/css">
+	<link href="/css/renewal/content.css?ver=20200624" rel="stylesheet" type="text/css">
+	<script type="text/javascript" src="/js/renewal/jquery.js"></script>
+	<script type="text/javascript" src="/js/renewal/jquery.bxslider.min.js"></script>
+	<script type="text/javascript" src="/js/renewal/jquery.modal.js"></script>
+	<script type="text/javascript" src="/js/renewal/jquery.magnific-popup.min.js"></script>
+	<script type="text/javascript" src="/js/renewal/jquery-ui.min.js"></script>
+	<script type="text/javascript" src="/js/renewal/jquery.form.js"></script>
+	<script type="text/javascript" src="/js/renewal/common.js?ver=20240729"></script>
+	<script type="text/javascript" src="/js/renewal/cookie.js"></script>
+	<script type="text/javascript" src="/calendar/js/jscal2.js"></script>
+	<script type="text/javascript" src="/calendar/js/lang/ko.js"></script>
+	<script src="/js/renewal/resize/jquery.ae.image.resize.js"></script>
+	<script type="text/javascript" src="/js/renewal/placeholders.min.js"></script>
+			<!-- Global site tag (gtag.js) - Google Analytics -->
+		<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-36325426-1"></script>
+		<script>
+		  window.dataLayer = window.dataLayer || [];
+		  function gtag(){dataLayer.push(arguments);}
+		  gtag('js', new Date());
+		  gtag('config', 'UA-36325426-1');
+		</script>
+		<title>오스템 원클릭 | 치과 포털 사이트</title>
+	<meta name="title" content="오스템 원클릭 | 치과 포털 사이트">
+	<meta name="keywords" content="오스템 원클릭,오스템 전자차트,원클릭 전자차트,오스템 보험청구">
+	<meta name="description" content="오스템임플란트에서 공급하는 소프트웨어 공지사항, Q&amp;A, FAQ 등 주요 정보를 한 눈에 확인할 수 있는 포탈 사이트">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="오스템 원클릭 | 치과 포털 사이트">
+	<meta property="og:description" content="오스템임플란트에서 공급하는 소프트웨어 공지사항, Q&amp;A, FAQ 등 주요 정보를 한 눈에 확인할 수 있는 포탈 사이트">
+	<meta property="og:url" content="https://software.denall.com">
+	<link rel="canonical" href="https://software.denall.com">
+	
+	<link rel="stylesheet" type="text/css" href="/calendar/css/jscal2.css">
+	<link rel="stylesheet" type="text/css" href="/calendar/css/border-radius.css">
+	<link rel="stylesheet" type="text/css" href="/calendar/css/steel/steel.css">
+	<link href="/js/renewal/magnific-popup.css" rel="stylesheet" type="text/css">
+	<link href="/js/renewal/loader/jquery.loader.css" rel="stylesheet">
+	<link href="/images/renewal/favicon.ico?ver=20240611" rel="shortcut icon" type="image/x-icon">
+
+	<script src="/static/js/footer-menu-custom.js"></script>
+	<script src="/static/js/header-menu-custom.js"></script>
+	
+	<link rel="stylesheet" href="/static/css/integ-header.css?ver=20240611">
+	<link rel="stylesheet" href="/static/css/integ-footer.css">
+	<link rel="stylesheet" href="/static/css/integ-mypage.css">
+	<link rel="stylesheet" href="/static/css/font.css">
+	
+	<!--//상단 끝-->
+	<script lang="javascript" type="text/javascript">
+		jQuery.noConflict();
+	</script>
+		
+								</head>
+<body style="zoom: 1;">
+	<div id="wrap">
+		<!--상단 GNB-->
+				<script type="text/javascript">
+			jQuery(document).ready(function() {
+			
+			//jQuery(".locator").hide();
+						
+										// SSO 세션이 없을때만 실행
+				//jQuery('#processing').modal();
+				jQuery.ajax({
+					type: "GET",
+					dataType: "jsonp",
+					cache: false,
+					url: "https://member.denall.com/idp/api/auth/sso-token/DenJOB",
+					success: function(data) {
+						if(data){
+							jQuery.ajax({
+								url: '/members.do?cmd=getTokenData',
+								type: "GET",
+								data : {accessToken: data.access_token},
+								contentType : "application/json",
+								cache: false,
+								success: function(data) {
+									if(data){
+										data = JSON.parse(data);
+										console.log("data", data);
+										var url = "/main.do?cmd=login";
+										jQuery.ajax({
+											type:"post",
+											async: false,
+											dataType:"json",
+											url:url,
+											data : {
+												"login_id": data.username,
+												"login_pw": data.password,
+												"authenticated": data.authenticated
+											},
+											success:function(data){
+												if(data.login_flag =="INVAILD_USER" || data.login_flag =="INVAILD_PASSWORD"){
+												}else {
+													login_after(data);
+												}
+											}
+										});
+									}
+								},
+								error: function(request, x, e){
+								}
+							});
+						}
+					},
+					error: function(request, x, e){
+					}
+				});
+						
+						
+				jQuery(document).on("click","#favorite",function(e){
+					if(e.preventDefault) {
+						e.preventDefault();
+					}	
+				    var bookmarkURL = window.location.href;
+				    var bookmarkTitle = document.title;
+				    var triggerDefault = false;
+
+				    if (window.sidebar && window.sidebar.addPanel) {
+				        window.sidebar.addPanel(bookmarkTitle, bookmarkURL, '');
+				    } else if ((window.sidebar && (navigator.userAgent.toLowerCase().indexOf("firefox") < -1)) || (window.opera && window.print)) {
+				        var obj_this = jQuery(this);
+				        obj_this.attr('href', bookmarkURL);
+				        obj_this.attr('title', bookmarkTitle);
+				        obj_this.attr('rel', 'sidebar');
+				        obj_this.off(e);
+				        triggerDefault = true;
+				    } else if (window.external && ('AddFavorite' in window.external)) {
+				        // IE Favorite
+				        window.external.AddFavorite(bookmarkURL, bookmarkTitle);
+				    } else {
+				        // WebKit - Safari/Chrome
+				        alert((navigator.userAgent.toLowerCase().indexOf('mac') != -1 ? 'Cmd' : 'Ctrl') + '+D 를 이용해 이 페이지를 즐겨찾기에 추가할 수 있습니다.');
+				    }
+
+				    return triggerDefault;
+				});
+						
+				jQuery(document).on("click","#top_a_pop_product",function(e){
+					if(e.preventDefault) {
+						e.preventDefault();
+					}
+					// 팝업 사이즈 지정시 수정
+					popupWinWithNoScroll("https://software.denall.com/7522/main/main.do?cmd=programInstall","805", "680");
+				});
+				
+				jQuery(".subHeader_program a").each(function(e){
+					var left_data = jQuery(this).attr("left_data");
+					var url_cmd = jQuery(location).attr("search");
+					var res_left_data = jQuery("#left_data").val();
+					if(left_data!= undefined && left_data.indexOf("#!#")>0) {
+						var left_obj = left_data.split("#!#");
+						for(var i=0;i<left_obj.length;i++){
+							if(url_cmd.indexOf(left_obj[i])>=0) {
+								jQuery(this).addClass("selected-sw");
+								return false;
+							}
+						}					
+						
+						for(var i=0;i<left_obj.length;i++){
+							if(res_left_data.indexOf(left_obj[i])>=0) {
+								jQuery(this).addClass("selected-sw");
+								return false;
+							}
+						}					
+					} else {
+						if(url_cmd.indexOf(left_data)>=0) {
+							jQuery(this).addClass("selected-sw");
+							return false;
+						}	
+						if(res_left_data != undefined && res_left_data != "" && left_data != undefined && left_data.indexOf(res_left_data)>=0) {
+							jQuery(this).addClass("selected-sw");
+							return false;
+						}
+					}
+				});		
+				
+			});
+			
+		// 멤버스 로그인 창 
+		function loginMembers(){
+			var sUrl = "/members.do?method=popupMembers&type=LOGIN";
+			if(arguments[0] && arguments[0] == 'INTEGRATED'){
+				sUrl = "/members.do?method=popupMembers&type=INTEGRATED";
+			} 
+			if(navigator.appVersion.indexOf("Chrome") == -1){
+				var targetWndName = "loginWindow";
+				var objPopup1 = window.open('', targetWndName, "width=550, height=900, top=50, left=500, scrollbars=yes, status=no, resizable=yes");
+				
+				var referLink = document.createElement('a');
+    			referLink.href = sUrl;
+    			referLink.target = targetWndName;
+    			document.body.appendChild(referLink);
+    			referLink.click();
+
+				if (objPopup1 == null) {
+					alert("차단된 팝업창을 허용해 주십시오.");
+				}
+			} else {
+				var objPopup1 = window.open(sUrl, "", "width=550, height=900, top=50, left=500, scrollbars=yes, status=no, resizable=yes");
+				if (objPopup1 == null) {
+					alert("차단된 팝업창을 허용해 주십시오.");
+				}			
+			}
+		}
+		
+		// 멤버스 회원 수정 창
+		function modifyMembers(){
+			var sUrl = "/members.do?method=popupMembers&type=MODIFY";
+			
+			if(navigator.appVersion.indexOf("Chrome") == -1){
+				var targetWndName = "loginWindow";
+				var objPopup1 = window.open('', targetWndName, "width=1300, height=800, top=50, left=500, scrollbars=yes,  resizable=yes, status=no");
+				
+				var referLink = document.createElement('a');
+    			referLink.href = sUrl;
+    			referLink.target = targetWndName;
+    			document.body.appendChild(referLink);
+    			referLink.click();
+				
+				if (objPopup1 == null) {
+					alert("차단된 팝업창을 허용해 주십시오.");
+				}
+			} else {
+				var objPopup1 = window.open(sUrl, "", "width=1300, height=800, top=50, left=500, scrollbars=yes,  resizable=yes, status=no");
+				if (objPopup1 == null) {
+					alert("차단된 팝업창을 허용해 주십시오.");
+				}			
+			}
+		}
+
+		// 로그인 후 세션체크 프로세스
+		jQuery.fn.session_user_check = function() {
+			jQuery.ajax({
+				type:"post",
+				async: false,
+				dataType:"json",
+				url:"/main.do?cmd=sessionUserCheck",
+				data : jQuery("#frm_login").serialize(),				
+				success:function(data)
+				{
+					if(data.result) {
+						window.location.href = window.location.href; 
+					} else {
+						alert("잘못된 비밀번호 입니다.");
+						return;
+					}
+				},
+				error:function(data)
+				{
+					alert("비밀번호를 잘못 입력하셨습니다.");
+					jQuery("#password").focus();
+					return;						
+				}
+			});	
+		}
+		
+		// 회원전환 공지 팝업
+		function checkMembersNotice(){
+			window.open("https://software.denall.com/members.do?cmd=membersNoticePop",'om_notice_pop','width=800,height=780,top='+(screen.availHeight - 570) / 2+',left='+(screen.availWidth - 600) / 2+',scrollbars=yes,status=no, resizable=yes');
+		}
+		
+		function members_regist(){
+			var channelId = "DenJOB";
+			if (window.location.href.indexOf("/7522/") > -1) { 
+				channelId = "SOFTWARE";
+			} else if (window.location.href.indexOf("/edu/") > -1 || window.location.href.indexOf("dss.do") > -1 || window.location.href.indexOf("/goods/") > -1 || window.location.href.indexOf("/kidi/") > -1 || window.location.href.indexOf("eduinfo.do") > -1 || window.location.href.indexOf("bbs_cfg_no=28") > -1 || window.location.href.indexOf("bbs_cfg_no=14") > -1 || window.location.href.indexOf("bbs_cfg_no=23") > -1 || window.location.href.indexOf("bbs_cfg_no=15") > -1) {
+				channelId = "DenPLE";
+			}
+			
+			location.href = "https://member.denall.com/idp/sign-up?channel-id=" + channelId;
+		}
+
+		function login_after(data) {
+		
+			console.log("login_flag", data.login_flag);
+
+			if (data.login_flag =="VALID_LOGIN") {
+				window.location.href = "/main.do?cmd=loginAfter&membersNotice=Y";
+				
+			} else if(data.login_flag =="MEMBERS_SWITCHED_LOGIN"){
+				window.location.href = "/main.do?cmd=loginAfter";
+				
+			} else if(data.login_flag =="MEMBERS_ADD_USERTYPE"){
+				window.location.href = "/members.do?cmd=addUserType";
+				
+			} else if(data.login_flag =="MEMBERS_ADD_HOSPITAL_INFO"){
+				window.location.href = "/main.do?cmd=loginAfter";
+				
+			} else if(data.login_flag =="MEMBERS_VALID_LOGIN"){
+				window.location.href = "/main.do?cmd=loginAfter";
+				
+			} else if(data.login_flag =="DOR_LOGIN"){ 
+				alert("휴면상태가 해제되었습니다.");
+				window.location.href = "/main.do?cmd=loginAfter";
+				
+			} else {
+				jQuery('#login_button').click();
+			}
+		}
+		
+		function logoutMembers(){
+			jQuery.ajax({
+				type: "GET",
+				dataType: "jsonp",
+				cache: false,
+				async: false,
+				url: "https://member.denall.com/idp/api/auth/sso-logout",
+				success: function(data) {
+					for(var i=0; i<data.length; i++) {
+						jQuery("#logout" + i).attr("src", data[i]);
+					}
+				},
+				error: function(request, x, e){
+				}
+			});
+			document.logout_form.submit();
+			location.href = "https://software.denall.com/main.do?cmd=logout&returnSystem=sw";
+		}
+
+		</script>
+	   
+<iframe name="logout_iframe" style="display:none;"></iframe>
+<iframe id="logout0" style="display:none;" sandbox=""></iframe>
+<iframe id="logout1" style="display:none;" sandbox=""></iframe>
+<iframe id="logout2" style="display:none;" sandbox=""></iframe>
+<iframe id="logout3" style="display:none;" sandbox=""></iframe>
+<iframe id="logout4" style="display:none;" sandbox=""></iframe>
+<iframe id="logout5" style="display:none;" sandbox=""></iframe>
+<iframe id="logout6" style="display:none;" sandbox=""></iframe>
+<iframe id="logout7" style="display:none;" sandbox=""></iframe>
+
+<!-- 각 페이지에 맞게 하단의 class 변경 -->
+<!-- <header id="denallHeader" role="banner" class="denall-tv-integ-wrap" alt="denall mall menu"> -->
+<!-- <header id="denallHeader" role="banner" class="denall-mall-integ-wrap" alt="denall mall menu"> -->
+<!-- <header id="denallHeader" role="banner" class="denall-edu-integ-wrap" alt="denall edu menu"> -->
+<!-- <header id="denallHeader" role="banner" class="denall-job-integ-wrap" alt="denjob menu"> -->
+<!-- <header id="denallHeader" role="banner" class="denall-soft-integ-wrap" alt="denjob software menu"> -->
+
+<form name="logout_form" method="post" target="logout_iframe" action="https://member.denall.com/logout"></form>
+<header id="denallHeader" role="banner" class="denall-soft-integ-wrap" alt="denall tv menu">
+  <div class="mainHeader">
+    <div class="header-left">
+      <!-- Header - logo area -->
+      <h1 class="denall_logo">
+        <a href="http://www.denall.com/members/sso-login?trans-url=/" onclick="gtag('event', 'Button_Click', {'event_category': 'GNB', 'event_label': 'GNB_LOGO', 'value': 1});">
+			<img src="https://denall-esg-jenkins.s3.ap-northeast-2.amazonaws.com/bi-denall.png?ver=20240611" onerror="this.src=&quot;https://denall-esg-jenkins.s3.ap-northeast-2.amazonaws.com/bi-denall.gif&quot;" alt="logo">
+        </a>
+      </h1>
+      <!-- Header - Main Gnb area -->
+      <nav id="denallGnb">
+        <h2 class="screen_out">DenALL 메인 메뉴</h2>
+        <ul class="list_gnb" role="navigation">
+          <li class="list_gnb_item fst vod_home">
+            <a class="list_gnb_link" href="http://www.denall.com/members/sso-login?trans-url=%2F&amp;mall_redirect=false" title="TV" onclick="gtag('event', 'Button_Click', {'event_category': 'GNB', 'event_label': 'GNB_TV', 'value': 2});">
+              <span class="gnb_maintitle">TV</span>
+            </a>
+          </li>
+          <li class="list_gnb_item mall">
+            <a class="list_gnb_link" href="https://mall.denall.com/osm/osm.do?method=relate&amp;trans_url=" title="Mall" onclick="gtag('event', 'Button_Click', {'event_category': 'GNB', 'event_label': 'GNB_MALL', 'value': 3});">
+              <!-- (구)덴올로 이동-->
+              <span class="gnb_maintitle">Mall</span>
+            </a>
+          </li>
+			  <li class="list_gnb_item denple">
+	            <a class="list_gnb_link" href="https://education.denall.com" title="Education" onclick="gtag('event', 'Button_Click', {'event_category': 'GNB', 'event_label': 'GNB_EDUCATION', 'value': 4});">
+              <!-- (구)덴플로 이동 -->
+              <span class="gnb_maintitle">Education</span>
+            </a>
+          </li>
+	          <li class="list_gnb_item denjob">
+				<a class="list_gnb_link" href="https://job.denall.com" title="Job" onclick="gtag('event', 'Button_Click', {'event_category': 'GNB', 'event_label': 'GNB_JOB', 'value': 5});">
+              <!-- (구)덴잡로 이동 -->
+              <span class="gnb_maintitle">Job</span>
+            </a>
+          </li>
+	          <li class="list_gnb_item software active">
+	            <a class="list_gnb_link" href="https://software.denall.com/members.do?method=ssoLogin&amp;trans_url=%2F7522%2Fproduct%2Fproduct.do%3Fcmd%3Dmain" title="Software" onclick="gtag('event', 'Button_Click', {'event_category': 'GNB', 'event_label': 'GNB_SOFTWARE', 'value': 6});">
+              <span class="gnb_maintitle">Software</span>
+            </a>
+          </li>
+		<li class="list_gnb_item Interior">
+			<a class="list_gnb_link" href="https://interior.denall.com" title="Interior">
+				<span class="gnb_maintitle">Interior</span>
+			</a>
+		</li>
+		  <li class="list_gnb_item ems">
+			<a class="list_gnb_link" href="http://eduonline.denall.com/sso-login?returnUrl=" title="협회-학회 학술행사">
+	        	<span class="gnb_maintitle">협회-학회 학술행사</span>
+		    </a>                                                                         
+		  </li>
+        </ul>
+      </nav>
+    </div>
+    <!--Header - 오른쪽 상단 mini Gnb area -->
+    <div class="mini_gnb_list">
+      <ul class="mini_gnb">
+    	        <li class="login" onclick="loginMembers();">로그인</li>
+        <li class="signup" onclick="members_regist()">회원가입</li>        
+                        <li class="service_center">
+	        	          	<a href="https://software.denall.com/7522/board/board.do?cmd=board&amp;db=FAQ">고객센터</a>
+	                </li>
+		      </ul>
+    </div>
+  </div>
+    <div class="subHeader">
+	    <div class="subHeader_program">
+      <a class="subHeader_program_item selected-sw" left_data="7522#!#cmd=main" href="https://software.denall.com/7522/product/product.do?cmd=main">홈</a>
+      <a class="subHeader_program_item" left_data="product#!#cmd=sangdam" href="https://software.denall.com/7522/product/product.do?cmd=product">제품소개</a>
+      <a class="subHeader_program_item" left_data="db=NOTI" href="https://software.denall.com/7522/board/board.do?cmd=board&amp;db=NOTI">공지사항</a>
+      <a class="subHeader_program_item" left_data="db=DOWN" href="https://software.denall.com/7522/board/board.do?cmd=board&amp;db=DOWN">자료실</a>
+      <a class="subHeader_program_item" left_data="db=ONLINEHELP" href="https://software.denall.com/7522/board/board.do?cmd=board&amp;db=ONLINEHELP">도움말</a>
+      <a class="subHeader_program_item" left_data="db=CUSTM" href="https://software.denall.com/7522/board/board.do?cmd=board&amp;db=CUSTM">고객제안</a>
+	  <a class="subHeader_program_item" left_data="db=REVIEW" href="https://software.denall.com/7522/board/board.do?cmd=board&amp;db=REVIEW">사용후기</a>
+    </div>
+    <div class="sub_gnb_button_wrap">
+      <a class="subHeader_submit_button soft_shbtn" href="http://as82.kr/osstem/" target="_">원격지원 요청</a>
+      <a class="subHeader_submit_button soft_shbtn" href="#" id="top_a_pop_product">간편설치</a>
+      <a class="subHeader_submit_button soft_shbtn blue" href="https://software.denall.com/7522/sangdam/sangdam.do?cmd=sangdam">상담신청</a>
+      <a href="https://mcs.denall.com" class="button_find_map" target="_"><img src="/static/images/icon_button_osstem.png?ver=20240611"></a>
+      <a href="https://osstem.com" class="button_about_osstem" target="_"><span>About </span>OSSTEM IMPLANT</a>
+    </div>
+      </div>
+  </header>
+<!-- 공통 header (denall tv / denall mall / den job, software / education 공통) 끝 -->
+<input type="hidden" id="left_data" name="left_data" value="">		<!--//상단 GNB-->
+		<!--컨텐츠 S-->
+							<div class="content_wrap integ-software-wrap">
+								<!-- 레프트 LNB -->
+							<!--//레프트 LNB-->
+			<!--본문-->
+					<style type="text/css">
+			.ico_comm.btn_top {position:fixed !important; bottom:350px !important; text-decoration:none;}
+		</style>
+				<script lang="javascript" type="text/javascript">
+			jQuery(document).ready(function() {
+				
+				// 자세히 보기 버튼 클릭시
+				jQuery(document).on("click",".a_product_id",function(e){
+					if(e.preventDefault) {
+						e.preventDefault();
+					}
+					var product_id = jQuery(this).attr("href");
+					location.href="/7522/product/product.do?cmd=product_detail&product_id="+product_id;				
+				});
+				
+				jQuery('.sw_bxslider').bxSlider({
+					  auto: true,
+					  autoControls: false,
+					  stopAutoOnClick: false,
+					  pager: true,
+					  slideWidth: 570
+				});			
+			});
+			
+		</script>
+
+        <!--컨텐츠-->
+        <div class="sub_content_wrap">
+
+          <!--sub 컨텐츠-->
+          <div class="sub_content sw_content">
+            <div class="sw_box_wrap">
+              <div class="box01">
+                <!-- <h4>배너</h4> -->
+                <!-- software main bn -->
+                <div class="bx-wrapper" style="max-width: 570px;"><div class="bx-viewport" style="width: 100%; overflow: hidden; position: relative; height: 354px;"><div class="sw_bxslider" style="width: 615%; position: relative; transition-duration: 0.5s; transform: translate3d(-1140px, 0px, 0px);"><div class="sw_bxslider_bn_04 bx-clone" style="float: left; list-style: none; position: relative; width: 570px;">
+                    <div class="sw_banner">
+                      <span class="bn_title">One3</span>
+                      <span class="bn_cont">빠르고 정확한 진단/분석/계획 수립<br>고품질의 Volume Rendering</span>
+                      <a href="one3" class="bn_inner_more_btn a_product_id">자세히 보기 &gt;</a>
+                    </div>
+                  </div>
+                  <div class="sw_bxslider_bn_01" style="float: left; list-style: none; position: relative; width: 570px;">
+                    <div class="sw_banner">
+                      <span class="bn_title">두번에/하나로</span>
+                      <span class="bn_cont">두번 클릭으로 보험청구가 가능한 '두번에'<br>치과 병의원의 통합 솔루션 '하나로'</span>
+                      <a href="two" class="bn_inner_more_btn a_product_id">자세히 보기 &gt;</a>
+                    </div>
+                  </div>
+                  <div class="sw_bxslider_bn_02" style="float: left; list-style: none; position: relative; width: 570px;">
+                    <div class="sw_banner">
+                      <span class="bn_title">OneClick</span>
+                      <span class="bn_cont">클릭 한번으로 만들어 가는 디지털 병원<br>효과적인 업무를 위한 Portal 솔루션</span>
+                      <a href="oneclick" class="bn_inner_more_btn a_product_id">자세히 보기 &gt;</a>
+                    </div>
+                  </div>
+                  <div class="sw_bxslider_bn_03" style="float: left; list-style: none; position: relative; width: 570px;">
+                    <div class="sw_banner">
+                      <span class="bn_title">V-Ceph</span>
+                      <span class="bn_cont">교정 전문의, 구강악안면외과 전문의, 성형외과<br>전문의를 위한 교정치료 및 악교정 수술지원 소프트웨어</span>
+                      <a href="vceph" class="bn_inner_more_btn a_product_id">자세히 보기 &gt;</a>
+                    </div>
+                  </div>
+                  <div class="sw_bxslider_bn_04" style="float: left; list-style: none; position: relative; width: 570px;">
+                    <div class="sw_banner">
+                      <span class="bn_title">One3</span>
+                      <span class="bn_cont">빠르고 정확한 진단/분석/계획 수립<br>고품질의 Volume Rendering</span>
+                      <a href="one3" class="bn_inner_more_btn a_product_id">자세히 보기 &gt;</a>
+                    </div>
+                  </div>
+                <div class="sw_bxslider_bn_01 bx-clone" style="float: left; list-style: none; position: relative; width: 570px;">
+                    <div class="sw_banner">
+                      <span class="bn_title">두번에/하나로</span>
+                      <span class="bn_cont">두번 클릭으로 보험청구가 가능한 '두번에'<br>치과 병의원의 통합 솔루션 '하나로'</span>
+                      <a href="two" class="bn_inner_more_btn a_product_id">자세히 보기 &gt;</a>
+                    </div>
+                  </div></div></div><div class="bx-controls bx-has-pager bx-has-controls-direction"><div class="bx-pager bx-default-pager"><div class="bx-pager-item"><a href="" data-slide-index="0" class="bx-pager-link">1</a></div><div class="bx-pager-item"><a href="" data-slide-index="1" class="bx-pager-link active">2</a></div><div class="bx-pager-item"><a href="" data-slide-index="2" class="bx-pager-link">3</a></div><div class="bx-pager-item"><a href="" data-slide-index="3" class="bx-pager-link">4</a></div></div><div class="bx-controls-direction"><a class="bx-prev" href="">Prev</a><a class="bx-next" href="">Next</a></div></div></div>
+                <!-- //software main bn -->
+              </div>
+
+              <div class="box02">
+                <div>
+                  <h4>공지사항</h4>
+                  <a href="/7522/board/board.do?cmd=board&amp;db=NOTI"><span class="more_view">바로가기 &gt;</span></a>
+                </div>
+                <div class="latest_table">
+                  <table>
+                    <colgroup>
+                    <col width="90px">
+                    <col>
+                    </colgroup>
+														<tbody><tr>
+						<td><span class="cate_o">OneClick </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314969&amp;category_idx=0&amp;db=NOTI&amp;category=all"><strong>[OneClick 데스크용] 모바일앱 업데이트 안내</strong></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_o">OneClick </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314968&amp;category_idx=0&amp;db=NOTI&amp;category=all"><strong>[OneClick 진료실용] 모바일앱 업데이트 안내</strong></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_o">OneClick </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314967&amp;category_idx=0&amp;db=NOTI&amp;category=all"><font color="red"> <strong>[OneClick/긴급] OneClick 7월 업데이트 관련 안내</strong></font></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314964&amp;category_idx=0&amp;db=NOTI&amp;category=all"> <font color="Red"> <strong> [공통] 전자차트 온라인 치과 세미나 신청 안내 (25.7.14 월) </strong></font></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_o">OneClick </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314957&amp;category_idx=0&amp;db=NOTI&amp;category=all"><font color="Red"> <strong>[OneClick] 7월 업데이트 안내</strong></font></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314955&amp;category_idx=0&amp;db=NOTI&amp;category=all"><font color="orange"><b> 💡 유용한 꿀팁 가득한 OneClick 네이버 블로그 !💡 </b></font></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_d">두번에 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314918&amp;category_idx=0&amp;db=NOTI&amp;category=all"><strong>[두번에/하나로] 수납 완료 환자 미수금 발생 시 조치사항 </strong></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314915&amp;category_idx=0&amp;db=NOTI&amp;category=all"><font color="blue"> <strong> 네이버 예약 중계 서버 업데이트 공지</strong></font></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314911&amp;category_idx=0&amp;db=NOTI&amp;category=all"><strong> 서울시치과의사회 치과건강보험 전자차트 Hands-on 교육 안내 [25.07.05] </strong></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314895&amp;category_idx=0&amp;db=NOTI&amp;category=all"><strong>[모바일앱] 차트스캔 안드로이드 버전 업데이트 안내</strong></a></td>
+					</tr>
+									                  </tbody></table>
+                </div>
+              </div>
+              
+              <div class="box03">
+                <div>
+                  <h4>FAQ</h4>
+                  <a href="/7522/board/board.do?cmd=board&amp;db=FAQ"><span class="more_view">바로가기 &gt;</span></a>
+                </div>
+                <div class="latest_table">
+                  <table>
+                    <colgroup>
+                      <col width="90px">
+                      <col width="348px">
+                      </colgroup>
+														<tbody><tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314938&amp;category_idx=0&amp;db=FAQ&amp;category=all">CT 산정기준 </a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314937&amp;category_idx=0&amp;db=FAQ&amp;category=all">치근면 처치술 산정기준</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314936&amp;category_idx=0&amp;db=FAQ&amp;category=all">치주치료 재산정 시 청구 방법 </a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314935&amp;category_idx=0&amp;db=FAQ&amp;category=all">행위별 산정 기준 정리</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314928&amp;category_idx=0&amp;db=FAQ&amp;category=all">자주 질문하는 임플란트&amp; 틀니 정리</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314927&amp;category_idx=0&amp;db=FAQ&amp;category=all">[무엇이든 물어보세요] 보험일까? 비보험일까?</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314873&amp;category_idx=0&amp;db=FAQ&amp;category=all">의료급여환자 틀니/임플란트 신청은 어떻게 하나요?</a></td>
+					</tr>
+									                  </tbody></table>
+                </div>
+              </div>
+              
+              <div class="box04">
+                <div>
+                  <h4>Q&amp;A</h4>
+                  <a href="/7522/board/board.do?cmd=board&amp;db=QNA"><span class="more_view">바로가기 &gt;</span></a>
+                </div>
+                <div class="latest_table">
+                  <table>
+														<tbody><tr>
+						<td><span class="cate_d">두번에 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314979&amp;category_idx=0&amp;db=QNA&amp;category=all">고객관리</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_d">두번에 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314978&amp;category_idx=0&amp;db=QNA&amp;category=all">보험틀니</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_d">두번에 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314977&amp;category_idx=0&amp;db=QNA&amp;category=all">연1회 보험스켈링시..</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_d">두번에 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314976&amp;category_idx=0&amp;db=QNA&amp;category=all">보험임플란트할때 잔존치근만 있어도 보험임플란트가 가능한지 궁금합니다</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_o">OneClick </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314974&amp;category_idx=0&amp;db=QNA&amp;category=all">그날 진료한 환자들의 진료내역을 한꺼번에 볼 수 있는 방법이 있을까요?</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_o">OneClick </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314972&amp;category_idx=0&amp;db=QNA&amp;category=all">공인인증서 갱신하고 다른 컴퓨터 연결</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_b">보험정보 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314971&amp;category_idx=0&amp;db=QNA&amp;category=all">치근활택술과 치관확장술 (가)치은절제술 동일부위</a></td>
+					</tr>
+									                  </tbody></table>
+                </div>
+              </div>
+              
+              <div class="box03">
+                <div>
+                  <h4>소프트웨어 꿀팁</h4>
+                  <a href="/7522/board/board.do?cmd=board&amp;db=STIP"><span class="more_view">바로가기 &gt;</span></a>
+                </div>
+                <div class="latest_table">
+                  <table>
+                    <colgroup>
+                      <col width="90px">
+                      <col width="348px">
+                      </colgroup>
+														<tbody><tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314903&amp;category_idx=0&amp;db=STIP&amp;category=all">[OneClick] 원외처방 약제 목록엑셀 저장하기</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314883&amp;category_idx=0&amp;db=STIP&amp;category=all">[OneClick] 소득공제 제외하기</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314882&amp;category_idx=0&amp;db=STIP&amp;category=all">[OneClick] 환자 이름 별표 표시하기, 비밀메모 작성하기</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314876&amp;category_idx=0&amp;db=STIP&amp;category=all">[OneClick] 처치버튼 입력 방식 설정하기</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314875&amp;category_idx=0&amp;db=STIP&amp;category=all">[OneClick] 수술 전 복용약 중단 해피콜하기</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314871&amp;category_idx=0&amp;db=STIP&amp;category=all">[OneClick] 예약표에서 빠르게 빈시간 찾기</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td><a href="/7522/board/board.do?cmd=board_view&amp;no=314849&amp;category_idx=0&amp;db=STIP&amp;category=all">[OneClick] 1회만 내원한 환자, 장기 미내원 환자 검색하기</a></td>
+					</tr>
+									                  </tbody></table>
+                </div>
+              </div>
+              
+              <div class="box04">
+                <div>
+                  <h4>보험청구 꿀팁</h4>
+                  <a href="/7522/board/board.do?cmd=board&amp;db=ITIP"><span class="more_view">바로가기 &gt;</span></a>
+                </div>
+                <div class="latest_table">
+                  <table>
+														<tbody><tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314973&amp;category_idx=0&amp;db=ITIP&amp;category=all">[OneClick]&nbsp;약&nbsp;처방&nbsp;시&nbsp;상병명으로&nbsp;인한&nbsp;삭감&nbsp;줄이기</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314648&amp;category_idx=0&amp;db=ITIP&amp;category=all">2025년 급여 확대 지르코니아 임플란트 보철 재료 건강보험 적용 확정</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=314641&amp;category_idx=0&amp;db=ITIP&amp;category=all">DUR 점검 완료현황 확인 방법</a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=313655&amp;category_idx=0&amp;db=ITIP&amp;category=all"><font color="purple"><strong>[2024년 개정]OneClick을 활용한 보험청구꿀팁</strong></font></a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=312648&amp;category_idx=0&amp;db=ITIP&amp;category=all">[2023년 개정]원클릭을 활용한 보험청구꿀팁 V.01 </a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=311988&amp;category_idx=0&amp;db=ITIP&amp;category=all">2022년 우리치과만 몰랐던 보험청구꿀팁 </a></td>
+					</tr>
+										<tr>
+						<td><span class="cate_e">공통 </span></td>
+						<td>&nbsp;<a href="/7522/board/board.do?cmd=board_view&amp;no=311796&amp;category_idx=0&amp;db=ITIP&amp;category=all">2022 보철치료 최근 청구 경향 Ⅱ</a></td>
+					</tr>
+									                  </tbody></table>
+                </div>
+              </div>
+            </div>
+
+            <!--소프트웨어 컨텐츠 -->
+           
+            <div class="cBtn">
+            </div>
+            <!--//소프트웨어 컨텐츠 -->
+          </div>
+          <!--//sub 컨텐츠-->
+        </div>
+        <!--//컨텐츠-->
+		
+			<!--//본문끝 -->
+		</div>
+		<!--//컨텐츠 S-->
+	</div>
+	<!-- 이용후기 박스 -->
+			<!--//본문끝 -->
+	<!-- event banner -->
+		<!--// event banner -->
+
+	<!-- footer -->
+	<script language="JavaScript">
+	jQuery(document).ready(function() {
+		jQuery.ajax({
+			type: "GET",
+			dataType: "jsonp",
+			cache: false,
+						url: "https://member.denall.com/idp-endpoint/api/channels/SW",
+						
+			success: function(data) {
+				var getUrl = jQuery(location).attr('href');
+				jQuery("#new_footer").html(data.footerHtml);
+				if(getUrl.indexOf("offer.do?cmd=reqOfferDetail") > -1 
+					|| getUrl.indexOf("hunter.do?cmd=hunterDetailView") > -1) {
+					jQuery("#news-tooltip").css("display","none"); 
+					jQuery(".newsticker-bar").css("display","none");
+				}				
+			},
+			error: function(request, x, e){
+			}
+		});
+		
+
+	});
+     
+	
+</script>
+
+<div id="new_footer" style="margin-top: 70px;"><div class="newsticker-button" id="news-tooltip" title="뉴스티커 숨기기">
+    <i class="button-arrow-up button-arrow-down" name="newsticker-button-img"></i>
+</div>
+
+<div class="newsticker-bar newsticker-bar-show">
+    <div class="newsticker-contents">
+        <iframe src="https://www.denall.com/iframe/newsTicker" width="100%" title="news slide contents"></iframe>
+    </div>
+</div>
+<!-- new button //-->
+<footer id="denallFoot" style="margin-top:50px;">
+    <!-- footer gray box notice area -->
+    <div class="footer_menu">
+      <div class="footer_menu_inner l-inner">
+        <div class="inner_footer_fnb">
+          <!-- footer navigation bar -->
+          <ul class="inner_footer_fnb_list">
+            <li><a href="https://www.osstem.com/" title="" target="_blank">회사소개</a></li>
+            <li><a href="https://member.denall.com/idp/terms-of-services/IDP?directory-id=TERMS_OF_USE&amp;channel-id=SOFTWARE&amp;lang=ko_KR" title="">이용약관</a></li>
+            <li><a href="https://member.denall.com/idp/terms-of-services/IDP?directory-id=TERMS_OF_PRIVACY&amp;channel-id=SOFTWARE&amp;lang=ko_KR" style="font-weight:bold;color:#00008B;" title="">개인정보처리방침</a></li>
+            <!-- 2020.07.01 --><li><a href="https://mall.denall.com/cst/cst.do?method=bbsCsWrite&amp;categoryNum=86" title="" onclick="">입점문의</a></li>
+            <li><a href="/7522/board/board.do?cmd=board&amp;db=FAQ" title="">고객센터</a></li>
+            <!-- box 처리 됨 (방송제보)-->
+            <li class="box"><a href="#" title="" onclick="window.open('https://www.denall.com/report')">방송제보</a></li>
+          </ul>
+        </div>
+        <!-- ossbook button area -->
+        <a style="
+            position: absolute;
+            right: 334px;
+            background-color: #f95900;
+            width: 140px;
+            height: 30px;" href="http://www.ossbook.co.kr/" target="_blank">
+            <div style="
+                font-size: 14px;
+                font-weight: bold;
+                font-style: normal;
+                font-stretch: normal;
+                line-height: normal;
+                letter-spacing: -1.05px;
+                color: #fff;
+                width: 108px;
+                height: 18px;
+                margin: 6px 16px;">전자장부 바로가기
+            </div>
+        </a>
+        <!-- sns link area -->
+        <ul class="sns">
+          <li class="sns_item"><a href="https://www.facebook.com/OSSTEM/" title="" target="_blank"><img src="https://member.denall.com/idp/images/icn-fb.png" alt="facebook"></a></li>
+          <li class="sns_item"><a href="https://pf.kakao.com/_hcqvxb" title="" target="_blank"><img src="https://member.denall.com/idp/images/icn-ka.png" alt="kakao"></a></li>
+        </ul>
+        <!-- family site list option -->
+        <div class="family_site_select">
+          <select id="familyPage" onchange="if(this.value) window.open(this.value);">
+            <option value="">FAMILY SITE</option>
+            <option value="https://www.osstem.com">오스템임플란트</option>
+            <option value="https://osstem.recruiter.co.kr">오스템임플란트 채용</option>
+            <option value="http://oneguide.osstem.com">원가이드 주문</option>
+            <option value="https://interior.denall.com">오스템인테리어</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="inner_footer l-inner">
+      <table>
+        <tbody><tr>
+          <td style="width: 104px;">
+            <!-- footer information/copyright -->
+            <div class="footer-logo"><img src="https://member.denall.com/idp/images/ci-color.png" alt="osstem implant logo"></div>
+          </td>
+          <td>
+            <div class="denall_footer_info">
+              <div>
+                <span class="division"><strong>대표 고객센터</strong> TEL : 1588-7522 (상담가능시간 : 평일 09:00~18:00)</span>
+                <span class="division"><strong>쇼핑몰 고객센터(전자금융거래분쟁처리담당)</strong> TEL : 1544-2275 (상담가능시간 : 평일
+                  09:00~18:00)</span>
+                <span class="division">FAX : 070-4015-0184</span>
+                <span class="division">E-mail: online@denall.com</span>
+                <span class="division">오스템임플란트 주식회사 대표이사 : 김해성</span>
+                <span class="division">사업자등록번호 : 112-81-47103</span>
+                <span class="division">개인정보관리 책임자 : 김태용 이사 </span>
+                <span class="division">E-mail: inno@osstem.com</span>
+                <span class="division">의료기기 판매업 신고번호 : 노원 제183호</span>
+                <span class="division">의약품 도매상 허가번호 : 수원 권선 제2010-3740033-00002호</span>
+                <span class="division">건강기능식품일반판매업 : 제2019-0084650호</span>
+                <span class="division">통신판매업신고 : 서울강서 2751호</span>
+                <span class="division">광고매체 심의번호 : 2011-110-09-0323</span>
+                <span class="division">직업정보제공사업 신고번호 : 서울관악 제2012-22호</span>
+                <span class="division">서울시 강서구 마곡중앙12로 3 오스템임플란트(주)</span>
+                <span class="division">대표전화 : 02-2016-7000</span>
+                <span class="">FAX : 02-2016-7001</span>
+              </div>
+              <p class="denall_footer_info_copyright">COPYRIGHT © OSSTEM IMPLANT CO., LTD. ALL RIGHTS RESERVED.</p>
+            </div>
+          </td>
+          <td>
+            <!--인증로고들-->
+            <div class="certification_wrap">
+              <ul class="certification">
+                <li class="certification_mark" style="text-align: right;"><img src="https://member.denall.com/idp/images/footer-mark-03.png" alt="escrow mark"></li>
+              </ul>
+            </div>
+            <!--인증로고들//-->
+          </td>
+        </tr>
+      </tbody></table>
+    </div>
+    
+</footer>
+<script src="//member.denall.com/idp/js/jquery.marquee.min.js"></script>
+<script>
+    //하단 뉴스티커
+    jQuery(document).ready(function () {
+        jQuery(".newsticker-button").click(function () {
+            if(jQuery(".newsticker-bar").css("opacity") === "0") {
+                jQuery(".newsticker-bar").addClass("newsticker-bar-show");
+                jQuery("i[name='newsticker-button-img']").addClass("button-arrow-down");
+                jQuery(".newsticker-button").attr("title","뉴스티커 숨기기");
+            } else {
+                jQuery(".newsticker-bar").removeClass("newsticker-bar-show");
+                jQuery("i[name='newsticker-button-img']").removeClass("button-arrow-down")
+                jQuery("i[name='newsticker-button-img']").addClass("button-arrow-up");
+                jQuery(".newsticker-button").attr("title","뉴스티커 펼치기");
+            }
+        });
+        jQuery("#news-tooltip").tooltip({
+            position: {
+                my: "right bottom20",
+                at: "left bottom"
+            }
+        });
+        jQuery(".newsticker-button").click();
+        jQuery("[role=log].ui-helper-hidden-accessible").remove();
+    });
+</script></div>
+	<div class="r_ban">
+        <ul class="item_list">
+            <li>
+                <a class="review" href="/7522/board/board.do?cmd=board&amp;db=REVIEW"><img src="../../images/oneclick/one-01-review.png"></a>
+            </li>
+            <li class="sns_list">
+                <ul class="sns">
+                    <li>
+                        <a class="oneclick icon" href="https://osstemone.gitbook.io/osstem-sw-manual/" target="_blank"><img src="../../images/oneclick/one-02-oneclick.png"><strong>OneClick<span>사용설명서</span></strong></a>
+                    </li>
+                    <li>
+                        <a class="instagram icon" href="https://www.instagram.com/osstem_oneclick/" target="_blank"><img src="../../images/oneclick/one-03-instgram.png"><strong>OneClick<span>인스타그램</span></strong></a>
+                    </li>
+                    <li>
+                        <a class="naver icon" href="https://blog.naver.com/osstem_oneclick" target="_blank"><img src="../../images/oneclick/one-04-naver.png"><strong>OneClick<span>네이버블로그</span></strong></a>
+                    </li>
+                    <li>
+                        <a class="kakao icon" href="https://pf.kakao.com/_xhxmNwj" target="_blank"><img src="../../images/oneclick/one-05-kakao.png"><strong>카카오채널</strong></a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a id="btn_top_id" href="#wrap" class="aside" title="top"><img src="../../images/oneclick/bn-top.png"></a>
+            </li>
+        </ul>	
+    </div>
+
+<!-- login -->
+<div class="pop_wrap layer" id="popLogin" style="width: 474px; overflow: hidden; top: 50%; margin-top: -228px;">
+	<a href="#" rel="modal:close" class="btn_pop_close3"></a>
+	<h2><img src="/images/renewal/common/icon_login_be.png" alt="">덴잡 로그인</h2>
+	<div class="pop_login_wrap">
+		<div class="input_wrap">
+		<form id="frm_login" name="frm_login">	
+			<input type="text" id="login_id" name="login_id" placeholder="아이디">
+			<input type="password" id="login_pw" name="login_pw" placeholder="비밀번호" value="">
+			<input type="hidden" id="authenticated" name="authenticated" value="">
+			<input type="hidden" id="userAuthorities" name="userAuthorities" value="">
+			<p class="chk-group">
+				<input type="checkbox" id="save_id" name="save_id" value="Y">
+				<label for="save_id">아이디 저장</label>
+			</p>
+		</form>	
+		</div>
+		<div class="btn_wrap div_footer_login">
+			<a href="login" class="btn_login">로그인</a>
+			<a href="join" class="btn_join">회원가입</a>
+			<a href="find" class="btn_find">아이디 / 비밀번호 찾기</a>
+		</div>
+	</div>
+</div>	<!-- //footer -->
+
+
+<script type="text/javascript" src="/js/renewal/browser_check.js?ver=20171109"></script>
+</body></html>

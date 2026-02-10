@@ -1,0 +1,204 @@
+2025-07-14 15:54:29,996 - TestImproved - INFO - === 개선된 스크래퍼 테스트 시작 ===
+2025-07-14 15:54:31,160 - scraper - INFO - Edge WebDriver 초기화 성공
+2025-07-14 15:54:31,161 - TestImproved - INFO - 
+=== '마스크' 검색 테스트 ===
+2025-07-14 15:54:31,161 - TestImproved - INFO - 덴올 검색 테스트...
+2025-07-14 15:54:31,161 - scraper - INFO - 검색 시작: 덴올에서 '마스크' 검색
+2025-07-14 15:54:31,161 - scraper - INFO - 덴올 검색 시작: 마스크
+2025-07-14 15:54:43,367 - scraper - INFO - 덴올 검색창 발견: input[name='search_word']
+2025-07-14 15:54:43,423 - scraper - ERROR - 덴올 검색 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6320681f5+23461]
+	(No symbol) [0x0x7ff631fbc2e0]
+	GetHandleVerifier [0x0x7ff6322e0128+2611928]
+	(No symbol) [0x0x7ff631e17a0a]
+	(No symbol) [0x0x7ff631dfa423]
+	(No symbol) [0x0x7ff631dcea86]
+	(No symbol) [0x0x7ff631dcdd11]
+	(No symbol) [0x0x7ff631dce8b3]
+	(No symbol) [0x0x7ff631ecdd3d]
+	(No symbol) [0x0x7ff631edb0c8]
+	GetHandleVerifier [0x0x7ff63214803b+940523]
+	GetHandleVerifier [0x0x7ff632150d91+976705]
+	(No symbol) [0x0x7ff631fc9ed1]
+	(No symbol) [0x0x7ff631fc28b4]
+	(No symbol) [0x0x7ff631fc2a03]
+	(No symbol) [0x0x7ff631fb44a6]
+	BaseThreadInitThunk [0x0x7ffcac597374+20]
+	RtlUserThreadStart [0x0x7ffcad49cc91+33]
+
+2025-07-14 15:54:43,425 - scraper - INFO - 덴올 검색 완료: 0개 결과
+2025-07-14 15:54:43,425 - TestImproved - WARNING - 덴올 검색 결과 없음
+2025-07-14 15:54:45,425 - TestImproved - INFO - 블루팜코리아 검색 테스트...
+2025-07-14 15:54:45,425 - scraper - INFO - 검색 시작: 블루팜코리아에서 '마스크' 검색
+2025-07-14 15:54:45,426 - scraper - INFO - 블루팜코리아 검색 시작: 마스크
+2025-07-14 15:55:39,803 - scraper - INFO - 블루팜코리아 검색창 발견: input[type='text']
+2025-07-14 15:55:39,815 - scraper - ERROR - 블루팜코리아 검색 실패: Message: invalid element state
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6320681f5+23461]
+	(No symbol) [0x0x7ff631fbc2e0]
+	(No symbol) [0x0x7ff631d8ce40]
+	(No symbol) [0x0x7ff631dd17a6]
+	(No symbol) [0x0x7ff631dfa6ba]
+	(No symbol) [0x0x7ff631dcf58d]
+	(No symbol) [0x0x7ff631dcf44d]
+	(No symbol) [0x0x7ff631dfa980]
+	(No symbol) [0x0x7ff631dcf58d]
+	(No symbol) [0x0x7ff631e1754f]
+	(No symbol) [0x0x7ff631dfa423]
+	(No symbol) [0x0x7ff631dcea86]
+	(No symbol) [0x0x7ff631dcdd11]
+	(No symbol) [0x0x7ff631dce8b3]
+	(No symbol) [0x0x7ff631ecdd3d]
+	(No symbol) [0x0x7ff631edb0c8]
+	GetHandleVerifier [0x0x7ff63214803b+940523]
+	GetHandleVerifier [0x0x7ff632150d91+976705]
+	(No symbol) [0x0x7ff631fc9ed1]
+	(No symbol) [0x0x7ff631fc28b4]
+	(No symbol) [0x0x7ff631fc2a03]
+	(No symbol) [0x0x7ff631fb44a6]
+	BaseThreadInitThunk [0x0x7ffcac597374+20]
+	RtlUserThreadStart [0x0x7ffcad49cc91+33]
+
+2025-07-14 15:55:39,815 - scraper - INFO - 블루팜코리아 검색 완료: 0개 결과
+2025-07-14 15:55:39,816 - TestImproved - WARNING - 블루팜코리아 검색 결과 없음
+2025-07-14 15:55:41,816 - TestImproved - INFO - 
+=== '글러브' 검색 테스트 ===
+2025-07-14 15:55:41,817 - TestImproved - INFO - 덴올 검색 테스트...
+2025-07-14 15:55:41,817 - scraper - INFO - 검색 시작: 덴올에서 '글러브' 검색
+2025-07-14 15:55:41,817 - scraper - INFO - 덴올 검색 시작: 글러브
+2025-07-14 15:55:50,392 - scraper - INFO - 덴올 검색창 발견: input[name='search_word']
+2025-07-14 15:55:50,466 - scraper - ERROR - 덴올 검색 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6320681f5+23461]
+	(No symbol) [0x0x7ff631fbc2e0]
+	GetHandleVerifier [0x0x7ff6322e0128+2611928]
+	(No symbol) [0x0x7ff631e17a0a]
+	(No symbol) [0x0x7ff631dfa423]
+	(No symbol) [0x0x7ff631dcea86]
+	(No symbol) [0x0x7ff631dcdd11]
+	(No symbol) [0x0x7ff631dce8b3]
+	(No symbol) [0x0x7ff631ecdd3d]
+	(No symbol) [0x0x7ff631edb0c8]
+	GetHandleVerifier [0x0x7ff63214803b+940523]
+	GetHandleVerifier [0x0x7ff632150d91+976705]
+	(No symbol) [0x0x7ff631fc9ed1]
+	(No symbol) [0x0x7ff631fc28b4]
+	(No symbol) [0x0x7ff631fc2a03]
+	(No symbol) [0x0x7ff631fb44a6]
+	BaseThreadInitThunk [0x0x7ffcac597374+20]
+	RtlUserThreadStart [0x0x7ffcad49cc91+33]
+
+2025-07-14 15:55:50,467 - scraper - INFO - 덴올 검색 완료: 0개 결과
+2025-07-14 15:55:50,467 - TestImproved - WARNING - 덴올 검색 결과 없음
+2025-07-14 15:55:52,468 - TestImproved - INFO - 블루팜코리아 검색 테스트...
+2025-07-14 15:55:52,468 - scraper - INFO - 검색 시작: 블루팜코리아에서 '글러브' 검색
+2025-07-14 15:55:52,468 - scraper - INFO - 블루팜코리아 검색 시작: 글러브
+2025-07-14 15:56:46,194 - scraper - INFO - 블루팜코리아 검색창 발견: input[type='text']
+2025-07-14 15:56:46,205 - scraper - ERROR - 블루팜코리아 검색 실패: Message: invalid element state
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6320681f5+23461]
+	(No symbol) [0x0x7ff631fbc2e0]
+	(No symbol) [0x0x7ff631d8ce40]
+	(No symbol) [0x0x7ff631dd17a6]
+	(No symbol) [0x0x7ff631dfa6ba]
+	(No symbol) [0x0x7ff631dcf58d]
+	(No symbol) [0x0x7ff631dcf44d]
+	(No symbol) [0x0x7ff631dfa980]
+	(No symbol) [0x0x7ff631dcf58d]
+	(No symbol) [0x0x7ff631e1754f]
+	(No symbol) [0x0x7ff631dfa423]
+	(No symbol) [0x0x7ff631dcea86]
+	(No symbol) [0x0x7ff631dcdd11]
+	(No symbol) [0x0x7ff631dce8b3]
+	(No symbol) [0x0x7ff631ecdd3d]
+	(No symbol) [0x0x7ff631edb0c8]
+	GetHandleVerifier [0x0x7ff63214803b+940523]
+	GetHandleVerifier [0x0x7ff632150d91+976705]
+	(No symbol) [0x0x7ff631fc9ed1]
+	(No symbol) [0x0x7ff631fc28b4]
+	(No symbol) [0x0x7ff631fc2a03]
+	(No symbol) [0x0x7ff631fb44a6]
+	BaseThreadInitThunk [0x0x7ffcac597374+20]
+	RtlUserThreadStart [0x0x7ffcad49cc91+33]
+
+2025-07-14 15:56:46,206 - scraper - INFO - 블루팜코리아 검색 완료: 0개 결과
+2025-07-14 15:56:46,207 - TestImproved - WARNING - 블루팜코리아 검색 결과 없음
+2025-07-14 15:56:48,207 - TestImproved - INFO - 
+=== '치과용' 검색 테스트 ===
+2025-07-14 15:56:48,208 - TestImproved - INFO - 덴올 검색 테스트...
+2025-07-14 15:56:48,208 - scraper - INFO - 검색 시작: 덴올에서 '치과용' 검색
+2025-07-14 15:56:48,208 - scraper - INFO - 덴올 검색 시작: 치과용
+2025-07-14 15:56:57,319 - scraper - INFO - 덴올 검색창 발견: input[name='search_word']
+2025-07-14 15:56:57,385 - scraper - ERROR - 덴올 검색 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6320681f5+23461]
+	(No symbol) [0x0x7ff631fbc2e0]
+	GetHandleVerifier [0x0x7ff6322e0128+2611928]
+	(No symbol) [0x0x7ff631e17a0a]
+	(No symbol) [0x0x7ff631dfa423]
+	(No symbol) [0x0x7ff631dcea86]
+	(No symbol) [0x0x7ff631dcdd11]
+	(No symbol) [0x0x7ff631dce8b3]
+	(No symbol) [0x0x7ff631ecdd3d]
+	(No symbol) [0x0x7ff631edb0c8]
+	GetHandleVerifier [0x0x7ff63214803b+940523]
+	GetHandleVerifier [0x0x7ff632150d91+976705]
+	(No symbol) [0x0x7ff631fc9ed1]
+	(No symbol) [0x0x7ff631fc28b4]
+	(No symbol) [0x0x7ff631fc2a03]
+	(No symbol) [0x0x7ff631fb44a6]
+	BaseThreadInitThunk [0x0x7ffcac597374+20]
+	RtlUserThreadStart [0x0x7ffcad49cc91+33]
+
+2025-07-14 15:56:57,386 - scraper - INFO - 덴올 검색 완료: 0개 결과
+2025-07-14 15:56:57,386 - TestImproved - WARNING - 덴올 검색 결과 없음
+2025-07-14 15:56:59,387 - TestImproved - INFO - 블루팜코리아 검색 테스트...
+2025-07-14 15:56:59,387 - scraper - INFO - 검색 시작: 블루팜코리아에서 '치과용' 검색
+2025-07-14 15:56:59,388 - scraper - INFO - 블루팜코리아 검색 시작: 치과용
+2025-07-14 15:57:53,045 - scraper - INFO - 블루팜코리아 검색창 발견: input[type='text']
+2025-07-14 15:57:53,055 - scraper - ERROR - 블루팜코리아 검색 실패: Message: invalid element state
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6320681f5+23461]
+	(No symbol) [0x0x7ff631fbc2e0]
+	(No symbol) [0x0x7ff631d8ce40]
+	(No symbol) [0x0x7ff631dd17a6]
+	(No symbol) [0x0x7ff631dfa6ba]
+	(No symbol) [0x0x7ff631dcf58d]
+	(No symbol) [0x0x7ff631dcf44d]
+	(No symbol) [0x0x7ff631dfa980]
+	(No symbol) [0x0x7ff631dcf58d]
+	(No symbol) [0x0x7ff631e1754f]
+	(No symbol) [0x0x7ff631dfa423]
+	(No symbol) [0x0x7ff631dcea86]
+	(No symbol) [0x0x7ff631dcdd11]
+	(No symbol) [0x0x7ff631dce8b3]
+	(No symbol) [0x0x7ff631ecdd3d]
+	(No symbol) [0x0x7ff631edb0c8]
+	GetHandleVerifier [0x0x7ff63214803b+940523]
+	GetHandleVerifier [0x0x7ff632150d91+976705]
+	(No symbol) [0x0x7ff631fc9ed1]
+	(No symbol) [0x0x7ff631fc28b4]
+	(No symbol) [0x0x7ff631fc2a03]
+	(No symbol) [0x0x7ff631fb44a6]
+	BaseThreadInitThunk [0x0x7ffcac597374+20]
+	RtlUserThreadStart [0x0x7ffcad49cc91+33]
+
+2025-07-14 15:57:53,056 - scraper - INFO - 블루팜코리아 검색 완료: 0개 결과
+2025-07-14 15:57:53,056 - TestImproved - WARNING - 블루팜코리아 검색 결과 없음
+2025-07-14 15:57:57,286 - TestImproved - INFO - 테스트 완료

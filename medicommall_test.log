@@ -1,0 +1,65 @@
+2025-07-12 10:29:39,510 - INFO - === 메디컴몰 사이트 접근 테스트 시작 ===
+2025-07-12 10:29:40,885 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:29:40,886 - INFO - 메디컴몰 메인 페이지 접근...
+2025-07-12 10:29:48,891 - INFO - ✅ 메디컴몰 메인 페이지 접근 성공
+2025-07-12 10:29:48,891 - INFO - 페이지 제목: 메디컴몰
+2025-07-12 10:29:48,891 - INFO - 현재 URL: https://www.medicommall.co.kr/
+2025-07-12 10:29:48,891 - INFO - 로그인 페이지 접근 시도...
+2025-07-12 10:29:49,585 - INFO - 로그인 버튼 클릭 성공: a[href*='login']
+2025-07-12 10:29:52,591 - INFO - ✅ 로그인 페이지 접근 성공
+2025-07-12 10:29:52,592 - INFO - 로그인 페이지 제목: 메디컴몰
+2025-07-12 10:29:52,592 - INFO - 로그인 페이지 URL: https://www.medicommall.co.kr/member/login.php
+2025-07-12 10:29:54,762 - INFO - === 메디컴몰 사이트 구조 분석 시작 ===
+2025-07-12 10:29:56,099 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:30:03,041 - INFO - 페이지 제목: 메디컴몰
+2025-07-12 10:30:03,041 - INFO - 현재 URL: https://www.medicommall.co.kr/
+2025-07-12 10:30:03,041 - INFO - 페이지 소스 길이: 138620
+2025-07-12 10:30:03,047 - INFO - 검색 관련 입력 필드 수: 1
+2025-07-12 10:30:03,062 - INFO - 검색 요소 1: placeholder='', name='keyword', id='search-form'
+2025-07-12 10:30:03,069 - INFO - 가격 관련 요소 수: 32
+2025-07-12 10:30:03,081 - ERROR - ❌ 메디컴몰 사이트 구조 분석 실패: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c5381c]
+	(No symbol) [0x0x7ff712c560ac]
+	(No symbol) [0x0x7ff712c5617f]
+	(No symbol) [0x0x7ff712c98d2b]
+	(No symbol) [0x0x7ff712c9946b]
+	(No symbol) [0x0x7ff712cd9a97]
+	(No symbol) [0x0x7ff712cba6ff]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:30:03,083 - INFO - === 메디컴몰 검색 테스트 시작 ===
+2025-07-12 10:30:04,248 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:30:09,166 - INFO - 메디컴몰에서 '임플란트' 검색 시도...
+2025-07-12 10:30:09,166 - INFO - 검색 시작: 메디컴몰에서 '임플란트' 검색
+2025-07-12 10:30:09,166 - INFO - 메디컴몰 검색 시작: 임플란트
+2025-07-12 10:30:09,181 - INFO - 검색창 찾음: input[name='keyword']
+2025-07-12 10:30:09,218 - INFO - 검색어 입력 완료
+2025-07-12 10:30:09,230 - INFO - 검색 버튼 찾음: input#btnSearchTop
+2025-07-12 10:30:09,695 - INFO - 검색 버튼 클릭 완료
+2025-07-12 10:30:12,712 - INFO - 페이지 소스 길이: 53149
+2025-07-12 10:30:12,743 - INFO - 상품 컨테이너 찾음: [class*="item"] - 2개
+2025-07-12 10:30:12,744 - INFO - 상품 1 파싱 성공: 메가젠 임플란트 에프터 케어 후은 치약 - 8,000원
+2025-07-12 10:30:12,745 - WARNING - 상품 2 요소 찾기 실패 - name: True, price: False
+2025-07-12 10:30:12,745 - INFO - 메디컴몰 검색 완료: 1개 결과
+2025-07-12 10:30:12,745 - INFO - ✅ 메디컴몰 검색 성공! 1개 결과
+2025-07-12 10:30:12,745 - INFO - 결과 1: 메가젠 임플란트 에프터 케어 후은 치약 - 8,000원

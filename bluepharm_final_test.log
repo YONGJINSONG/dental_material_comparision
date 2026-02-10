@@ -1,0 +1,34 @@
+2025-07-12 11:11:37,324 - INFO - === 블루팜코리아 URL 구조 테스트 ===
+2025-07-12 11:11:38,569 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 11:11:38,569 - INFO - 검색 결과 페이지 직접 접근: https://bluepharmkorea.co.kr/?pn=product.search.list&errataSearch=Y&searchtype=&search_word=임플란트
+2025-07-12 11:11:43,648 - ERROR - ❌ 블루팜코리아 URL 구조 테스트 실패: Alert Text: 로그인이 필요한 서비스 입니다.
+Message: unexpected alert open: {Alert text : 로그인이 필요한 서비스 입니다.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712cd7a0a]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 11:11:43,650 - INFO - === 블루팜코리아 검색 기능 최종 테스트 ===
+2025-07-12 11:11:44,855 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 11:11:44,855 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 11:11:49,626 - INFO - 블루팜코리아에서 '임플란트' 검색 시도...
+2025-07-12 11:11:49,626 - INFO - 검색 시작: 블루팜코리아에서 '임플란트' 검색
+2025-07-12 11:11:49,626 - INFO - 블루팜코리아 검색 시작: 임플란트
+2025-07-12 11:15:03,391 - ERROR - 검색창을 찾을 수 없음
+2025-07-12 11:15:03,391 - WARNING - ⚠️ 블루팜코리아 검색 결과 없음 (로그인이 필요하거나 검색어가 없을 수 있음)

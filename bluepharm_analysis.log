@@ -1,0 +1,657 @@
+2025-07-12 10:42:27,795 - INFO - 블루팜코리아 사이트 구조 분석 시작
+2025-07-12 10:42:29,029 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 10:42:34,200 - INFO - 페이지 제목: 개인 정보 오류
+2025-07-12 10:42:34,201 - INFO - 현재 URL: https://www.bluepharm.co.kr/
+2025-07-12 10:42:34,201 - INFO - 
+2025-07-12 10:42:34,201 - INFO - === 검색 관련 요소 분석 시작 ===
+2025-07-12 10:42:34,207 - INFO - 전체 input 요소 수: 1
+2025-07-12 10:42:34,226 - INFO - 검색 관련 input 요소 수: 0
+2025-07-12 10:42:34,226 - INFO - === 검색 버튼 분석 시작 ===
+2025-07-12 10:42:44,327 - INFO - 검색 버튼 후보 수: 0
+2025-07-12 10:42:44,328 - INFO - === 폼 요소 분석 시작 ===
+2025-07-12 10:42:54,349 - INFO - 폼 요소 수: 0
+2025-07-12 10:42:54,349 - INFO - === 권장 선택자 제안 ===
+2025-07-12 10:42:56,488 - INFO - 분석 완료
+2025-07-12 10:43:00,069 - INFO - 블루팜코리아 사이트 구조 분석 시작
+2025-07-12 10:43:01,300 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 10:43:06,485 - ERROR - 분석 중 오류 발생: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c3ce20]
+	(No symbol) [0x0x7ff712c5b61a]
+	(No symbol) [0x0x7ff712cbfd1b]
+	(No symbol) [0x0x7ff712cd6e5a]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:43:08,602 - INFO - 분석 완료
+2025-07-12 10:46:16,023 - INFO - 블루팜코리아 사이트 구조 분석 시작
+2025-07-12 10:46:17,227 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 10:46:24,071 - INFO - 페이지 제목: 전문의약품 인공지능형 온라인스토어 블루팜코리아
+2025-07-12 10:46:24,071 - INFO - 현재 URL: https://bluepharmkorea.co.kr/
+2025-07-12 10:46:24,071 - INFO - 
+2025-07-12 10:46:24,071 - INFO - === 검색 관련 요소 분석 시작 ===
+2025-07-12 10:46:24,078 - INFO - 전체 input 요소 수: 39
+2025-07-12 10:46:24,679 - INFO - 검색 관련 input 요소 수: 20
+2025-07-12 10:46:24,679 - INFO - 검색 요소 1:
+2025-07-12 10:46:24,679 - INFO -   - type: text
+2025-07-12 10:46:24,679 - INFO -   - name: ckid
+2025-07-12 10:46:24,679 - INFO -   - id: ckid
+2025-07-12 10:46:24,679 - INFO -   - class: id
+2025-07-12 10:46:24,679 - INFO -   - placeholder: 아이디를 입력해주세요.
+2025-07-12 10:46:24,679 - INFO -   - displayed: False
+2025-07-12 10:46:24,679 - INFO -   - enabled: True
+2025-07-12 10:46:24,679 - INFO - 
+2025-07-12 10:46:24,680 - INFO - 검색 요소 2:
+2025-07-12 10:46:24,680 - INFO -   - type: text
+2025-07-12 10:46:24,680 - INFO -   - name: name
+2025-07-12 10:46:24,680 - INFO -   - id: mdg_auth_name
+2025-07-12 10:46:24,680 - INFO -   - class: 
+2025-07-12 10:46:24,680 - INFO -   - placeholder: 이름을 입력해주세요
+2025-07-12 10:46:24,680 - INFO -   - displayed: False
+2025-07-12 10:46:24,680 - INFO -   - enabled: True
+2025-07-12 10:46:24,680 - INFO - 
+2025-07-12 10:46:24,680 - INFO - 검색 요소 3:
+2025-07-12 10:46:24,680 - INFO -   - type: text
+2025-07-12 10:46:24,680 - INFO -   - name: license_no
+2025-07-12 10:46:24,680 - INFO -   - id: mdg_auth_lno
+2025-07-12 10:46:24,680 - INFO -   - class: 
+2025-07-12 10:46:24,681 - INFO -   - placeholder: - 없이 입력해주세요
+2025-07-12 10:46:24,681 - INFO -   - displayed: False
+2025-07-12 10:46:24,681 - INFO -   - enabled: True
+2025-07-12 10:46:24,681 - INFO - 
+2025-07-12 10:46:24,681 - INFO - 검색 요소 4:
+2025-07-12 10:46:24,681 - INFO -   - type: text
+2025-07-12 10:46:24,681 - INFO -   - name: tel
+2025-07-12 10:46:24,681 - INFO -   - id: mdg_auth_tel
+2025-07-12 10:46:24,681 - INFO -   - class: 
+2025-07-12 10:46:24,681 - INFO -   - placeholder: - 없이 입력해주세요
+2025-07-12 10:46:24,681 - INFO -   - displayed: False
+2025-07-12 10:46:24,681 - INFO -   - enabled: True
+2025-07-12 10:46:24,681 - INFO - 
+2025-07-12 10:46:24,681 - INFO - 검색 요소 5:
+2025-07-12 10:46:24,682 - INFO -   - type: text
+2025-07-12 10:46:24,682 - INFO -   - name: auth_num
+2025-07-12 10:46:24,682 - INFO -   - id: mdg_auth_num
+2025-07-12 10:46:24,682 - INFO -   - class: 
+2025-07-12 10:46:24,682 - INFO -   - placeholder: 인증번호를 입력해주세요
+2025-07-12 10:46:24,682 - INFO -   - displayed: False
+2025-07-12 10:46:24,682 - INFO -   - enabled: True
+2025-07-12 10:46:24,682 - INFO - 
+2025-07-12 10:46:24,682 - INFO - 검색 요소 6:
+2025-07-12 10:46:24,683 - INFO -   - type: text
+2025-07-12 10:46:24,683 - INFO -   - name: join_id
+2025-07-12 10:46:24,683 - INFO -   - id: mdg_modi_uid
+2025-07-12 10:46:24,683 - INFO -   - class: js_join_id
+2025-07-12 10:46:24,683 - INFO -   - placeholder: 사용하실 ID를 입력해주세요
+2025-07-12 10:46:24,683 - INFO -   - displayed: False
+2025-07-12 10:46:24,684 - INFO -   - enabled: True
+2025-07-12 10:46:24,684 - INFO - 
+2025-07-12 10:46:24,684 - INFO - 검색 요소 7:
+2025-07-12 10:46:24,684 - INFO -   - type: text
+2025-07-12 10:46:24,684 - INFO -   - name: 
+2025-07-12 10:46:24,685 - INFO -   - id: rst_in_id
+2025-07-12 10:46:24,685 - INFO -   - class: 
+2025-07-12 10:46:24,685 - INFO -   - placeholder: 
+2025-07-12 10:46:24,685 - INFO -   - displayed: False
+2025-07-12 10:46:24,685 - INFO -   - enabled: True
+2025-07-12 10:46:24,685 - INFO - 
+2025-07-12 10:46:24,685 - INFO - 검색 요소 8:
+2025-07-12 10:46:24,685 - INFO -   - type: text
+2025-07-12 10:46:24,686 - INFO -   - name: 
+2025-07-12 10:46:24,686 - INFO -   - id: rst_in_name
+2025-07-12 10:46:24,686 - INFO -   - class: 
+2025-07-12 10:46:24,686 - INFO -   - placeholder: 
+2025-07-12 10:46:24,686 - INFO -   - displayed: False
+2025-07-12 10:46:24,686 - INFO -   - enabled: True
+2025-07-12 10:46:24,686 - INFO - 
+2025-07-12 10:46:24,686 - INFO - 검색 요소 9:
+2025-07-12 10:46:24,686 - INFO -   - type: text
+2025-07-12 10:46:24,686 - INFO -   - name: 
+2025-07-12 10:46:24,686 - INFO -   - id: rst_D_license_no
+2025-07-12 10:46:24,686 - INFO -   - class: 
+2025-07-12 10:46:24,686 - INFO -   - placeholder: 
+2025-07-12 10:46:24,687 - INFO -   - displayed: False
+2025-07-12 10:46:24,687 - INFO -   - enabled: True
+2025-07-12 10:46:24,687 - INFO - 
+2025-07-12 10:46:24,687 - INFO - 검색 요소 10:
+2025-07-12 10:46:24,687 - INFO -   - type: text
+2025-07-12 10:46:24,687 - INFO -   - name: 
+2025-07-12 10:46:24,687 - INFO -   - id: rst_in_tel2
+2025-07-12 10:46:24,687 - INFO -   - class: 
+2025-07-12 10:46:24,687 - INFO -   - placeholder: 
+2025-07-12 10:46:24,687 - INFO -   - displayed: False
+2025-07-12 10:46:24,687 - INFO -   - enabled: True
+2025-07-12 10:46:24,687 - INFO - 
+2025-07-12 10:46:24,687 - INFO - 검색 요소 11:
+2025-07-12 10:46:24,687 - INFO -   - type: text
+2025-07-12 10:46:24,687 - INFO -   - name: login_id
+2025-07-12 10:46:24,688 - INFO -   - id: login_id
+2025-07-12 10:46:24,688 - INFO -   - class: text
+2025-07-12 10:46:24,688 - INFO -   - placeholder: 아이디
+2025-07-12 10:46:24,688 - INFO -   - displayed: True
+2025-07-12 10:46:24,688 - INFO -   - enabled: True
+2025-07-12 10:46:24,688 - INFO - 
+2025-07-12 10:46:24,688 - INFO - 검색 요소 12:
+2025-07-12 10:46:24,688 - INFO -   - type: password
+2025-07-12 10:46:24,688 - INFO -   - name: login_password
+2025-07-12 10:46:24,688 - INFO -   - id: login_password
+2025-07-12 10:46:24,689 - INFO -   - class: text
+2025-07-12 10:46:24,689 - INFO -   - placeholder: 비밀번호
+2025-07-12 10:46:24,689 - INFO -   - displayed: True
+2025-07-12 10:46:24,689 - INFO -   - enabled: True
+2025-07-12 10:46:24,689 - INFO - 
+2025-07-12 10:46:24,689 - INFO - 검색 요소 13:
+2025-07-12 10:46:24,689 - INFO -   - type: text
+2025-07-12 10:46:24,689 - INFO -   - name: _boardtitle
+2025-07-12 10:46:24,689 - INFO -   - id: 
+2025-07-12 10:46:24,689 - INFO -   - class: 
+2025-07-12 10:46:24,689 - INFO -   - placeholder: 문의제목을 입력해주세요
+2025-07-12 10:46:24,689 - INFO -   - displayed: False
+2025-07-12 10:46:24,689 - INFO -   - enabled: True
+2025-07-12 10:46:24,690 - INFO - 
+2025-07-12 10:46:24,690 - INFO - 검색 요소 14:
+2025-07-12 10:46:24,690 - INFO -   - type: text
+2025-07-12 10:46:24,690 - INFO -   - name: 
+2025-07-12 10:46:24,690 - INFO -   - id: 
+2025-07-12 10:46:24,690 - INFO -   - class: file_root
+2025-07-12 10:46:24,690 - INFO -   - placeholder: 
+2025-07-12 10:46:24,690 - INFO -   - displayed: False
+2025-07-12 10:46:24,690 - INFO -   - enabled: True
+2025-07-12 10:46:24,690 - INFO - 
+2025-07-12 10:46:24,691 - INFO - 검색 요소 15:
+2025-07-12 10:46:24,691 - INFO -   - type: text
+2025-07-12 10:46:24,691 - INFO -   - name: ozp_name
+2025-07-12 10:46:24,691 - INFO -   - id: ozp_name
+2025-07-12 10:46:24,691 - INFO -   - class: 
+2025-07-12 10:46:24,691 - INFO -   - placeholder: 
+2025-07-12 10:46:24,691 - INFO -   - displayed: False
+2025-07-12 10:46:24,691 - INFO -   - enabled: True
+2025-07-12 10:46:24,691 - INFO - 
+2025-07-12 10:46:24,691 - INFO - 검색 요소 16:
+2025-07-12 10:46:24,691 - INFO -   - type: text
+2025-07-12 10:46:24,691 - INFO -   - name: ozp_tel
+2025-07-12 10:46:24,691 - INFO -   - id: ozp_tel
+2025-07-12 10:46:24,691 - INFO -   - class: tel
+2025-07-12 10:46:24,691 - INFO -   - placeholder: 숫자만 입력
+2025-07-12 10:46:24,692 - INFO -   - displayed: False
+2025-07-12 10:46:24,692 - INFO -   - enabled: True
+2025-07-12 10:46:24,692 - INFO - 
+2025-07-12 10:46:24,692 - INFO - 검색 요소 17:
+2025-07-12 10:46:24,692 - INFO -   - type: text
+2025-07-12 10:46:24,692 - INFO -   - name: ozp_open_area
+2025-07-12 10:46:24,692 - INFO -   - id: ozp_open_area
+2025-07-12 10:46:24,692 - INFO -   - class: 
+2025-07-12 10:46:24,692 - INFO -   - placeholder: 
+2025-07-12 10:46:24,692 - INFO -   - displayed: False
+2025-07-12 10:46:24,692 - INFO -   - enabled: True
+2025-07-12 10:46:24,692 - INFO - 
+2025-07-12 10:46:24,693 - INFO - 검색 요소 18:
+2025-07-12 10:46:24,693 - INFO -   - type: text
+2025-07-12 10:46:24,693 - INFO -   - name: ozp_contact_time
+2025-07-12 10:46:24,693 - INFO -   - id: ozp_contact_time
+2025-07-12 10:46:24,693 - INFO -   - class: 
+2025-07-12 10:46:24,693 - INFO -   - placeholder: 
+2025-07-12 10:46:24,693 - INFO -   - displayed: False
+2025-07-12 10:46:24,693 - INFO -   - enabled: True
+2025-07-12 10:46:24,693 - INFO - 
+2025-07-12 10:46:24,693 - INFO - 검색 요소 19:
+2025-07-12 10:46:24,693 - INFO -   - type: text
+2025-07-12 10:46:24,693 - INFO -   - name: ozp_open_date
+2025-07-12 10:46:24,693 - INFO -   - id: ozp_open_date
+2025-07-12 10:46:24,693 - INFO -   - class: startDate hasDatepicker
+2025-07-12 10:46:24,694 - INFO -   - placeholder: YYYY.MM.DD
+2025-07-12 10:46:24,694 - INFO -   - displayed: False
+2025-07-12 10:46:24,694 - INFO -   - enabled: True
+2025-07-12 10:46:24,694 - INFO - 
+2025-07-12 10:46:24,694 - INFO - 검색 요소 20:
+2025-07-12 10:46:24,694 - INFO -   - type: text
+2025-07-12 10:46:24,694 - INFO -   - name: ozp_content
+2025-07-12 10:46:24,694 - INFO -   - id: ozp_content
+2025-07-12 10:46:24,694 - INFO -   - class: 
+2025-07-12 10:46:24,694 - INFO -   - placeholder: 
+2025-07-12 10:46:24,694 - INFO -   - displayed: False
+2025-07-12 10:46:24,694 - INFO -   - enabled: True
+2025-07-12 10:46:24,694 - INFO - 
+2025-07-12 10:46:24,694 - INFO - === 검색 버튼 분석 시작 ===
+2025-07-12 10:46:35,729 - INFO - 검색 버튼 후보 수: 14
+2025-07-12 10:46:35,729 - INFO - 검색 버튼 후보 1:
+2025-07-12 10:46:35,729 - INFO -   - type: button
+2025-07-12 10:46:35,729 - INFO -   - tag: button
+2025-07-12 10:46:35,730 - INFO -   - text: 
+2025-07-12 10:46:35,730 - INFO -   - name: 
+2025-07-12 10:46:35,730 - INFO -   - id: 
+2025-07-12 10:46:35,730 - INFO -   - class: btn_chatbot
+2025-07-12 10:46:35,730 - INFO -   - onclick: 
+2025-07-12 10:46:35,730 - INFO -   - displayed: True
+2025-07-12 10:46:35,730 - INFO -   - enabled: True
+2025-07-12 10:46:35,730 - INFO - 
+2025-07-12 10:46:35,730 - INFO - 검색 버튼 후보 2:
+2025-07-12 10:46:35,730 - INFO -   - type: button
+2025-07-12 10:46:35,730 - INFO -   - tag: button
+2025-07-12 10:46:35,730 - INFO -   - text: 
+2025-07-12 10:46:35,730 - INFO -   - name: 
+2025-07-12 10:46:35,730 - INFO -   - id: 
+2025-07-12 10:46:35,730 - INFO -   - class: btn_tooltip_close
+2025-07-12 10:46:35,731 - INFO -   - onclick: 
+2025-07-12 10:46:35,731 - INFO -   - displayed: True
+2025-07-12 10:46:35,731 - INFO -   - enabled: True
+2025-07-12 10:46:35,731 - INFO - 
+2025-07-12 10:46:35,731 - INFO - 검색 버튼 후보 3:
+2025-07-12 10:46:35,731 - INFO -   - type: button
+2025-07-12 10:46:35,731 - INFO -   - tag: button
+2025-07-12 10:46:35,731 - INFO -   - text: 
+2025-07-12 10:46:35,731 - INFO -   - name: 
+2025-07-12 10:46:35,731 - INFO -   - id: 
+2025-07-12 10:46:35,731 - INFO -   - class: btn_pop_close
+2025-07-12 10:46:35,731 - INFO -   - onclick: popChatClose();
+2025-07-12 10:46:35,731 - INFO -   - displayed: False
+2025-07-12 10:46:35,731 - INFO -   - enabled: True
+2025-07-12 10:46:35,731 - INFO - 
+2025-07-12 10:46:35,731 - INFO - 검색 버튼 후보 4:
+2025-07-12 10:46:35,732 - INFO -   - type: button
+2025-07-12 10:46:35,732 - INFO -   - tag: button
+2025-07-12 10:46:35,732 - INFO -   - text: 
+2025-07-12 10:46:35,732 - INFO -   - name: 
+2025-07-12 10:46:35,732 - INFO -   - id: 
+2025-07-12 10:46:35,732 - INFO -   - class: btn_sel_type kakao
+2025-07-12 10:46:35,732 - INFO -   - onclick: 
+2025-07-12 10:46:35,733 - INFO -   - displayed: False
+2025-07-12 10:46:35,733 - INFO -   - enabled: True
+2025-07-12 10:46:35,733 - INFO - 
+2025-07-12 10:46:35,733 - INFO - 검색 버튼 후보 5:
+2025-07-12 10:46:35,733 - INFO -   - type: button
+2025-07-12 10:46:35,733 - INFO -   - tag: button
+2025-07-12 10:46:35,733 - INFO -   - text: 
+2025-07-12 10:46:35,734 - INFO -   - name: 
+2025-07-12 10:46:35,734 - INFO -   - id: 
+2025-07-12 10:46:35,734 - INFO -   - class: btn_pop_back
+2025-07-12 10:46:35,734 - INFO -   - onclick: popChatMove('inquiry_board', 'sel_type');
+2025-07-12 10:46:35,734 - INFO -   - displayed: False
+2025-07-12 10:46:35,734 - INFO -   - enabled: True
+2025-07-12 10:46:35,734 - INFO - 
+2025-07-12 10:46:35,734 - INFO - 검색 버튼 후보 6:
+2025-07-12 10:46:35,735 - INFO -   - type: button
+2025-07-12 10:46:35,735 - INFO -   - tag: button
+2025-07-12 10:46:35,735 - INFO -   - text: 
+2025-07-12 10:46:35,735 - INFO -   - name: 
+2025-07-12 10:46:35,735 - INFO -   - id: 
+2025-07-12 10:46:35,735 - INFO -   - class: btn_pop_close
+2025-07-12 10:46:35,735 - INFO -   - onclick: popChatClose();
+2025-07-12 10:46:35,735 - INFO -   - displayed: False
+2025-07-12 10:46:35,736 - INFO -   - enabled: True
+2025-07-12 10:46:35,736 - INFO - 
+2025-07-12 10:46:35,736 - INFO - 검색 버튼 후보 7:
+2025-07-12 10:46:35,736 - INFO -   - type: button
+2025-07-12 10:46:35,736 - INFO -   - tag: button
+2025-07-12 10:46:35,736 - INFO -   - text: 
+2025-07-12 10:46:35,736 - INFO -   - name: 
+2025-07-12 10:46:35,736 - INFO -   - id: 
+2025-07-12 10:46:35,736 - INFO -   - class: btn_complete
+2025-07-12 10:46:35,736 - INFO -   - onclick: popCheatSave();
+2025-07-12 10:46:35,736 - INFO -   - displayed: False
+2025-07-12 10:46:35,736 - INFO -   - enabled: True
+2025-07-12 10:46:35,737 - INFO - 
+2025-07-12 10:46:35,737 - INFO - 검색 버튼 후보 8:
+2025-07-12 10:46:35,737 - INFO -   - type: button
+2025-07-12 10:46:35,737 - INFO -   - tag: button
+2025-07-12 10:46:35,737 - INFO -   - text: 
+2025-07-12 10:46:35,737 - INFO -   - name: 
+2025-07-12 10:46:35,737 - INFO -   - id: 
+2025-07-12 10:46:35,737 - INFO -   - class: btn_pop_back
+2025-07-12 10:46:35,737 - INFO -   - onclick: popChatMove('complete', 'inquiry_board');
+2025-07-12 10:46:35,737 - INFO -   - displayed: False
+2025-07-12 10:46:35,737 - INFO -   - enabled: True
+2025-07-12 10:46:35,737 - INFO - 
+2025-07-12 10:46:35,737 - INFO - 검색 버튼 후보 9:
+2025-07-12 10:46:35,737 - INFO -   - type: button
+2025-07-12 10:46:35,738 - INFO -   - tag: button
+2025-07-12 10:46:35,738 - INFO -   - text: 
+2025-07-12 10:46:35,738 - INFO -   - name: 
+2025-07-12 10:46:35,738 - INFO -   - id: 
+2025-07-12 10:46:35,738 - INFO -   - class: btn_pop_close
+2025-07-12 10:46:35,738 - INFO -   - onclick: popChatClose();
+2025-07-12 10:46:35,738 - INFO -   - displayed: False
+2025-07-12 10:46:35,738 - INFO -   - enabled: True
+2025-07-12 10:46:35,738 - INFO - 
+2025-07-12 10:46:35,738 - INFO - 검색 버튼 후보 10:
+2025-07-12 10:46:35,738 - INFO -   - type: button
+2025-07-12 10:46:35,738 - INFO -   - tag: button
+2025-07-12 10:46:35,739 - INFO -   - text: 
+2025-07-12 10:46:35,739 - INFO -   - name: 
+2025-07-12 10:46:35,739 - INFO -   - id: 
+2025-07-12 10:46:35,739 - INFO -   - class: btn_complete
+2025-07-12 10:46:35,739 - INFO -   - onclick: popChatMove('complete', 'sel_type');
+2025-07-12 10:46:35,739 - INFO -   - displayed: False
+2025-07-12 10:46:35,739 - INFO -   - enabled: True
+2025-07-12 10:46:35,739 - INFO - 
+2025-07-12 10:46:35,739 - INFO - 검색 버튼 후보 11:
+2025-07-12 10:46:35,740 - INFO -   - type: link
+2025-07-12 10:46:35,740 - INFO -   - tag: a
+2025-07-12 10:46:35,740 - INFO -   - text: 
+2025-07-12 10:46:35,740 - INFO -   - href: javascript:telCertify()
+2025-07-12 10:46:35,740 - ERROR - 분석 중 오류 발생: 'name'
+2025-07-12 10:46:37,877 - INFO - 분석 완료
+2025-07-12 10:59:30,909 - INFO - 블루팜코리아 사이트 구조 분석 시작
+2025-07-12 10:59:32,141 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 10:59:38,488 - INFO - 페이지 제목: 전문의약품 인공지능형 온라인스토어 블루팜코리아
+2025-07-12 10:59:38,489 - INFO - 현재 URL: https://bluepharmkorea.co.kr/
+2025-07-12 10:59:38,489 - INFO - 
+2025-07-12 10:59:38,489 - INFO - === 검색 관련 요소 분석 시작 ===
+2025-07-12 10:59:38,495 - INFO - 전체 input 요소 수: 39
+2025-07-12 10:59:39,144 - INFO - 검색 관련 input 요소 수: 20
+2025-07-12 10:59:39,144 - INFO - 검색 요소 1:
+2025-07-12 10:59:39,145 - INFO -   - type: text
+2025-07-12 10:59:39,145 - INFO -   - name: ckid
+2025-07-12 10:59:39,145 - INFO -   - id: ckid
+2025-07-12 10:59:39,145 - INFO -   - class: id
+2025-07-12 10:59:39,145 - INFO -   - placeholder: 아이디를 입력해주세요.
+2025-07-12 10:59:39,145 - INFO -   - displayed: False
+2025-07-12 10:59:39,145 - INFO -   - enabled: True
+2025-07-12 10:59:39,145 - INFO - 
+2025-07-12 10:59:39,145 - INFO - 검색 요소 2:
+2025-07-12 10:59:39,145 - INFO -   - type: text
+2025-07-12 10:59:39,146 - INFO -   - name: name
+2025-07-12 10:59:39,146 - INFO -   - id: mdg_auth_name
+2025-07-12 10:59:39,146 - INFO -   - class: 
+2025-07-12 10:59:39,146 - INFO -   - placeholder: 이름을 입력해주세요
+2025-07-12 10:59:39,146 - INFO -   - displayed: False
+2025-07-12 10:59:39,146 - INFO -   - enabled: True
+2025-07-12 10:59:39,146 - INFO - 
+2025-07-12 10:59:39,146 - INFO - 검색 요소 3:
+2025-07-12 10:59:39,146 - INFO -   - type: text
+2025-07-12 10:59:39,146 - INFO -   - name: license_no
+2025-07-12 10:59:39,146 - INFO -   - id: mdg_auth_lno
+2025-07-12 10:59:39,146 - INFO -   - class: 
+2025-07-12 10:59:39,147 - INFO -   - placeholder: - 없이 입력해주세요
+2025-07-12 10:59:39,147 - INFO -   - displayed: False
+2025-07-12 10:59:39,147 - INFO -   - enabled: True
+2025-07-12 10:59:39,147 - INFO - 
+2025-07-12 10:59:39,147 - INFO - 검색 요소 4:
+2025-07-12 10:59:39,147 - INFO -   - type: text
+2025-07-12 10:59:39,147 - INFO -   - name: tel
+2025-07-12 10:59:39,147 - INFO -   - id: mdg_auth_tel
+2025-07-12 10:59:39,147 - INFO -   - class: 
+2025-07-12 10:59:39,147 - INFO -   - placeholder: - 없이 입력해주세요
+2025-07-12 10:59:39,147 - INFO -   - displayed: False
+2025-07-12 10:59:39,148 - INFO -   - enabled: True
+2025-07-12 10:59:39,148 - INFO - 
+2025-07-12 10:59:39,148 - INFO - 검색 요소 5:
+2025-07-12 10:59:39,148 - INFO -   - type: text
+2025-07-12 10:59:39,148 - INFO -   - name: auth_num
+2025-07-12 10:59:39,148 - INFO -   - id: mdg_auth_num
+2025-07-12 10:59:39,148 - INFO -   - class: 
+2025-07-12 10:59:39,148 - INFO -   - placeholder: 인증번호를 입력해주세요
+2025-07-12 10:59:39,148 - INFO -   - displayed: False
+2025-07-12 10:59:39,148 - INFO -   - enabled: True
+2025-07-12 10:59:39,148 - INFO - 
+2025-07-12 10:59:39,149 - INFO - 검색 요소 6:
+2025-07-12 10:59:39,149 - INFO -   - type: text
+2025-07-12 10:59:39,149 - INFO -   - name: join_id
+2025-07-12 10:59:39,149 - INFO -   - id: mdg_modi_uid
+2025-07-12 10:59:39,149 - INFO -   - class: js_join_id
+2025-07-12 10:59:39,149 - INFO -   - placeholder: 사용하실 ID를 입력해주세요
+2025-07-12 10:59:39,149 - INFO -   - displayed: False
+2025-07-12 10:59:39,150 - INFO -   - enabled: True
+2025-07-12 10:59:39,150 - INFO - 
+2025-07-12 10:59:39,150 - INFO - 검색 요소 7:
+2025-07-12 10:59:39,150 - INFO -   - type: text
+2025-07-12 10:59:39,150 - INFO -   - name: 
+2025-07-12 10:59:39,150 - INFO -   - id: rst_in_id
+2025-07-12 10:59:39,150 - INFO -   - class: 
+2025-07-12 10:59:39,151 - INFO -   - placeholder: 
+2025-07-12 10:59:39,151 - INFO -   - displayed: False
+2025-07-12 10:59:39,151 - INFO -   - enabled: True
+2025-07-12 10:59:39,151 - INFO - 
+2025-07-12 10:59:39,152 - INFO - 검색 요소 8:
+2025-07-12 10:59:39,152 - INFO -   - type: text
+2025-07-12 10:59:39,152 - INFO -   - name: 
+2025-07-12 10:59:39,152 - INFO -   - id: rst_in_name
+2025-07-12 10:59:39,152 - INFO -   - class: 
+2025-07-12 10:59:39,152 - INFO -   - placeholder: 
+2025-07-12 10:59:39,153 - INFO -   - displayed: False
+2025-07-12 10:59:39,153 - INFO -   - enabled: True
+2025-07-12 10:59:39,153 - INFO - 
+2025-07-12 10:59:39,153 - INFO - 검색 요소 9:
+2025-07-12 10:59:39,153 - INFO -   - type: text
+2025-07-12 10:59:39,153 - INFO -   - name: 
+2025-07-12 10:59:39,153 - INFO -   - id: rst_D_license_no
+2025-07-12 10:59:39,153 - INFO -   - class: 
+2025-07-12 10:59:39,153 - INFO -   - placeholder: 
+2025-07-12 10:59:39,154 - INFO -   - displayed: False
+2025-07-12 10:59:39,157 - INFO -   - enabled: True
+2025-07-12 10:59:39,157 - INFO - 
+2025-07-12 10:59:39,157 - INFO - 검색 요소 10:
+2025-07-12 10:59:39,157 - INFO -   - type: text
+2025-07-12 10:59:39,158 - INFO -   - name: 
+2025-07-12 10:59:39,158 - INFO -   - id: rst_in_tel2
+2025-07-12 10:59:39,158 - INFO -   - class: 
+2025-07-12 10:59:39,158 - INFO -   - placeholder: 
+2025-07-12 10:59:39,158 - INFO -   - displayed: False
+2025-07-12 10:59:39,158 - INFO -   - enabled: True
+2025-07-12 10:59:39,158 - INFO - 
+2025-07-12 10:59:39,158 - INFO - 검색 요소 11:
+2025-07-12 10:59:39,158 - INFO -   - type: text
+2025-07-12 10:59:39,159 - INFO -   - name: login_id
+2025-07-12 10:59:39,159 - INFO -   - id: login_id
+2025-07-12 10:59:39,159 - INFO -   - class: text
+2025-07-12 10:59:39,159 - INFO -   - placeholder: 아이디
+2025-07-12 10:59:39,159 - INFO -   - displayed: True
+2025-07-12 10:59:39,159 - INFO -   - enabled: True
+2025-07-12 10:59:39,159 - INFO - 
+2025-07-12 10:59:39,159 - INFO - 검색 요소 12:
+2025-07-12 10:59:39,159 - INFO -   - type: password
+2025-07-12 10:59:39,160 - INFO -   - name: login_password
+2025-07-12 10:59:39,160 - INFO -   - id: login_password
+2025-07-12 10:59:39,160 - INFO -   - class: text
+2025-07-12 10:59:39,160 - INFO -   - placeholder: 비밀번호
+2025-07-12 10:59:39,160 - INFO -   - displayed: True
+2025-07-12 10:59:39,160 - INFO -   - enabled: True
+2025-07-12 10:59:39,160 - INFO - 
+2025-07-12 10:59:39,160 - INFO - 검색 요소 13:
+2025-07-12 10:59:39,161 - INFO -   - type: text
+2025-07-12 10:59:39,161 - INFO -   - name: _boardtitle
+2025-07-12 10:59:39,161 - INFO -   - id: 
+2025-07-12 10:59:39,161 - INFO -   - class: 
+2025-07-12 10:59:39,161 - INFO -   - placeholder: 문의제목을 입력해주세요
+2025-07-12 10:59:39,161 - INFO -   - displayed: False
+2025-07-12 10:59:39,161 - INFO -   - enabled: True
+2025-07-12 10:59:39,162 - INFO - 
+2025-07-12 10:59:39,162 - INFO - 검색 요소 14:
+2025-07-12 10:59:39,162 - INFO -   - type: text
+2025-07-12 10:59:39,162 - INFO -   - name: 
+2025-07-12 10:59:39,162 - INFO -   - id: 
+2025-07-12 10:59:39,162 - INFO -   - class: file_root
+2025-07-12 10:59:39,162 - INFO -   - placeholder: 
+2025-07-12 10:59:39,162 - INFO -   - displayed: False
+2025-07-12 10:59:39,163 - INFO -   - enabled: True
+2025-07-12 10:59:39,163 - INFO - 
+2025-07-12 10:59:39,163 - INFO - 검색 요소 15:
+2025-07-12 10:59:39,163 - INFO -   - type: text
+2025-07-12 10:59:39,163 - INFO -   - name: ozp_name
+2025-07-12 10:59:39,163 - INFO -   - id: ozp_name
+2025-07-12 10:59:39,163 - INFO -   - class: 
+2025-07-12 10:59:39,163 - INFO -   - placeholder: 
+2025-07-12 10:59:39,163 - INFO -   - displayed: False
+2025-07-12 10:59:39,164 - INFO -   - enabled: True
+2025-07-12 10:59:39,164 - INFO - 
+2025-07-12 10:59:39,164 - INFO - 검색 요소 16:
+2025-07-12 10:59:39,164 - INFO -   - type: text
+2025-07-12 10:59:39,164 - INFO -   - name: ozp_tel
+2025-07-12 10:59:39,164 - INFO -   - id: ozp_tel
+2025-07-12 10:59:39,164 - INFO -   - class: tel
+2025-07-12 10:59:39,165 - INFO -   - placeholder: 숫자만 입력
+2025-07-12 10:59:39,165 - INFO -   - displayed: False
+2025-07-12 10:59:39,165 - INFO -   - enabled: True
+2025-07-12 10:59:39,165 - INFO - 
+2025-07-12 10:59:39,165 - INFO - 검색 요소 17:
+2025-07-12 10:59:39,165 - INFO -   - type: text
+2025-07-12 10:59:39,166 - INFO -   - name: ozp_open_area
+2025-07-12 10:59:39,167 - INFO -   - id: ozp_open_area
+2025-07-12 10:59:39,167 - INFO -   - class: 
+2025-07-12 10:59:39,168 - INFO -   - placeholder: 
+2025-07-12 10:59:39,168 - INFO -   - displayed: False
+2025-07-12 10:59:39,168 - INFO -   - enabled: True
+2025-07-12 10:59:39,168 - INFO - 
+2025-07-12 10:59:39,168 - INFO - 검색 요소 18:
+2025-07-12 10:59:39,168 - INFO -   - type: text
+2025-07-12 10:59:39,168 - INFO -   - name: ozp_contact_time
+2025-07-12 10:59:39,168 - INFO -   - id: ozp_contact_time
+2025-07-12 10:59:39,168 - INFO -   - class: 
+2025-07-12 10:59:39,169 - INFO -   - placeholder: 
+2025-07-12 10:59:39,169 - INFO -   - displayed: False
+2025-07-12 10:59:39,169 - INFO -   - enabled: True
+2025-07-12 10:59:39,169 - INFO - 
+2025-07-12 10:59:39,169 - INFO - 검색 요소 19:
+2025-07-12 10:59:39,169 - INFO -   - type: text
+2025-07-12 10:59:39,169 - INFO -   - name: ozp_open_date
+2025-07-12 10:59:39,169 - INFO -   - id: ozp_open_date
+2025-07-12 10:59:39,169 - INFO -   - class: startDate hasDatepicker
+2025-07-12 10:59:39,169 - INFO -   - placeholder: YYYY.MM.DD
+2025-07-12 10:59:39,170 - INFO -   - displayed: False
+2025-07-12 10:59:39,170 - INFO -   - enabled: True
+2025-07-12 10:59:39,170 - INFO - 
+2025-07-12 10:59:39,170 - INFO - 검색 요소 20:
+2025-07-12 10:59:39,170 - INFO -   - type: text
+2025-07-12 10:59:39,170 - INFO -   - name: ozp_content
+2025-07-12 10:59:39,170 - INFO -   - id: ozp_content
+2025-07-12 10:59:39,170 - INFO -   - class: 
+2025-07-12 10:59:39,170 - INFO -   - placeholder: 
+2025-07-12 10:59:39,170 - INFO -   - displayed: False
+2025-07-12 10:59:39,171 - INFO -   - enabled: True
+2025-07-12 10:59:39,171 - INFO - 
+2025-07-12 10:59:39,171 - INFO - === 검색 버튼 분석 시작 ===
+2025-07-12 10:59:50,318 - INFO - 검색 버튼 후보 수: 14
+2025-07-12 10:59:50,319 - INFO - 검색 버튼 후보 1:
+2025-07-12 10:59:50,319 - INFO -   - type: button
+2025-07-12 10:59:50,319 - INFO -   - tag: button
+2025-07-12 10:59:50,319 - INFO -   - text: 
+2025-07-12 10:59:50,319 - INFO -   - name: 
+2025-07-12 10:59:50,319 - INFO -   - id: 
+2025-07-12 10:59:50,319 - INFO -   - class: btn_chatbot
+2025-07-12 10:59:50,319 - INFO -   - onclick: 
+2025-07-12 10:59:50,320 - INFO -   - displayed: True
+2025-07-12 10:59:50,320 - INFO -   - enabled: True
+2025-07-12 10:59:50,320 - INFO - 
+2025-07-12 10:59:50,320 - INFO - 검색 버튼 후보 2:
+2025-07-12 10:59:50,320 - INFO -   - type: button
+2025-07-12 10:59:50,320 - INFO -   - tag: button
+2025-07-12 10:59:50,320 - INFO -   - text: 
+2025-07-12 10:59:50,320 - INFO -   - name: 
+2025-07-12 10:59:50,320 - INFO -   - id: 
+2025-07-12 10:59:50,320 - INFO -   - class: btn_tooltip_close
+2025-07-12 10:59:50,320 - INFO -   - onclick: 
+2025-07-12 10:59:50,321 - INFO -   - displayed: True
+2025-07-12 10:59:50,321 - INFO -   - enabled: True
+2025-07-12 10:59:50,321 - INFO - 
+2025-07-12 10:59:50,321 - INFO - 검색 버튼 후보 3:
+2025-07-12 10:59:50,321 - INFO -   - type: button
+2025-07-12 10:59:50,321 - INFO -   - tag: button
+2025-07-12 10:59:50,321 - INFO -   - text: 
+2025-07-12 10:59:50,321 - INFO -   - name: 
+2025-07-12 10:59:50,321 - INFO -   - id: 
+2025-07-12 10:59:50,321 - INFO -   - class: btn_pop_close
+2025-07-12 10:59:50,321 - INFO -   - onclick: popChatClose();
+2025-07-12 10:59:50,321 - INFO -   - displayed: False
+2025-07-12 10:59:50,322 - INFO -   - enabled: True
+2025-07-12 10:59:50,322 - INFO - 
+2025-07-12 10:59:50,322 - INFO - 검색 버튼 후보 4:
+2025-07-12 10:59:50,322 - INFO -   - type: button
+2025-07-12 10:59:50,322 - INFO -   - tag: button
+2025-07-12 10:59:50,322 - INFO -   - text: 
+2025-07-12 10:59:50,322 - INFO -   - name: 
+2025-07-12 10:59:50,322 - INFO -   - id: 
+2025-07-12 10:59:50,322 - INFO -   - class: btn_sel_type kakao
+2025-07-12 10:59:50,323 - INFO -   - onclick: 
+2025-07-12 10:59:50,323 - INFO -   - displayed: False
+2025-07-12 10:59:50,323 - INFO -   - enabled: True
+2025-07-12 10:59:50,323 - INFO - 
+2025-07-12 10:59:50,323 - INFO - 검색 버튼 후보 5:
+2025-07-12 10:59:50,323 - INFO -   - type: button
+2025-07-12 10:59:50,323 - INFO -   - tag: button
+2025-07-12 10:59:50,323 - INFO -   - text: 
+2025-07-12 10:59:50,323 - INFO -   - name: 
+2025-07-12 10:59:50,323 - INFO -   - id: 
+2025-07-12 10:59:50,324 - INFO -   - class: btn_pop_back
+2025-07-12 10:59:50,324 - INFO -   - onclick: popChatMove('inquiry_board', 'sel_type');
+2025-07-12 10:59:50,324 - INFO -   - displayed: False
+2025-07-12 10:59:50,324 - INFO -   - enabled: True
+2025-07-12 10:59:50,324 - INFO - 
+2025-07-12 10:59:50,324 - INFO - 검색 버튼 후보 6:
+2025-07-12 10:59:50,324 - INFO -   - type: button
+2025-07-12 10:59:50,324 - INFO -   - tag: button
+2025-07-12 10:59:50,324 - INFO -   - text: 
+2025-07-12 10:59:50,324 - INFO -   - name: 
+2025-07-12 10:59:50,324 - INFO -   - id: 
+2025-07-12 10:59:50,324 - INFO -   - class: btn_pop_close
+2025-07-12 10:59:50,325 - INFO -   - onclick: popChatClose();
+2025-07-12 10:59:50,325 - INFO -   - displayed: False
+2025-07-12 10:59:50,325 - INFO -   - enabled: True
+2025-07-12 10:59:50,325 - INFO - 
+2025-07-12 10:59:50,325 - INFO - 검색 버튼 후보 7:
+2025-07-12 10:59:50,325 - INFO -   - type: button
+2025-07-12 10:59:50,325 - INFO -   - tag: button
+2025-07-12 10:59:50,325 - INFO -   - text: 
+2025-07-12 10:59:50,326 - INFO -   - name: 
+2025-07-12 10:59:50,326 - INFO -   - id: 
+2025-07-12 10:59:50,326 - INFO -   - class: btn_complete
+2025-07-12 10:59:50,326 - INFO -   - onclick: popCheatSave();
+2025-07-12 10:59:50,326 - INFO -   - displayed: False
+2025-07-12 10:59:50,326 - INFO -   - enabled: True
+2025-07-12 10:59:50,326 - INFO - 
+2025-07-12 10:59:50,326 - INFO - 검색 버튼 후보 8:
+2025-07-12 10:59:50,326 - INFO -   - type: button
+2025-07-12 10:59:50,326 - INFO -   - tag: button
+2025-07-12 10:59:50,326 - INFO -   - text: 
+2025-07-12 10:59:50,327 - INFO -   - name: 
+2025-07-12 10:59:50,327 - INFO -   - id: 
+2025-07-12 10:59:50,327 - INFO -   - class: btn_pop_back
+2025-07-12 10:59:50,327 - INFO -   - onclick: popChatMove('complete', 'inquiry_board');
+2025-07-12 10:59:50,327 - INFO -   - displayed: False
+2025-07-12 10:59:50,327 - INFO -   - enabled: True
+2025-07-12 10:59:50,327 - INFO - 
+2025-07-12 10:59:50,327 - INFO - 검색 버튼 후보 9:
+2025-07-12 10:59:50,327 - INFO -   - type: button
+2025-07-12 10:59:50,327 - INFO -   - tag: button
+2025-07-12 10:59:50,327 - INFO -   - text: 
+2025-07-12 10:59:50,327 - INFO -   - name: 
+2025-07-12 10:59:50,328 - INFO -   - id: 
+2025-07-12 10:59:50,328 - INFO -   - class: btn_pop_close
+2025-07-12 10:59:50,328 - INFO -   - onclick: popChatClose();
+2025-07-12 10:59:50,328 - INFO -   - displayed: False
+2025-07-12 10:59:50,328 - INFO -   - enabled: True
+2025-07-12 10:59:50,328 - INFO - 
+2025-07-12 10:59:50,328 - INFO - 검색 버튼 후보 10:
+2025-07-12 10:59:50,328 - INFO -   - type: button
+2025-07-12 10:59:50,329 - INFO -   - tag: button
+2025-07-12 10:59:50,329 - INFO -   - text: 
+2025-07-12 10:59:50,329 - INFO -   - name: 
+2025-07-12 10:59:50,329 - INFO -   - id: 
+2025-07-12 10:59:50,329 - INFO -   - class: btn_complete
+2025-07-12 10:59:50,329 - INFO -   - onclick: popChatMove('complete', 'sel_type');
+2025-07-12 10:59:50,329 - INFO -   - displayed: False
+2025-07-12 10:59:50,329 - INFO -   - enabled: True
+2025-07-12 10:59:50,329 - INFO - 
+2025-07-12 10:59:50,330 - INFO - 검색 버튼 후보 11:
+2025-07-12 10:59:50,330 - INFO -   - type: link
+2025-07-12 10:59:50,330 - INFO -   - tag: a
+2025-07-12 10:59:50,330 - INFO -   - text: 
+2025-07-12 10:59:50,330 - INFO -   - href: javascript:telCertify()
+2025-07-12 10:59:50,330 - ERROR - 분석 중 오류 발생: 'name'
+2025-07-12 10:59:52,477 - INFO - 분석 완료

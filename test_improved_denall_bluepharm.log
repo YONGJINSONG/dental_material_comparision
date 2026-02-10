@@ -1,0 +1,425 @@
+2025-07-16 13:25:22,433 - INFO - === 덴올 개선된 검색 테스트 ===
+2025-07-16 13:25:22,577 - WARNING - There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_138_WINDOWS)); using driver found in the cache
+2025-07-16 13:25:23,690 - INFO - Edge WebDriver 초기화 성공
+2025-07-16 13:25:23,690 - INFO - 
+--- 덴올 '마스크' 검색 테스트 ---
+2025-07-16 13:25:23,690 - INFO - 검색 시작: 덴올에서 '마스크' 검색
+2025-07-16 13:25:23,691 - INFO - 덴올 개선된 검색 시작: 마스크
+2025-07-16 13:25:34,223 - INFO - 덴올 쿠키 설정 완료
+2025-07-16 13:25:34,294 - WARNING - 덴올 검색창 사용 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34b7a0a]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+
+2025-07-16 13:25:34,381 - WARNING - 덴올 검색 버튼 클릭 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34b7a0a]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+
+2025-07-16 13:25:39,680 - INFO - 덴올 직접 URL 접근 성공
+2025-07-16 13:26:59,991 - INFO - 덴올 공개 정보 검색 시도: 마스크
+2025-07-16 13:27:00,306 - INFO - 덴올 검색 완료: 1개 결과
+2025-07-16 13:27:00,306 - INFO - ✅ 덴올 검색 성공! 1개 결과
+2025-07-16 13:27:00,306 - INFO - 결과 1: 로그인이 필요한 서비스 - 0원 (덴올은 로그인 후 이용 가능한 서비스입니다.)
+2025-07-16 13:27:02,307 - INFO - 
+--- 덴올 '글러브' 검색 테스트 ---
+2025-07-16 13:27:02,307 - INFO - 검색 시작: 덴올에서 '글러브' 검색
+2025-07-16 13:27:02,308 - INFO - 덴올 개선된 검색 시작: 글러브
+2025-07-16 13:27:11,142 - INFO - 덴올 쿠키 설정 완료
+2025-07-16 13:27:11,224 - WARNING - 덴올 검색창 사용 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34b7a0a]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+
+2025-07-16 13:27:11,326 - WARNING - 덴올 검색 버튼 클릭 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34b7a0a]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+
+2025-07-16 13:27:16,395 - INFO - 덴올 직접 URL 접근 성공
+2025-07-16 13:28:36,669 - INFO - 덴올 공개 정보 검색 시도: 글러브
+2025-07-16 13:28:37,248 - INFO - 덴올 검색 완료: 1개 결과
+2025-07-16 13:28:37,248 - INFO - ✅ 덴올 검색 성공! 1개 결과
+2025-07-16 13:28:37,249 - INFO - 결과 1: 로그인이 필요한 서비스 - 0원 (덴올은 로그인 후 이용 가능한 서비스입니다.)
+2025-07-16 13:28:39,250 - INFO - 
+--- 덴올 '임플란트' 검색 테스트 ---
+2025-07-16 13:28:39,250 - INFO - 검색 시작: 덴올에서 '임플란트' 검색
+2025-07-16 13:28:39,251 - INFO - 덴올 개선된 검색 시작: 임플란트
+2025-07-16 13:28:48,058 - INFO - 덴올 쿠키 설정 완료
+2025-07-16 13:28:48,143 - WARNING - 덴올 검색창 사용 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34b7a0a]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+
+2025-07-16 13:28:48,244 - WARNING - 덴올 검색 버튼 클릭 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34b7a0a]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+
+2025-07-16 13:28:53,312 - INFO - 덴올 직접 URL 접근 성공
+2025-07-16 13:30:13,511 - INFO - 덴올 공개 정보 검색 시도: 임플란트
+2025-07-16 13:30:14,067 - INFO - 덴올 검색 완료: 1개 결과
+2025-07-16 13:30:14,067 - INFO - ✅ 덴올 검색 성공! 1개 결과
+2025-07-16 13:30:14,067 - INFO - 결과 1: 로그인이 필요한 서비스 - 0원 (덴올은 로그인 후 이용 가능한 서비스입니다.)
+2025-07-16 13:30:18,400 - INFO - === 블루팜코리아 개선된 검색 테스트 ===
+2025-07-16 13:30:18,524 - WARNING - There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_138_WINDOWS)); using driver found in the cache
+2025-07-16 13:30:19,566 - INFO - Edge WebDriver 초기화 성공
+2025-07-16 13:30:19,566 - INFO - 
+--- 블루팜코리아 '마스크' 검색 테스트 ---
+2025-07-16 13:30:19,567 - INFO - 검색 시작: 블루팜코리아에서 '마스크' 검색
+2025-07-16 13:30:19,567 - INFO - 블루팜코리아 개선된 검색 시작: 마스크
+2025-07-16 13:30:29,512 - INFO - 블루팜코리아 쿠키 설정 완료
+2025-07-16 13:31:37,638 - INFO - 블루팜코리아 직접 URL 접근 성공
+2025-07-16 13:31:37,640 - INFO - 알림창 감지: 로그인이 필요한 서비스 입니다.
+2025-07-16 13:31:38,643 - WARNING - 블루팜코리아: 검색에 로그인이 필요합니다.
+2025-07-16 13:31:38,643 - INFO - 블루팜코리아 공개 정보 검색 시도: 마스크
+2025-07-16 13:31:39,216 - INFO - ✅ 블루팜코리아 검색 성공! 1개 결과
+2025-07-16 13:31:39,216 - INFO - 결과 1: 로그인이 필요한 서비스 - 0원 (블루팜코리아는 로그인 후 이용 가능한 서비스입니다.)
+2025-07-16 13:31:41,218 - INFO - 
+--- 블루팜코리아 '글러브' 검색 테스트 ---
+2025-07-16 13:31:41,218 - INFO - 검색 시작: 블루팜코리아에서 '글러브' 검색
+2025-07-16 13:31:41,218 - INFO - 블루팜코리아 개선된 검색 시작: 글러브
+2025-07-16 13:31:49,664 - INFO - 블루팜코리아 쿠키 설정 완료
+2025-07-16 13:32:58,020 - INFO - 블루팜코리아 직접 URL 접근 성공
+2025-07-16 13:32:58,022 - INFO - 알림창 감지: 로그인이 필요한 서비스 입니다.
+2025-07-16 13:32:59,026 - WARNING - 블루팜코리아: 검색에 로그인이 필요합니다.
+2025-07-16 13:32:59,026 - INFO - 블루팜코리아 공개 정보 검색 시도: 글러브
+2025-07-16 13:32:59,471 - INFO - ✅ 블루팜코리아 검색 성공! 1개 결과
+2025-07-16 13:32:59,471 - INFO - 결과 1: 로그인이 필요한 서비스 - 0원 (블루팜코리아는 로그인 후 이용 가능한 서비스입니다.)
+2025-07-16 13:33:01,472 - INFO - 
+--- 블루팜코리아 '임플란트' 검색 테스트 ---
+2025-07-16 13:33:01,473 - INFO - 검색 시작: 블루팜코리아에서 '임플란트' 검색
+2025-07-16 13:33:01,473 - INFO - 블루팜코리아 개선된 검색 시작: 임플란트
+2025-07-16 13:33:09,860 - INFO - 블루팜코리아 쿠키 설정 완료
+2025-07-16 13:34:18,148 - INFO - 블루팜코리아 직접 URL 접근 성공
+2025-07-16 13:34:18,150 - INFO - 알림창 감지: 로그인이 필요한 서비스 입니다.
+2025-07-16 13:34:19,152 - WARNING - 블루팜코리아: 검색에 로그인이 필요합니다.
+2025-07-16 13:34:19,153 - INFO - 블루팜코리아 공개 정보 검색 시도: 임플란트
+2025-07-16 13:34:19,705 - INFO - ✅ 블루팜코리아 검색 성공! 1개 결과
+2025-07-16 13:34:19,706 - INFO - 결과 1: 로그인이 필요한 서비스 - 0원 (블루팜코리아는 로그인 후 이용 가능한 서비스입니다.)
+2025-07-16 13:34:23,947 - INFO - === 병렬 검색 테스트 (덴올, 블루팜코리아 포함) ===
+2025-07-16 13:34:24,068 - WARNING - There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_138_WINDOWS)); using driver found in the cache
+2025-07-16 13:34:25,121 - INFO - Edge WebDriver 초기화 성공
+2025-07-16 13:34:25,122 - INFO - '마스크' 병렬 검색 시작...
+2025-07-16 13:34:25,126 - INFO - 초고속 병렬 검색 시작: 마스크
+2025-07-16 13:34:25,126 - INFO - 이덴트 고속 검색 시작: 마스크
+2025-07-16 13:34:25,127 - INFO - DV몰 고속 검색 시작: 마스크
+2025-07-16 13:34:25,127 - INFO - 덴올 검색 시작: 마스크
+2025-07-16 13:34:25,453 - WARNING - 덴올 검색 실패 (상태 코드: 403)
+2025-07-16 13:34:25,453 - INFO - 덴올 대체 검색 방법 사용: 마스크
+2025-07-16 13:34:25,473 - INFO - 덴올 대체 검색 완료: 0개 상품
+2025-07-16 13:34:25,473 - INFO - 메디컴몰 고속 검색 시작: 마스크
+2025-07-16 13:34:25,473 - INFO - 덴올 검색 완료: 0개 결과
+2025-07-16 13:34:27,236 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:34:30,585 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:34:30,586 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 0
+2025-07-16 13:34:40,644 - INFO - 이덴트 검색 결과 HTML 저장: edent_search_debug.html
+2025-07-16 13:34:40,661 - INFO - 이덴트 대체 방법으로 상품 찾음: 0개
+2025-07-16 13:34:40,662 - WARNING - 이덴트 상품을 찾을 수 없습니다.
+2025-07-16 13:34:40,662 - INFO - 블루팜코리아 초고속 검색 시작: 마스크
+2025-07-16 13:34:40,662 - INFO - 이덴트 검색 완료: 0개 결과
+2025-07-16 13:35:22,606 - INFO - 블루팜코리아 쿠키 설정 완료
+2025-07-16 13:35:42,916 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:38:53,917 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:38:53,917 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:38:53,925 - INFO - DV몰 검색 결과 HTML 저장: dvmall_search_debug.html
+2025-07-16 13:38:53,937 - INFO - DV몰 상품 컨테이너 찾음: li[class*="item"] - 4개
+2025-07-16 13:38:53,941 - INFO - DV몰 대체 검색 시도
+2025-07-16 13:38:53,941 - INFO - DV몰 대체 검색 시작: 마스크
+2025-07-16 13:39:04,427 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:40:34,657 - INFO - 메디컴몰 검색창 발견: input[name='searchWord']
+2025-07-16 13:40:44,698 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:40:44,754 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:40:44,881 - INFO - 모달/팝업 닫기: [class*='modal']
+2025-07-16 13:43:46,443 - INFO - 블루팜코리아 검색창 발견: input[type='text']
+2025-07-16 13:44:46,784 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:44:56,851 - INFO - 메디컴몰 검색 후 URL: https://www.dvmall.co.kr/search-result?query=%EB%A7%88%EC%8A%A4%ED%81%AC&page=1&searchType=0
+2025-07-16 13:44:56,863 - INFO - DV몰 검색창 발견: input[name='searchWord']
+2025-07-16 13:45:06,995 - INFO - 메디컴몰 검색 결과 HTML 저장: medicommall_search_debug.html
+2025-07-16 13:45:07,015 - INFO - 메디컴몰 상품 컨테이너 찾음: [class*="product"] - 2개
+2025-07-16 13:45:07,017 - INFO - 메디컴몰 상품명 발견: 5,300원 (선택자: strong)
+2025-07-16 13:45:07,019 - INFO - 메디컴몰 상품명 발견: 5,300원 (선택자: strong)
+2025-07-16 13:45:07,019 - INFO - 메디컴몰 대체 검색 시도
+2025-07-16 13:45:07,019 - INFO - 메디컴몰 대체 검색 시작: 마스크
+2025-07-16 13:45:28,478 - ERROR - DV몰 대체 검색 실패: Message: stale element reference: stale element not found
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34404d5]
+	(No symbol) [0x0x7ff7f343f12f]
+	(No symbol) [0x0x7ff7f34408db]
+	(No symbol) [0x0x7ff7f34342ca]
+	(No symbol) [0x0x7ff7f343271d]
+	(No symbol) [0x0x7ff7f34360ac]
+	(No symbol) [0x0x7ff7f343617f]
+	(No symbol) [0x0x7ff7f347a0a3]
+	(No symbol) [0x0x7ff7f3479fb3]
+	(No symbol) [0x0x7ff7f347a146]
+	(No symbol) [0x0x7ff7f3472792]
+	(No symbol) [0x0x7ff7f349a6ba]
+	(No symbol) [0x0x7ff7f346f58d]
+	(No symbol) [0x0x7ff7f346f44d]
+	(No symbol) [0x0x7ff7f349a980]
+	(No symbol) [0x0x7ff7f346f58d]
+	(No symbol) [0x0x7ff7f34b754f]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+
+2025-07-16 13:45:28,478 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:45:28,481 - INFO - DV몰 검색 완료: 0개 결과
+2025-07-16 13:45:48,529 - WARNING - JavaScript 검색 실패: Message: stale element reference: stale element not found
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34404d5]
+	(No symbol) [0x0x7ff7f343f12f]
+	(No symbol) [0x0x7ff7f34408db]
+	(No symbol) [0x0x7ff7f34342ca]
+	(No symbol) [0x0x7ff7f344090c]
+	(No symbol) [0x0x7ff7f34342ca]
+	(No symbol) [0x0x7ff7f343271d]
+	(No symbol) [0x0x7ff7f34363f1]
+	(No symbol) [0x0x7ff7f34b7fb3]
+	(No symbol) [0x0x7ff7f349a6ba]
+	(No symbol) [0x0x7ff7f346f58d]
+	(No symbol) [0x0x7ff7f34b754f]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+
+2025-07-16 13:45:58,556 - ERROR - 블루팜코리아 검색 실행 실패: Message: stale element reference: stale element not found
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34404d5]
+	(No symbol) [0x0x7ff7f343f12f]
+	(No symbol) [0x0x7ff7f34408db]
+	(No symbol) [0x0x7ff7f34342ca]
+	(No symbol) [0x0x7ff7f343271d]
+	(No symbol) [0x0x7ff7f34360ac]
+	(No symbol) [0x0x7ff7f343617f]
+	(No symbol) [0x0x7ff7f347af91]
+	(No symbol) [0x0x7ff7f34716ad]
+	(No symbol) [0x0x7ff7f349a6ba]
+	(No symbol) [0x0x7ff7f346f58d]
+	(No symbol) [0x0x7ff7f346f44d]
+	(No symbol) [0x0x7ff7f349a980]
+	(No symbol) [0x0x7ff7f346f58d]
+	(No symbol) [0x0x7ff7f34b754f]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+
+2025-07-16 13:45:58,559 - INFO - 블루팜코리아 검색 완료: 1개 결과
+2025-07-16 13:46:08,609 - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2025-07-16 13:46:48,692 - INFO - 모달/팝업 닫기: .close
+2025-07-16 13:46:49,728 - INFO - 모달/팝업 닫기: .close
+2025-07-16 13:47:41,925 - INFO - 메디컴몰 검색 완료: 1개 결과
+2025-07-16 13:47:41,926 - INFO - 초고속 병렬 검색 완료: 796.80초 소요
+2025-07-16 13:47:41,927 - INFO - 
+덴올: 0개 결과
+2025-07-16 13:47:41,927 - INFO - 
+이덴트: 0개 결과
+2025-07-16 13:47:41,927 - INFO - 
+DV몰: 0개 결과
+2025-07-16 13:47:41,928 - INFO - 
+블루팜코리아: 1개 결과
+2025-07-16 13:47:41,928 - INFO -   1. 검색 실행 실패 - 0원 (검색 실행 오류: Message: stale element reference: stale element not found
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7f37081f5+23461]
+	(No symbol) [0x0x7ff7f365c2e0]
+	GetHandleVerifier [0x0x7ff7f3980128+2611928]
+	(No symbol) [0x0x7ff7f34404d5]
+	(No symbol) [0x0x7ff7f343f12f]
+	(No symbol) [0x0x7ff7f34408db]
+	(No symbol) [0x0x7ff7f34342ca]
+	(No symbol) [0x0x7ff7f343271d]
+	(No symbol) [0x0x7ff7f34360ac]
+	(No symbol) [0x0x7ff7f343617f]
+	(No symbol) [0x0x7ff7f347af91]
+	(No symbol) [0x0x7ff7f34716ad]
+	(No symbol) [0x0x7ff7f349a6ba]
+	(No symbol) [0x0x7ff7f346f58d]
+	(No symbol) [0x0x7ff7f346f44d]
+	(No symbol) [0x0x7ff7f349a980]
+	(No symbol) [0x0x7ff7f346f58d]
+	(No symbol) [0x0x7ff7f34b754f]
+	(No symbol) [0x0x7ff7f349a423]
+	(No symbol) [0x0x7ff7f346ea86]
+	(No symbol) [0x0x7ff7f346dd11]
+	(No symbol) [0x0x7ff7f346e8b3]
+	(No symbol) [0x0x7ff7f356dd3d]
+	(No symbol) [0x0x7ff7f357b0c8]
+	GetHandleVerifier [0x0x7ff7f37e803b+940523]
+	GetHandleVerifier [0x0x7ff7f37f0d91+976705]
+	(No symbol) [0x0x7ff7f3669ed1]
+	(No symbol) [0x0x7ff7f36628b4]
+	(No symbol) [0x0x7ff7f3662a03]
+	(No symbol) [0x0x7ff7f36544a6]
+	BaseThreadInitThunk [0x0x7ff8b9dd7374+20]
+	RtlUserThreadStart [0x0x7ff8bae3cc91+33]
+)
+2025-07-16 13:47:41,931 - INFO - 
+메디컴몰: 1개 결과
+2025-07-16 13:47:41,932 - INFO -   1. "마스크" 검색 결과 없음 - 0원 (검색 결과가 없습니다.)

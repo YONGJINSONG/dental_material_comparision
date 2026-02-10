@@ -1,0 +1,165 @@
+2025-07-12 10:30:57,932 - INFO - === 블루팜코리아 사이트 접근 테스트 시작 ===
+2025-07-12 10:30:59,074 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:30:59,074 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 10:31:04,226 - INFO - ✅ 블루팜코리아 메인 페이지 접근 성공
+2025-07-12 10:31:04,226 - INFO - 페이지 제목: 개인 정보 오류
+2025-07-12 10:31:04,226 - INFO - 현재 URL: https://www.bluepharm.co.kr/
+2025-07-12 10:31:04,227 - INFO - 로그인 페이지 접근 시도...
+2025-07-12 10:32:27,468 - INFO - ✅ 로그인 페이지 접근 성공
+2025-07-12 10:32:27,469 - INFO - 로그인 페이지 제목: 개인 정보 오류
+2025-07-12 10:32:27,469 - INFO - 로그인 페이지 URL: https://www.bluepharm.co.kr/member/login.php
+2025-07-12 10:32:29,605 - INFO - === 블루팜코리아 사이트 구조 분석 시작 ===
+2025-07-12 10:32:30,762 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:32:35,893 - INFO - 페이지 제목: 개인 정보 오류
+2025-07-12 10:32:35,893 - INFO - 현재 URL: https://www.bluepharm.co.kr/
+2025-07-12 10:32:35,894 - INFO - 페이지 소스 길이: 134642
+2025-07-12 10:32:45,899 - INFO - 검색 관련 입력 필드 수: 0
+2025-07-12 10:32:55,909 - INFO - 가격 관련 요소 수: 0
+2025-07-12 10:32:55,921 - ERROR - ❌ 블루팜코리아 사이트 구조 분석 실패: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c5381c]
+	(No symbol) [0x0x7ff712c560ac]
+	(No symbol) [0x0x7ff712c5617f]
+	(No symbol) [0x0x7ff712c98d2b]
+	(No symbol) [0x0x7ff712c9946b]
+	(No symbol) [0x0x7ff712cd9a97]
+	(No symbol) [0x0x7ff712cba6ff]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:32:55,923 - INFO - === 블루팜코리아 검색 테스트 시작 ===
+2025-07-12 10:32:59,172 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:33:02,353 - INFO - 블루팜코리아에서 '임플란트' 검색 시도...
+2025-07-12 10:33:02,353 - INFO - 검색 시작: 블루팜코리아에서 '임플란트' 검색
+2025-07-12 10:33:02,353 - INFO - 블루팜코리아 검색 시작: 임플란트
+2025-07-12 10:35:52,788 - ERROR - 검색창을 찾을 수 없음
+2025-07-12 10:35:52,788 - WARNING - ⚠️ 블루팜코리아 검색 결과 없음 (로그인이 필요하거나 검색어가 없을 수 있음)
+2025-07-12 10:37:30,071 - INFO - === 블루팜코리아 사이트 접근 테스트 시작 ===
+2025-07-12 10:37:31,281 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:37:31,281 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 10:37:36,448 - INFO - ✅ 블루팜코리아 메인 페이지 접근 성공
+2025-07-12 10:37:36,448 - INFO - 페이지 제목: 개인 정보 오류
+2025-07-12 10:37:36,448 - INFO - 현재 URL: https://www.bluepharm.co.kr/
+2025-07-12 10:37:36,448 - INFO - 로그인 페이지 접근 시도...
+2025-07-12 10:38:59,649 - INFO - ✅ 로그인 페이지 접근 성공
+2025-07-12 10:38:59,649 - INFO - 로그인 페이지 제목: 개인 정보 오류
+2025-07-12 10:38:59,649 - INFO - 로그인 페이지 URL: https://www.bluepharm.co.kr/member/login.php
+2025-07-12 10:39:01,799 - INFO - === 블루팜코리아 사이트 구조 분석 시작 ===
+2025-07-12 10:39:03,015 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:39:08,193 - INFO - 페이지 제목: 개인 정보 오류
+2025-07-12 10:39:08,193 - INFO - 현재 URL: https://www.bluepharm.co.kr/
+2025-07-12 10:39:08,193 - INFO - 페이지 소스 길이: 134642
+2025-07-12 10:39:18,244 - INFO - 검색 관련 입력 필드 수: 0
+2025-07-12 10:39:28,285 - INFO - 가격 관련 요소 수: 0
+2025-07-12 10:39:28,297 - ERROR - ❌ 블루팜코리아 사이트 구조 분석 실패: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c5381c]
+	(No symbol) [0x0x7ff712c560ac]
+	(No symbol) [0x0x7ff712c5617f]
+	(No symbol) [0x0x7ff712c98d2b]
+	(No symbol) [0x0x7ff712c9946b]
+	(No symbol) [0x0x7ff712cd9a97]
+	(No symbol) [0x0x7ff712cba6ff]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:39:28,299 - INFO - === 블루팜코리아 검색 테스트 시작 ===
+2025-07-12 10:39:31,660 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:39:34,845 - INFO - 블루팜코리아에서 '임플란트' 검색 시도...
+2025-07-12 10:39:34,846 - INFO - 검색 시작: 블루팜코리아에서 '임플란트' 검색
+2025-07-12 10:39:34,846 - INFO - 블루팜코리아 검색 시작: 임플란트
+2025-07-12 10:42:25,266 - ERROR - 검색창을 찾을 수 없음
+2025-07-12 10:42:25,266 - WARNING - ⚠️ 블루팜코리아 검색 결과 없음 (로그인이 필요하거나 검색어가 없을 수 있음)
+2025-07-12 11:06:31,687 - INFO - === 블루팜코리아 사이트 접근 테스트 시작 ===
+2025-07-12 11:06:32,890 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 11:06:32,890 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 11:06:39,667 - INFO - ✅ 블루팜코리아 메인 페이지 접근 성공
+2025-07-12 11:06:39,667 - INFO - 페이지 제목: 전문의약품 인공지능형 온라인스토어 블루팜코리아
+2025-07-12 11:06:39,667 - INFO - 현재 URL: https://bluepharmkorea.co.kr/
+2025-07-12 11:06:39,668 - INFO - 로그인 페이지 접근 시도...
+2025-07-12 11:07:53,162 - INFO - ✅ 로그인 페이지 접근 성공
+2025-07-12 11:07:53,162 - INFO - 로그인 페이지 제목: 개인 정보 오류
+2025-07-12 11:07:53,162 - INFO - 로그인 페이지 URL: https://www.bluepharm.co.kr/member/login.php
+2025-07-12 11:07:55,309 - INFO - === 블루팜코리아 사이트 구조 분석 시작 ===
+2025-07-12 11:07:56,471 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 11:08:02,885 - INFO - 페이지 제목: 전문의약품 인공지능형 온라인스토어 블루팜코리아
+2025-07-12 11:08:02,885 - INFO - 현재 URL: https://bluepharmkorea.co.kr/
+2025-07-12 11:08:02,885 - INFO - 페이지 소스 길이: 112316
+2025-07-12 11:08:02,894 - INFO - 검색 관련 입력 필드 수: 19
+2025-07-12 11:08:02,903 - INFO - 검색 요소 1: placeholder='아이디를 입력해주세요.', name='ckid', id='ckid'
+2025-07-12 11:08:02,912 - INFO - 검색 요소 2: placeholder='이름을 입력해주세요', name='name', id='mdg_auth_name'
+2025-07-12 11:08:02,920 - INFO - 검색 요소 3: placeholder='- 없이 입력해주세요', name='license_no', id='mdg_auth_lno'
+2025-07-12 11:08:12,933 - INFO - 가격 관련 요소 수: 0
+2025-07-12 11:08:12,941 - ERROR - ❌ 블루팜코리아 사이트 구조 분석 실패: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c5381c]
+	(No symbol) [0x0x7ff712c560ac]
+	(No symbol) [0x0x7ff712c5617f]
+	(No symbol) [0x0x7ff712c98d2b]
+	(No symbol) [0x0x7ff712c9946b]
+	(No symbol) [0x0x7ff712cd9a97]
+	(No symbol) [0x0x7ff712cba6ff]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 11:08:12,943 - INFO - === 블루팜코리아 검색 테스트 시작 ===
+2025-07-12 11:08:14,181 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 11:08:18,836 - INFO - 블루팜코리아에서 '임플란트' 검색 시도...
+2025-07-12 11:08:18,836 - INFO - 검색 시작: 블루팜코리아에서 '임플란트' 검색
+2025-07-12 11:08:18,837 - INFO - 블루팜코리아 검색 시작: 임플란트
+2025-07-12 11:11:32,706 - ERROR - 검색창을 찾을 수 없음
+2025-07-12 11:11:32,706 - WARNING - ⚠️ 블루팜코리아 검색 결과 없음 (로그인이 필요하거나 검색어가 없을 수 있음)

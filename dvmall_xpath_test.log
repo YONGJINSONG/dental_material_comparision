@@ -1,0 +1,80 @@
+2025-07-17 23:39:24,878 - WARNING - There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_138_WINDOWS)); using driver found in the cache
+2025-07-17 23:39:26,551 - INFO - Edge WebDriver 초기화 성공
+2025-07-17 23:39:26,786 - INFO - DV몰 XPath 기반 검색 시작: 글러브
+2025-07-17 23:40:12,627 - INFO - 모달/팝업 닫기: [class*='modal']
+2025-07-17 23:41:35,478 - INFO - DV몰 검색창 XPath로 발견
+2025-07-17 23:41:36,563 - INFO - DV몰 검색 버튼 XPath로 발견
+2025-07-17 23:41:37,625 - ERROR - DV몰 고속 검색 실패: Message: element click intercepted: Element <img src="/Assets/img/ico/search-red.png"> is not clickable at point (1159, 89). Other element would receive the click: <div class="Modal__modalBody--1HubC Modal__style1--2kURu" style="width: 100vw; height: 100vh; background-color: rgba(0, 0, 0, 0.3);">...</div>
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff649d581f5+23461]
+	(No symbol) [0x0x7ff649cac2e0]
+	GetHandleVerifier [0x0x7ff649fd0128+2611928]
+	(No symbol) [0x0x7ff649acfd35]
+	(No symbol) [0x0x7ff649acdce3]
+	(No symbol) [0x0x7ff649acb75d]
+	(No symbol) [0x0x7ff649aca928]
+	(No symbol) [0x0x7ff649abfbfe]
+	(No symbol) [0x0x7ff649aea6ba]
+	(No symbol) [0x0x7ff649abf58d]
+	(No symbol) [0x0x7ff649abf44d]
+	(No symbol) [0x0x7ff649aea980]
+	(No symbol) [0x0x7ff649abf58d]
+	(No symbol) [0x0x7ff649b0754f]
+	(No symbol) [0x0x7ff649aea423]
+	(No symbol) [0x0x7ff649abea86]
+	(No symbol) [0x0x7ff649abdd11]
+	(No symbol) [0x0x7ff649abe8b3]
+	(No symbol) [0x0x7ff649bbdd3d]
+	(No symbol) [0x0x7ff649bcb0c8]
+	GetHandleVerifier [0x0x7ff649e3803b+940523]
+	GetHandleVerifier [0x0x7ff649e40d91+976705]
+	(No symbol) [0x0x7ff649cb9ed1]
+	(No symbol) [0x0x7ff649cb28b4]
+	(No symbol) [0x0x7ff649cb2a03]
+	(No symbol) [0x0x7ff649ca44a6]
+	BaseThreadInitThunk [0x0x7ff828ee7374+20]
+	RtlUserThreadStart [0x0x7ff82a77cc91+33]
+
+2025-07-17 23:41:37,626 - INFO - DV몰 대체 검색 시작: 글러브
+2025-07-17 23:42:22,274 - INFO - 모달/팝업 닫기: [class*='modal']
+2025-07-17 23:43:45,151 - INFO - DV몰 대체 검색에서 검색창 XPath로 발견
+2025-07-17 23:43:46,285 - INFO - DV몰 대체 검색에서 검색 버튼 XPath로 발견
+2025-07-17 23:43:47,348 - ERROR - DV몰 대체 검색 실패: Message: element click intercepted: Element <img src="/Assets/img/ico/search-red.png"> is not clickable at point (1159, 89). Other element would receive the click: <div class="Modal__modalBody--1HubC Modal__style1--2kURu" style="width: 100vw; height: 100vh; background-color: rgba(0, 0, 0, 0.3);">...</div>
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff649d581f5+23461]
+	(No symbol) [0x0x7ff649cac2e0]
+	GetHandleVerifier [0x0x7ff649fd0128+2611928]
+	(No symbol) [0x0x7ff649acfd35]
+	(No symbol) [0x0x7ff649acdce3]
+	(No symbol) [0x0x7ff649acb75d]
+	(No symbol) [0x0x7ff649aca928]
+	(No symbol) [0x0x7ff649abfbfe]
+	(No symbol) [0x0x7ff649aea6ba]
+	(No symbol) [0x0x7ff649abf58d]
+	(No symbol) [0x0x7ff649abf44d]
+	(No symbol) [0x0x7ff649aea980]
+	(No symbol) [0x0x7ff649abf58d]
+	(No symbol) [0x0x7ff649b0754f]
+	(No symbol) [0x0x7ff649aea423]
+	(No symbol) [0x0x7ff649abea86]
+	(No symbol) [0x0x7ff649abdd11]
+	(No symbol) [0x0x7ff649abe8b3]
+	(No symbol) [0x0x7ff649bbdd3d]
+	(No symbol) [0x0x7ff649bcb0c8]
+	GetHandleVerifier [0x0x7ff649e3803b+940523]
+	GetHandleVerifier [0x0x7ff649e40d91+976705]
+	(No symbol) [0x0x7ff649cb9ed1]
+	(No symbol) [0x0x7ff649cb28b4]
+	(No symbol) [0x0x7ff649cb2a03]
+	(No symbol) [0x0x7ff649ca44a6]
+	BaseThreadInitThunk [0x0x7ff828ee7374+20]
+	RtlUserThreadStart [0x0x7ff82a77cc91+33]
+
+2025-07-17 23:43:49,359 - INFO - DV몰 XPath 기반 검색 시작: 마스크
+2025-07-17 23:44:38,339 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000234A4377520>: Failed to establish a new connection: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다')': /session/f2e7957605aed7c35236b05c933c54f8/elements
+2025-07-17 23:44:42,416 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000234A43774F0>: Failed to establish a new connection: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다')': /session/f2e7957605aed7c35236b05c933c54f8/elements
+2025-07-17 23:44:46,497 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000234A4377760>: Failed to establish a new connection: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다')': /session/f2e7957605aed7c35236b05c933c54f8/elements
+2025-07-17 23:44:54,676 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000234A4377AF0>: Failed to establish a new connection: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다')': /session/f2e7957605aed7c35236b05c933c54f8/elements
+2025-07-17 23:44:58,778 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000234A4377CA0>: Failed to establish a new connection: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다')': /session/f2e7957605aed7c35236b05c933c54f8/elements

@@ -1,0 +1,42 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+    <script type="text/javascript" src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+</head>
+
+
+    <script type="text/javascript">
+
+        var urls = {"channel":{"tv":"https:\/\/www.denall.com","mall":"https:\/\/mall.denall.com","edu":"https:\/\/education.denall.com","software":"https:\/\/software.denall.com","job":"https:\/\/job.denall.com","home":"https:\/\/www.osstem.com","ems":"https:\/\/eduonline.denall.com","interior":"https:\/\/interior.denall.com","mcs":"https:\/\/mcs.denall.com","mcsPc":"https:\/\/mcs.denall.com","talk":"https:\/\/mcs.denall.com\/mobile\/talk"},"global":{"bd":"https:\/\/bd.denall.com","tr":"https:\/\/tr.denall.com","ru":"https:\/\/ru.denall.com","nz":"https:\/\/nz.denall.com","vn":"https:\/\/vn.denall.com","in":"https:\/\/in.denall.com","jp":"https:\/\/jp.denall.com","id":"https:\/\/id.denall.com","mx":"https:\/\/mx.denall.com"},"urlPath":"https:\/\/member.denall.com","loginPath":"\/idp\/login?channel-id=DenALLTV\u0026lang=ko_KR","signupPath":"\/idp\/sign-up?channel-id=DenALLTV\u0026lang=ko_KR","ssoPath":"\/idp\/api\/auth\/sso-token\/DenALLTV","oauthUrl":"\/idp-auth\/oauth\/token_key","modifyPath":"\/idp\/members\/account?channel-id=DenALLTV\u0026lang=ko_KR","productImgPath":"https:\/\/mall.denall.com\/upload\/","ovpUrl":"https:\/\/eukupsf284.execute-api.ap-northeast-2.amazonaws.com\/stage\/","ovpPlayerUrl":"https:\/\/mzc-cm-osstem-players.s3.ap-northeast-2.amazonaws.com\/index.html?ver=20241231","osstemPlayerUrl":"\/\/denalltv-player-stage.s3.ap-northeast-2.amazonaws.com","eventLogUrl":"https:\/\/bvxhrvl8e0.execute-api.ap-northeast-2.amazonaws.com\/prod\/collect","eventLogKey":"WrGpOrA3Ty1mHDnJ8gmhN3d0G8FkTHLI2Mf0xpTd","liveChannelId":"1582020158Gr1l"};
+        $(document).ready(function () {
+            
+            $.ajax({
+                type: "GET",
+                dataType: "jsonp",
+                cache: false,
+                url: urls.urlPath + urls.ssoPath,
+                success: function(data) {
+                    $.ajax({
+                        type: "POST",
+                        cache: false,
+                        url: '/api/auth/token',
+                        data: {"members-token" : data.access_token},
+                        success: function(data) {
+                            window.location.href = "\/main";
+                        },
+                        error: function (response, textStatus, errorThrown) {
+                            window.location.href = "\/main";
+                        }
+                    });
+                },
+                error: function (response, textStatus, errorThrown) {
+                    window.location.href = "\/main";
+                }
+            });
+            
+            
+        });
+    </script>
+
+</html>

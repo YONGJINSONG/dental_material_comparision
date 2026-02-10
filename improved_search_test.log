@@ -1,0 +1,351 @@
+2025-07-15 02:08:17,217 - __main__ - INFO - === 개선된 검색 기능 테스트 시작 ===
+2025-07-15 02:08:19,983 - scraper - INFO - Edge WebDriver 초기화 성공
+2025-07-15 02:08:19,984 - __main__ - INFO - 
+🔍 마스크 검색 테스트 시작
+2025-07-15 02:08:19,984 - __main__ - INFO - 📋 DV몰 검색 테스트
+2025-07-15 02:08:19,984 - scraper - INFO - DV몰 고속 검색 시작: 마스크
+2025-07-15 02:10:35,669 - scraper - INFO - DV몰 검색 결과 HTML 저장: dvmall_search_debug.html
+2025-07-15 02:10:35,686 - scraper - INFO - DV몰 상품 컨테이너 찾음: [class*="product"] - 2개
+2025-07-15 02:10:35,702 - scraper - INFO - DV몰 상품 1: GSB 신흥 KF94 2D 컬러 마스크 #대형 30매 (새부리형) - 5,300원
+2025-07-15 02:10:35,718 - scraper - INFO - DV몰 상품 2: GSB 신흥 KF94 2D 컬러 마스크 #대형 30매 (새부리형) - 5,300원
+2025-07-15 02:10:35,718 - scraper - INFO - DV몰 고속 검색 완료: 2개 결과
+2025-07-15 02:10:35,718 - __main__ - INFO - DV몰 결과: 2개
+2025-07-15 02:10:35,718 - __main__ - INFO -   1. GSB 신흥 KF94 2D 컬러 마스크 #대형 30매 (새부리형) - 5,300원
+2025-07-15 02:10:35,718 - __main__ - INFO -   2. GSB 신흥 KF94 2D 컬러 마스크 #대형 30매 (새부리형) - 5,300원
+2025-07-15 02:10:35,719 - __main__ - INFO - 📋 이덴트 검색 테스트
+2025-07-15 02:10:35,719 - scraper - INFO - 이덴트 고속 검색 시작: 마스크
+2025-07-15 02:10:39,025 - scraper - INFO - 이덴트 검색 결과 HTML 저장: edent_search_debug.html
+2025-07-15 02:10:39,055 - scraper - INFO - 이덴트 상품 컨테이너 찾음: tr[bgcolor="#FFFFFF"] - 84개
+2025-07-15 02:10:39,056 - scraper - INFO - 이덴트 상품 컨테이너 찾음: 84개
+2025-07-15 02:10:39,059 - scraper - INFO - 이덴트 상품 1: Bio-Soothing Mask[이레메디컬] - 3,200원
+2025-07-15 02:10:39,060 - scraper - INFO - 이덴트 상품 2: [의약외품] 리겐에스마스크팩[뷰티화장품] - 15,000원
+2025-07-15 02:10:39,062 - scraper - INFO - 이덴트 상품 3: Microvac + GZYME3[Germiphene] - 196,000원
+2025-07-15 02:10:39,064 - scraper - INFO - 이덴트 상품 4: [의약외품] 이덴트 마스크 (MB필터,원단모두국산)[이덴트] - 7,900원
+2025-07-15 02:10:39,065 - scraper - INFO - 이덴트 상품 5: [의약외품] 이덴트 마스크 (MB필터,원단모두국산)[이덴트] - 7,900원
+2025-07-15 02:10:39,068 - scraper - INFO - 이덴트 상품 6: [의약외품] 이덴트 마스크 (MB필터,원단모두국산)[이덴트] - 7,900원
+2025-07-15 02:10:39,072 - scraper - INFO - 이덴트 상품 7: [의약외품] 이덴트 마스크 (MB필터,원단모두국산)[이덴트] - 7,900원
+2025-07-15 02:10:39,075 - scraper - INFO - 이덴트 상품 8: [의약외품] 이덴트 마스크 (MB필터,원단모두국산)[이덴트] - 7,900원
+2025-07-15 02:10:39,077 - scraper - INFO - 이덴트 상품 9: [의약외품] 이덴트 마스크 (MB필터,원단모두국산)[이덴트] - 7,900원
+2025-07-15 02:10:39,079 - scraper - INFO - 이덴트 상품 10: [의약외품] 프로세이프 덴탈 마스크[프로덴티] - 8,800원
+2025-07-15 02:10:39,081 - scraper - INFO - 이덴트 상품 11: [의약외품] 프로세이프 KF94 마스크[프로덴티] - 16,000원
+2025-07-15 02:10:39,083 - scraper - INFO - 이덴트 상품 12: 싱그라미 베이직 덴탈마스크[제이엠덴탈] - 6,000원
+2025-07-15 02:10:39,085 - scraper - INFO - 이덴트 상품 13: 하이안플러스 황사방역 3중필터 마스크 (새부리형)[덴바이오] - 420원
+2025-07-15 02:10:39,087 - scraper - INFO - 이덴트 상품 14: [의약외품] 유한덴탈마스크[유한킴벌리] - 6,800원
+2025-07-15 02:10:39,089 - scraper - INFO - 이덴트 상품 15: [교환/반품불가]Mask 끈[유한킴벌리] - 7,700원
+2025-07-15 02:10:39,091 - scraper - INFO - 이덴트 상품 16: [의약외품] KF-AD 숨 비말차단용 마스크[덴바이오] - 6,500원
+2025-07-15 02:10:39,093 - scraper - INFO - 이덴트 상품 17: [의약외품] 수술용 덴탈 마스크[수성위생재료] - 4,800원
+2025-07-15 02:10:39,094 - scraper - INFO - 이덴트 상품 18: [의약외품] 수술용 덴탈 마스크[수성위생재료] - 4,800원
+2025-07-15 02:10:39,096 - scraper - INFO - 이덴트 상품 19: [의약외품] 수술용 덴탈 마스크[수성위생재료] - 4,800원
+2025-07-15 02:10:39,098 - scraper - INFO - 이덴트 상품 20: [의약외품] Taepia TK Mask[태인코리아] - 4,300원
+2025-07-15 02:10:39,100 - scraper - INFO - 이덴트 상품 21: [의약외품] Taepia TK Mask[태인코리아] - 4,300원
+2025-07-15 02:10:39,102 - scraper - INFO - 이덴트 상품 22: Taepia TK Mask[태인코리아] - 4,300원
+2025-07-15 02:10:39,104 - scraper - INFO - 이덴트 상품 23: 키즈 감동 마스크[중국산] - 5,000원
+2025-07-15 02:10:39,109 - scraper - INFO - 이덴트 상품 24: [의약외품]Safe Mask Premier (178mm)[Medicom] - 6,600원
+2025-07-15 02:10:39,111 - scraper - INFO - 이덴트 상품 25: [의약외품] Safe+Mask premier (175mm)[Medicom] - 6,600원
+2025-07-15 02:10:39,113 - scraper - INFO - 이덴트 상품 26: [의약외품] Safe Mask premier (175mm)[Medicom] - 6,600원
+2025-07-15 02:10:39,115 - scraper - INFO - 이덴트 상품 27: [의약외품] Safe+Mask premier (190mm)[Medicom] - 7,700원
+2025-07-15 02:10:39,117 - scraper - INFO - 이덴트 상품 28: [의약외품] Safe+Mask premier (190mm)[Medicom] - 7,700원
+2025-07-15 02:10:39,119 - scraper - INFO - 이덴트 상품 29: Safe+Mask premier Plus sof-skin[Medicom] - 6,000원
+2025-07-15 02:10:39,122 - scraper - INFO - 이덴트 상품 30: [교환/반품불가]KS 고급 순면 천마스크 (코튼100%)[국산] - 4,000원
+2025-07-15 02:10:39,126 - scraper - INFO - 이덴트 상품 31: [교환/반품불가]KS 고급 순면 천마스크 (코튼100%)[국산] - 3,800원
+2025-07-15 02:10:39,130 - scraper - INFO - 이덴트 상품 32: [교환/반품불가]DW 보급형 순면 천마스크 (코튼100%)[국산] - 1,800원
+2025-07-15 02:10:39,133 - scraper - INFO - 이덴트 상품 33: [교환/반품불가]DW 보급형 순면 천마스크 (코튼100%)[국산] - 1,800원
+2025-07-15 02:10:39,136 - scraper - INFO - 이덴트 상품 34: 힐더스 쉴드 덴탈 마스크 (액체방어필름)[유한킴벌리] - 45원
+2025-07-15 02:10:39,141 - scraper - INFO - 이덴트 상품 35: [마스크 추가증정] Glocal-X Latex Glove (6.5g)[Medicom] - 9,500원
+2025-07-15 02:10:39,144 - scraper - INFO - 이덴트 상품 36: [마스크 추가증정] Glocal-X Latex Glove (6.5g)[Medicom] - 9,500원
+2025-07-15 02:10:39,146 - scraper - INFO - 이덴트 상품 37: [마스크 추가증정] Glocal-X Latex Glove (6.5g)[Medicom] - 9,500원
+2025-07-15 02:10:39,148 - scraper - INFO - 이덴트 상품 38: [마스크 추가증정] Glocal-X Latex Glove (6.5g)[Medicom] - 9,500원
+2025-07-15 02:10:39,150 - scraper - INFO - 이덴트 상품 39: [교환/반품불가][초특가] 투명 페이스 쉴드 (이마 스폰지 자가부착)[수입] - 5,500원
+2025-07-15 02:10:39,152 - scraper - INFO - 이덴트 상품 40: Blue Button Face Shields (필름 10매 더 증정)[수입] - 12,000원
+2025-07-15 02:10:39,156 - scraper - INFO - 이덴트 상품 41: Blue Button Face Shields (리필)[수입] - 11,000원
+2025-07-15 02:10:39,158 - scraper - INFO - 이덴트 상품 42: Protective Face Shields (블루)[수입] - 13,000원
+2025-07-15 02:10:39,160 - scraper - INFO - 이덴트 상품 43: [리필] Protective Face Shields[수입] - 13,000원
+2025-07-15 02:10:39,162 - scraper - INFO - 이덴트 상품 44: Visor Protective Shields (김서림방지 전면보호대)[Bident] - 11,000원
+2025-07-15 02:10:39,164 - scraper - INFO - 이덴트 상품 45: Visor Protective Shields (김서림방지 전면보호대)[Bident] - 11,000원
+2025-07-15 02:10:39,165 - scraper - INFO - 이덴트 상품 46: Compatible Protective Shields (쉴드형 호환)[Bident] - 15,000원
+2025-07-15 02:10:39,167 - scraper - INFO - 이덴트 상품 47: SafeWear Full Face Shield[Medicom] - 99,000원
+2025-07-15 02:10:39,169 - scraper - INFO - 이덴트 상품 48: 안경타입 #2900 - 59,400원
+2025-07-15 02:10:39,171 - scraper - INFO - 이덴트 상품 49: Anipic Face Guard 210 (항균필름/김서림방지)[굿사이언스] - 27,550원
+2025-07-15 02:10:39,174 - scraper - INFO - 이덴트 상품 50: Anipic Face Guard Lens (항균필름/김서림방지)[굿사이언스] - 25,000원
+2025-07-15 02:10:39,176 - scraper - INFO - 이덴트 상품 51: Eye Defender (Anti-fog)[케이엠헬스케어] - 45,000원
+2025-07-15 02:10:39,177 - scraper - INFO - 이덴트 상품 52: Vista-Tec Faceshield (초경량 보안경)[Polydentia] - 39,000원
+2025-07-15 02:10:39,179 - scraper - INFO - 이덴트 상품 53: Hygiene Mask Set (김서림방지 항균 전면보호대)[Sview] - 40,000원
+2025-07-15 02:10:39,181 - scraper - INFO - 이덴트 상품 54: Hygiene Mask refill (김서림방지 항균 전면보호대)[Sview] - 65,000원
+2025-07-15 02:10:39,182 - scraper - INFO - 이덴트 상품 55: Hygiene Mask Refill (김서림방지 항균 전면보호대)[Sview] - 11,400원
+2025-07-15 02:10:39,184 - scraper - INFO - 이덴트 상품 56: [싱글세트] Hygiene Mask Set[Sview] - 14,000원
+2025-07-15 02:10:39,186 - scraper - INFO - 이덴트 상품 57: Hygiene Mask refill (김서림방지 항균 전면보호대)[Sview] - 65,000원
+2025-07-15 02:10:39,190 - scraper - INFO - 이덴트 상품 58: New Protective Shields M-76[Otos] - 25,000원
+2025-07-15 02:10:39,192 - scraper - INFO - 이덴트 상품 59: GI mask UNIVERSAL SEPARATOR[Coltene] - 64,800원
+2025-07-15 02:10:39,194 - scraper - INFO - 이덴트 상품 60: Gi mask starter refill[Coltene] - 133,200원
+2025-07-15 02:10:39,195 - scraper - INFO - 이덴트 상품 61: Gi mask starter kit[Coltene] - 192,600원
+2025-07-15 02:10:39,197 - scraper - INFO - 이덴트 상품 62: Oral Phantom Mask[한일] - 56,250원
+2025-07-15 02:10:39,199 - scraper - INFO - 이덴트 상품 63: AMP Face Mask (Large)[명성씨앤앰] - 55,000원
+2025-07-15 02:10:39,200 - scraper - INFO - 이덴트 상품 64: AMP Face Mask (Large)[명성씨앤앰] - 55,000원
+2025-07-15 02:10:39,202 - scraper - INFO - 이덴트 상품 65: AMP Face Mask (Small)[명성씨앤앰] - 55,000원
+2025-07-15 02:10:39,205 - scraper - INFO - 이덴트 상품 66: AMP Face Mask (Small)[명성씨앤앰] - 55,000원
+2025-07-15 02:10:39,206 - scraper - INFO - 이덴트 상품 67: AMP Face Mask Pad Refill[명성씨앤앰] - 30,000원
+2025-07-15 02:10:39,208 - scraper - INFO - 이덴트 상품 68: Protraction Face Mask(일자형)[광명데이콤] - 44,000원
+2025-07-15 02:10:39,210 - scraper - INFO - 이덴트 상품 69: Protraction Face Mask(일자형)[광명데이콤] - 44,000원
+2025-07-15 02:10:39,212 - scraper - INFO - 이덴트 상품 70: Protraction Face Mask(일자형)[광명데이콤] - 44,000원
+2025-07-15 02:10:39,213 - scraper - INFO - 이덴트 상품 71: Protraction Face Mask(일자형)[광명데이콤] - 44,000원
+2025-07-15 02:10:39,215 - scraper - INFO - 이덴트 상품 72: New Type Reverse-Pull face Mask[광명데이콤] - 44,000원
+2025-07-15 02:10:39,215 - scraper - INFO - 이덴트 상품 73: New Type Reverse-Pull face Mask 패드 리필 - 20,000원
+2025-07-15 02:10:39,216 - scraper - INFO - 이덴트 상품 74: New Type Reverse-Pull face Mask 패드 리필 - 20,000원
+2025-07-15 02:10:39,217 - scraper - INFO - 이덴트 상품 75: Protraction Face Mask 패드 리필[광명데이콤] - 20,000원
+2025-07-15 02:10:39,219 - scraper - INFO - 이덴트 상품 76: Protraction Face Mask 패드 리필[광명데이콤] - 20,000원
+2025-07-15 02:10:39,223 - scraper - INFO - 이덴트 상품 77: New Type Reverse-Pull face Mask[광명데이콤] - 44,000원
+2025-07-15 02:10:39,225 - scraper - INFO - 이덴트 상품 78: Implant Mask(임플란트 잇몸 재현용 실리콘)[Detax] - 148원
+2025-07-15 02:10:39,227 - scraper - INFO - 이덴트 상품 79: GI mask 3D refill[Coltene] - 113,400원
+2025-07-15 02:10:39,229 - scraper - INFO - 이덴트 상품 80: Gum Quick Set[Dreve] - 114,950원
+2025-07-15 02:10:39,230 - scraper - INFO - 이덴트 상품 81: GumQuick scan[Dreve] - 92,000원
+2025-07-15 02:10:39,232 - scraper - INFO - 이덴트 상품 82: Esthetic Mask[Detax] - 80,750원
+2025-07-15 02:10:39,234 - scraper - INFO - 이덴트 상품 83: GI mask New automix start Kit[Coltene] - 175,500원
+2025-07-15 02:10:39,235 - scraper - INFO - 이덴트 상품 84: Gi mask starter refill[Coltene] - 36,000원
+2025-07-15 02:10:39,236 - scraper - INFO - 이덴트 총 84개 상품 중 84개 파싱 성공
+2025-07-15 02:10:39,236 - scraper - INFO - 이덴트 검색 완료: 84개 결과
+2025-07-15 02:10:39,237 - __main__ - INFO - 이덴트 결과: 84개
+2025-07-15 02:10:39,238 - __main__ - INFO -   1. Bio-Soothing Mask[이레메디컬] - 3,200원
+2025-07-15 02:10:39,238 - __main__ - INFO -   2. [의약외품] 리겐에스마스크팩[뷰티화장품] - 15,000원
+2025-07-15 02:10:39,238 - __main__ - INFO -   3. Microvac + GZYME3[Germiphene] - 196,000원
+2025-07-15 02:10:39,238 - __main__ - INFO - 📋 메디컴몰 검색 테스트
+2025-07-15 02:10:39,238 - scraper - INFO - 메디컴몰 고속 검색 시작: 마스크
+2025-07-15 02:11:53,132 - scraper - INFO - 모달/팝업 닫기: .close
+2025-07-15 02:11:54,199 - scraper - INFO - 모달/팝업 닫기: .close
+2025-07-15 02:12:46,492 - scraper - INFO - 메디컴몰 검색창 발견: input[name='keyword']
+2025-07-15 02:12:47,619 - scraper - INFO - 메디컴몰 검색 버튼 발견: input#btnSearchTop
+2025-07-15 02:12:51,613 - scraper - INFO - 메디컴몰 검색 결과 HTML 저장: medicommall_search_debug.html
+2025-07-15 02:12:51,617 - scraper - INFO - 메디컴몰 상품 컨테이너 찾음: div.item-display li - 9개
+2025-07-15 02:12:51,625 - scraper - INFO - 메디컴몰 대체 검색 시도
+2025-07-15 02:12:51,627 - scraper - INFO - 메디컴몰 대체 검색 시작: 마스크
+2025-07-15 02:14:06,182 - scraper - INFO - 모달/팝업 닫기: .close
+2025-07-15 02:14:07,273 - scraper - INFO - 모달/팝업 닫기: .close
+2025-07-15 02:14:59,708 - scraper - INFO - 메디컴몰 대체 상품 1: 더보기 - 62,000원
+2025-07-15 02:14:59,709 - scraper - INFO - 메디컴몰 대체 상품 3: 더보기 - 5,500원
+2025-07-15 02:14:59,710 - __main__ - INFO - 메디컴몰 결과: 2개
+2025-07-15 02:14:59,710 - __main__ - INFO -   1. 더보기 - 62,000원
+2025-07-15 02:14:59,710 - __main__ - INFO -   2. 더보기 - 5,500원
+2025-07-15 02:15:01,715 - __main__ - INFO - 
+🔍 글러브 검색 테스트 시작
+2025-07-15 02:15:01,715 - __main__ - INFO - 📋 DV몰 검색 테스트
+2025-07-15 02:15:01,715 - scraper - INFO - DV몰 고속 검색 시작: 글러브
+2025-07-15 02:17:17,558 - scraper - INFO - DV몰 검색 결과 HTML 저장: dvmall_search_debug.html
+2025-07-15 02:17:17,573 - scraper - INFO - DV몰 상품 컨테이너 찾음: [class*="product"] - 2개
+2025-07-15 02:17:17,588 - scraper - INFO - DV몰 상품 1: GSB Surgical Gloves PF #Beaded - 30,000원
+2025-07-15 02:17:17,602 - scraper - INFO - DV몰 상품 2: GSB Surgical Gloves PF #Beaded - 30,000원
+2025-07-15 02:17:17,602 - scraper - INFO - DV몰 고속 검색 완료: 2개 결과
+2025-07-15 02:17:17,603 - __main__ - INFO - DV몰 결과: 2개
+2025-07-15 02:17:17,603 - __main__ - INFO -   1. GSB Surgical Gloves PF #Beaded - 30,000원
+2025-07-15 02:17:17,603 - __main__ - INFO -   2. GSB Surgical Gloves PF #Beaded - 30,000원
+2025-07-15 02:17:17,603 - __main__ - INFO - 📋 이덴트 검색 테스트
+2025-07-15 02:17:17,604 - scraper - INFO - 이덴트 고속 검색 시작: 글러브
+2025-07-15 02:17:23,114 - scraper - INFO - 이덴트 검색 결과 HTML 저장: edent_search_debug.html
+2025-07-15 02:17:23,173 - scraper - INFO - 이덴트 상품 컨테이너 찾음: tr[bgcolor="#FFFFFF"] - 200개
+2025-07-15 02:17:23,173 - scraper - INFO - 이덴트 상품 컨테이너 찾음: 200개
+2025-07-15 02:17:23,175 - scraper - INFO - 이덴트 상품 1: [기구세척용] Vitals Household Latex Glove[Medicom] - 516원
+2025-07-15 02:17:23,177 - scraper - INFO - 이덴트 상품 2: [기구세척용] Vitals Industrial Latex Glove[Medicom] - 1,570원
+2025-07-15 02:17:23,179 - scraper - INFO - 이덴트 상품 3: [기구세척용] Vitals Industrial Latex Glove[Medicom] - 1,570원
+2025-07-15 02:17:23,181 - scraper - INFO - 이덴트 상품 4: [기구세척용] Vitals Household Latex Glove[Medicom] - 1,570원
+2025-07-15 02:17:23,184 - scraper - INFO - 이덴트 상품 5: [박스] Blooming Latex Gloves 10통[Exp.2027-05][Spident] - 99,000원
+2025-07-15 02:17:23,188 - scraper - INFO - 이덴트 상품 6: [박스] Blooming Latex Gloves 10통[Exp.2026-07][Spident] - 79,000원
+2025-07-15 02:17:23,190 - scraper - INFO - 이덴트 상품 7: [박스] Blooming Latex Gloves 10통[Spident] - 328원
+2025-07-15 02:17:23,192 - scraper - INFO - 이덴트 상품 8: [박스] Blooming Latex Gloves 10통[Spident] - 328원
+2025-07-15 02:17:23,194 - scraper - INFO - 이덴트 상품 9: [통] eDENTEX 글러브 1통 (6.0g)[이덴트] - 6,600원
+2025-07-15 02:17:23,196 - scraper - INFO - 이덴트 상품 10: [통] eDENTEX 글러브 1통 (6.0g)[이덴트] - 6,600원
+2025-07-15 02:17:23,199 - scraper - INFO - 이덴트 상품 11: [통] eDENTEX 글러브 1통 (6.0g)[이덴트] - 6,600원
+2025-07-15 02:17:23,201 - scraper - INFO - 이덴트 상품 12: [통] eDENTEX 글러브 1통 (6.0g)[이덴트] - 6,600원
+2025-07-15 02:17:23,205 - scraper - INFO - 이덴트 상품 13: [박스] eDENTEX 글러브 10통 (6.0g)[이덴트] - 64,000원
+2025-07-15 02:17:23,207 - scraper - INFO - 이덴트 상품 14: [박스] eDENTEX 글러브 10통 (6.0g)[이덴트] - 64,000원
+2025-07-15 02:17:23,209 - scraper - INFO - 이덴트 상품 15: [박스] eDENTEX 글러브 10통 (6.0g)[이덴트] - 64,000원
+2025-07-15 02:17:23,211 - scraper - INFO - 이덴트 상품 16: [박스] eDENTEX 글러브 10통 (6.0g)[이덴트] - 64,000원
+2025-07-15 02:17:23,213 - scraper - INFO - 이덴트 상품 17: Viva Sri Trang Latex Gloves[Sri Trang] - 52,000원
+2025-07-15 02:17:23,216 - scraper - INFO - 이덴트 상품 18: Viva Sri Trang Latex Gloves[Sri Trang] - 52,000원
+2025-07-15 02:17:23,218 - scraper - INFO - 이덴트 상품 19: Viva Sri Trang Latex Gloves[Sri Trang] - 52,000원
+2025-07-15 02:17:23,221 - scraper - INFO - 이덴트 상품 20: Viva Sri Trang Latex Gloves[Sri Trang] - 52,000원
+2025-07-15 02:17:23,223 - scraper - INFO - 이덴트 상품 21: 핸즈키퍼 라텍스 이그젬글러브[유한킴벌리] - 7,500원
+2025-07-15 02:17:23,225 - scraper - INFO - 이덴트 상품 22: 핸즈키퍼 라텍스 이그젬글러브[유한킴벌리] - 7,500원
+2025-07-15 02:17:23,228 - scraper - INFO - 이덴트 상품 23: 핸즈키퍼 라텍스 이그젬글러브[유한킴벌리] - 7,500원
+2025-07-15 02:17:23,231 - scraper - INFO - 이덴트 상품 24: 핸즈키퍼 라텍스 이그젬글러브[유한킴벌리] - 7,500원
+2025-07-15 02:17:23,233 - scraper - INFO - 이덴트 상품 25: Cranberry Silkcare Gloves[Cranberry] - 12,000원
+2025-07-15 02:17:23,239 - scraper - INFO - 이덴트 상품 26: Cranberry Silkcare Gloves[Cranberry] - 12,000원
+2025-07-15 02:17:23,241 - scraper - INFO - 이덴트 상품 27: Cranberry Silkcare Gloves[Cranberry] - 12,000원
+2025-07-15 02:17:23,244 - scraper - INFO - 이덴트 상품 28: Cranberry Silkcare Gloves[Cranberry] - 12,000원
+2025-07-15 02:17:23,246 - scraper - INFO - 이덴트 상품 29: DM Latex Glove (무분말)[대명실업] - 7,200원
+2025-07-15 02:17:23,248 - scraper - INFO - 이덴트 상품 30: DM Latex Glove (무분말)[대명실업] - 7,200원
+2025-07-15 02:17:23,250 - scraper - INFO - 이덴트 상품 31: DM Latex Glove (무분말)[대명실업] - 7,200원
+2025-07-15 02:17:23,252 - scraper - INFO - 이덴트 상품 32: SIGMA Latex Glove[Cranberry] - 6,500원
+2025-07-15 02:17:23,254 - scraper - INFO - 이덴트 상품 33: SIGMA Latex Glove[Cranberry] - 6,500원
+2025-07-15 02:17:23,256 - scraper - INFO - 이덴트 상품 34: SIGMA Latex Glove[Cranberry] - 6,500원
+2025-07-15 02:17:23,258 - scraper - INFO - 이덴트 상품 35: SIGMA Latex Glove[Cranberry] - 6,500원
+2025-07-15 02:17:23,260 - scraper - INFO - 이덴트 상품 36: [박스] SIGMA Latex Glove 10통[Cranberry] - 63,000원
+2025-07-15 02:17:23,262 - scraper - INFO - 이덴트 상품 37: [박스] SIGMA Latex Glove 10통[Cranberry] - 63,000원
+2025-07-15 02:17:23,263 - scraper - INFO - 이덴트 상품 38: [박스] SIGMA Latex Glove 10통[Cranberry] - 63,000원
+2025-07-15 02:17:23,265 - scraper - INFO - 이덴트 상품 39: [박스] SIGMA Latex Glove 10통[Cranberry] - 63,000원
+2025-07-15 02:17:23,267 - scraper - INFO - 이덴트 상품 40: Supercare Latex Glove[Super care] - 6,900원
+2025-07-15 02:17:23,270 - scraper - INFO - 이덴트 상품 41: Supercare Latex Glove[Super care] - 6,900원
+2025-07-15 02:17:23,272 - scraper - INFO - 이덴트 상품 42: Supercare Latex Glove[Super care] - 6,900원
+2025-07-15 02:17:23,274 - scraper - INFO - 이덴트 상품 43: Supercare Latex Glove[Super care] - 6,900원
+2025-07-15 02:17:23,276 - scraper - INFO - 이덴트 상품 44: SafeTouch Ultragrip Latex Glove[Medicom] - 6,900원
+2025-07-15 02:17:23,278 - scraper - INFO - 이덴트 상품 45: SafeTouch Ultragrip Latex Glove[Medicom] - 6,900원
+2025-07-15 02:17:23,280 - scraper - INFO - 이덴트 상품 46: SafeTouch Ultragrip Latex Glove[Medicom] - 6,900원
+2025-07-15 02:17:23,281 - scraper - INFO - 이덴트 상품 47: SafeTouch Ultragrip Latex Glove[Medicom] - 6,900원
+2025-07-15 02:17:23,283 - scraper - INFO - 이덴트 상품 48: SafeTouch Ultragrip Latex Glove[Medicom] - 6,900원
+2025-07-15 02:17:23,285 - scraper - INFO - 이덴트 상품 49: Glocal-X Latex Glove (6.5g)[Medicom] - 9,000원
+2025-07-15 02:17:23,289 - scraper - INFO - 이덴트 상품 50: Glocal-X Latex Glove (6.5g)[Medicom] - 9,000원
+2025-07-15 02:17:23,290 - scraper - INFO - 이덴트 상품 51: Glocal-X Latex Glove (6.5g)[Medicom] - 9,000원
+2025-07-15 02:17:23,292 - scraper - INFO - 이덴트 상품 52: Glocal-X Latex Glove (6.5g)[Medicom] - 9,000원
+2025-07-15 02:17:23,293 - scraper - INFO - 이덴트 상품 53: [마스크 추가증정] Glocal-X Latex Glove (6.5g)[Medicom] - 9,500원
+2025-07-15 02:17:23,295 - scraper - INFO - 이덴트 상품 54: [마스크 추가증정] Glocal-X Latex Glove (6.5g)[Medicom] - 9,500원
+2025-07-15 02:17:23,297 - scraper - INFO - 이덴트 상품 55: [마스크 추가증정] Glocal-X Latex Glove (6.5g)[Medicom] - 9,500원
+2025-07-15 02:17:23,299 - scraper - INFO - 이덴트 상품 56: [마스크 추가증정] Glocal-X Latex Glove (6.5g)[Medicom] - 9,500원
+2025-07-15 02:17:23,301 - scraper - INFO - 이덴트 상품 57: X-Small - 66,000원
+2025-07-15 02:17:23,304 - scraper - INFO - 이덴트 상품 58: 장바구니관심상품 - 66,000원
+2025-07-15 02:17:23,306 - scraper - INFO - 이덴트 상품 59: Medium - 66,000원
+2025-07-15 02:17:23,307 - scraper - INFO - 이덴트 상품 60: 장바구니관심상품 - 66,000원
+2025-07-15 02:17:23,309 - scraper - INFO - 이덴트 상품 61: Charm Glove[Dentkist] - 6,800원
+2025-07-15 02:17:23,311 - scraper - INFO - 이덴트 상품 62: Charm Glove[Dentkist] - 6,800원
+2025-07-15 02:17:23,312 - scraper - INFO - 이덴트 상품 63: Charm Glove[Dentkist] - 6,800원
+2025-07-15 02:17:23,314 - scraper - INFO - 이덴트 상품 64: Discovery glove 무분말[Mexpo International] - 8,500원
+2025-07-15 02:17:23,316 - scraper - INFO - 이덴트 상품 65: Discovery glove 무분말[Mexpo International] - 8,500원
+2025-07-15 02:17:23,317 - scraper - INFO - 이덴트 상품 66: Discovery glove 무분말[Mexpo International] - 8,500원
+2025-07-15 02:17:23,321 - scraper - INFO - 이덴트 상품 67: Discovery glove 무분말[Mexpo International] - 8,500원
+2025-07-15 02:17:23,323 - scraper - INFO - 이덴트 상품 68: Maxter Latex glove (Powder free)[Maxter] - 15,500원
+2025-07-15 02:17:23,325 - scraper - INFO - 이덴트 상품 69: Maxter Latex glove (Powder free)[Maxter] - 15,500원
+2025-07-15 02:17:23,326 - scraper - INFO - 이덴트 상품 70: Maxter Latex glove (Powder free)[Maxter] - 15,500원
+2025-07-15 02:17:23,328 - scraper - INFO - 이덴트 상품 71: Maxter Latex glove (Powder free)[Maxter] - 15,500원
+2025-07-15 02:17:23,330 - scraper - INFO - 이덴트 상품 72: Aurelia Latex Glove (Powder Free)[Supermax] - 7,700원
+2025-07-15 02:17:23,331 - scraper - INFO - 이덴트 상품 73: Aurelia Latex Glove (Powder Free)[Supermax] - 7,700원
+2025-07-15 02:17:23,333 - scraper - INFO - 이덴트 상품 74: Aurelia Latex Glove (Powder Free)[Supermax] - 7,700원
+2025-07-15 02:17:23,334 - scraper - INFO - 이덴트 상품 75: Aurelia Latex Glove (Powder Free)[Supermax] - 7,700원
+2025-07-15 02:17:23,338 - scraper - INFO - 이덴트 상품 76: [한정수량] ProGlove Plus++ (소독 라텍스 진료용)[프로덴티] - 15,000원
+2025-07-15 02:17:23,343 - scraper - INFO - 이덴트 상품 77: [한정수량] ProGlove Plus++ (소독 라텍스 진료용)[프로덴티] - 15,000원
+2025-07-15 02:17:23,346 - scraper - INFO - 이덴트 상품 78: [한정수량] ProGlove Plus++ (소독 라텍스 진료용)[프로덴티] - 15,000원
+2025-07-15 02:17:23,347 - scraper - INFO - 이덴트 상품 79: SPICA 소독 라텍스 진료용[Wooyang] - 17,500원
+2025-07-15 02:17:23,349 - scraper - INFO - 이덴트 상품 80: SPICA 소독 라텍스 진료용[Wooyang] - 17,500원
+2025-07-15 02:17:23,354 - scraper - INFO - 이덴트 상품 81: SPICA 소독 라텍스 진료용[Wooyang] - 17,500원
+2025-07-15 02:17:23,356 - scraper - INFO - 이덴트 상품 82: SPICA 소독 라텍스 진료용[Wooyang] - 17,500원
+2025-07-15 02:17:23,358 - scraper - INFO - 이덴트 상품 83: Safe Basics Aseptic LX Latex Gloves[Medicom] - 17,000원
+2025-07-15 02:17:23,360 - scraper - INFO - 이덴트 상품 84: Safe Basics Aseptic LX Latex Gloves[Medicom] - 17,000원
+2025-07-15 02:17:23,361 - scraper - INFO - 이덴트 상품 85: Safe Basics Aseptic LX Latex Gloves[Medicom] - 17,000원
+2025-07-15 02:17:23,363 - scraper - INFO - 이덴트 상품 86: Safe Basics Aseptic LX Latex Gloves[Medicom] - 17,000원
+2025-07-15 02:17:23,365 - scraper - INFO - 이덴트 상품 87: [가격파괴] ProGlove Plus+ (소독 라텍스 진료용)[프로덴티] - 20,500원
+2025-07-15 02:17:23,366 - scraper - INFO - 이덴트 상품 88: [가격파괴] ProGlove Plus+ (소독 라텍스 진료용)[프로덴티] - 20,500원
+2025-07-15 02:17:23,371 - scraper - INFO - 이덴트 상품 89: [가격파괴] ProGlove Plus+ (소독 라텍스 진료용)[프로덴티] - 20,500원
+2025-07-15 02:17:23,373 - scraper - INFO - 이덴트 상품 90: [알러지 감소기술] Transcend Nitrile Gloves[Cranberry] - 8,500원
+2025-07-15 02:17:23,374 - scraper - INFO - 이덴트 상품 91: [알러지 감소기술] Transcend Nitrile Gloves[Cranberry] - 8,500원
+2025-07-15 02:17:23,376 - scraper - INFO - 이덴트 상품 92: [알러지 감소기술] Transcend Nitrile Gloves[Cranberry] - 8,500원
+2025-07-15 02:17:23,378 - scraper - INFO - 이덴트 상품 93: [알러지 감소기술] Transcend Nitrile Gloves[Cranberry] - 8,500원
+2025-07-15 02:17:23,379 - scraper - INFO - 이덴트 상품 94: [섬세한 감촉] INSPIRE Nitrile Gloves[Cranberry] - 8,000원
+2025-07-15 02:17:23,381 - scraper - INFO - 이덴트 상품 95: [섬세한 감촉] INSPIRE Nitrile Gloves[Cranberry] - 8,000원
+2025-07-15 02:17:23,383 - scraper - INFO - 이덴트 상품 96: [섬세한 감촉] INSPIRE Nitrile Gloves[Cranberry] - 8,000원
+2025-07-15 02:17:23,387 - scraper - INFO - 이덴트 상품 97: [섬세한 감촉] INSPIRE Nitrile Gloves[Cranberry] - 8,000원
+2025-07-15 02:17:23,389 - scraper - INFO - 이덴트 상품 98: Supercare ExtraLite Nitrile Gloves (White)[Exp.2026-05][Super care] - 14,000원
+2025-07-15 02:17:23,390 - scraper - INFO - 이덴트 상품 99: Supercare ExtraLite Nitrile Gloves (White)[Super care] - 14,000원
+2025-07-15 02:17:23,392 - scraper - INFO - 이덴트 상품 100: Supercare ExtraLite Nitrile Gloves (White)[Super care] - 14,000원
+2025-07-15 02:17:23,394 - scraper - INFO - 이덴트 상품 101: Supercare ExtraLite Nitrile Gloves (White)[Super care] - 14,000원
+2025-07-15 02:17:23,396 - scraper - INFO - 이덴트 상품 102: SafeTouch Advanced Platinum Nitrile Gloves (무분말)[Medicom] - 6,580원
+2025-07-15 02:17:23,397 - scraper - INFO - 이덴트 상품 103: SafeTouch Advanced Platinum Nitrile Gloves (무분말)[Medicom] - 6,580원
+2025-07-15 02:17:23,399 - scraper - INFO - 이덴트 상품 104: SafeTouch Advanced Platinum Nitrile Gloves (무분말)[Medicom] - 6,580원
+2025-07-15 02:17:23,401 - scraper - INFO - 이덴트 상품 105: SafeTouch Advanced Platinum Nitrile Gloves (무분말)[Medicom] - 6,580원
+2025-07-15 02:17:23,405 - scraper - INFO - 이덴트 상품 106: SafeTouch Advansed Guard Nitrile Gloves (무분말)[Medicom] - 19,900원
+2025-07-15 02:17:23,407 - scraper - INFO - 이덴트 상품 107: SafeTouch Advansed Slim Nitrile Gloves (무분말)[Medicom] - 6,580원
+2025-07-15 02:17:23,409 - scraper - INFO - 이덴트 상품 108: SafeTouch Advansed Slim Nitrile Gloves (무분말)[Medicom] - 6,580원
+2025-07-15 02:17:23,410 - scraper - INFO - 이덴트 상품 109: SafeTouch Advansed Slim Nitrile Gloves (무분말)[Medicom] - 6,580원
+2025-07-15 02:17:23,412 - scraper - INFO - 이덴트 상품 110: SafeTouch Advansed Slim Nitrile Gloves (무분말)[Medicom] - 6,580원
+2025-07-15 02:17:23,414 - scraper - INFO - 이덴트 상품 111: [교환/반품불가]Halyard Sterling Nitrile Glove[유한킴벌리] - 32,000원
+2025-07-15 02:17:23,416 - scraper - INFO - 이덴트 상품 112: [교환/반품불가]Halyard Sterling Nitrile Glove[유한킴벌리] - 32,000원
+2025-07-15 02:17:23,418 - scraper - INFO - 이덴트 상품 113: [교환/반품불가]Halyard Sterling Nitrile Glove[유한킴벌리] - 32,000원
+2025-07-15 02:17:23,420 - scraper - INFO - 이덴트 상품 114: [교환/반품불가]Halyard Sterling Nitrile Glove[유한킴벌리] - 32,000원
+2025-07-15 02:17:23,422 - scraper - INFO - 이덴트 상품 115: [교환/반품불가]Halyard Lavender Nitrile Glove[유한킴벌리] - 230,000원
+2025-07-15 02:17:23,424 - scraper - INFO - 이덴트 상품 116: [교환/반품불가]Halyard Lavender Nitrile Glove[유한킴벌리] - 23,000원
+2025-07-15 02:17:23,426 - scraper - INFO - 이덴트 상품 117: [교환/반품불가]Halyard Lavender Nitrile Glove[유한킴벌리] - 23,000원
+2025-07-15 02:17:23,428 - scraper - INFO - 이덴트 상품 118: [교환/반품불가]Halyard Lavender Nitrile Glove[유한킴벌리] - 23,000원
+2025-07-15 02:17:23,430 - scraper - INFO - 이덴트 상품 119: Safari Nitrile Glove (Ivory color)[Mexpo International] - 10,000원
+2025-07-15 02:17:23,431 - scraper - INFO - 이덴트 상품 120: Safari Nitrile Glove (Ivory color)[Mexpo International] - 10,000원
+2025-07-15 02:17:23,433 - scraper - INFO - 이덴트 상품 121: Safari Nitrile Glove (Ivory color)[Mexpo International] - 10,000원
+2025-07-15 02:17:23,435 - scraper - INFO - 이덴트 상품 122: Safari Nitrile Glove (Ivory color)[Mexpo International] - 10,000원
+2025-07-15 02:17:23,438 - scraper - INFO - 이덴트 상품 123: hiQ Sugical Gloves[Hartalega] - 49,000원
+2025-07-15 02:17:23,440 - scraper - INFO - 이덴트 상품 124: hiQ Sugical Gloves[Hartalega] - 49,000원
+2025-07-15 02:17:23,441 - scraper - INFO - 이덴트 상품 125: hiQ Sugical Gloves[Hartalega] - 49,000원
+2025-07-15 02:17:23,444 - scraper - INFO - 이덴트 상품 126: hiQ Sugical Gloves[Hartalega] - 49,000원
+2025-07-15 02:17:23,445 - scraper - INFO - 이덴트 상품 127: hiQ Sugical Gloves[Hartalega] - 49,000원
+2025-07-15 02:17:23,447 - scraper - INFO - 이덴트 상품 128: hiQ Sugical Gloves[Hartalega] - 49,000원
+2025-07-15 02:17:23,450 - scraper - INFO - 이덴트 상품 129: hiQ Sugical Gloves[Hartalega] - 49,000원
+2025-07-15 02:17:23,452 - scraper - INFO - 이덴트 상품 130: Maxitex Surgical Gloves (무분말)[Maxitex] - 43,000원
+2025-07-15 02:17:23,455 - scraper - INFO - 이덴트 상품 131: Maxitex Surgical Gloves (무분말)[Maxitex] - 43,000원
+2025-07-15 02:17:23,457 - scraper - INFO - 이덴트 상품 132: Maxitex Surgical Gloves (무분말)[Maxitex] - 43,000원
+2025-07-15 02:17:23,460 - scraper - INFO - 이덴트 상품 133: Maxitex Surgical Gloves (무분말)[Maxitex] - 43,000원
+2025-07-15 02:17:23,463 - scraper - INFO - 이덴트 상품 134: Maxitex Surgical Gloves (무분말)[Maxitex] - 43,000원
+2025-07-15 02:17:23,468 - scraper - INFO - 이덴트 상품 135: Protexis Essential Surgical Glove[케이엠헬스케어] - 48,000원
+2025-07-15 02:17:23,473 - scraper - INFO - 이덴트 상품 136: Protexis Essential Surgical Glove[케이엠헬스케어] - 48,000원
+2025-07-15 02:17:23,476 - scraper - INFO - 이덴트 상품 137: Protexis Essential Surgical Glove[케이엠헬스케어] - 48,000원
+2025-07-15 02:17:23,479 - scraper - INFO - 이덴트 상품 138: Protexis Essential Surgical Glove[케이엠헬스케어] - 48,000원
+2025-07-15 02:17:23,481 - scraper - INFO - 이덴트 상품 139: Carelive Latex Surgical Glove (무분말)[케어라이브] - 31,000원
+2025-07-15 02:17:23,483 - scraper - INFO - 이덴트 상품 140: Carelive Latex Surgical Glove (무분말)[케어라이브] - 31,000원
+2025-07-15 02:17:23,487 - scraper - INFO - 이덴트 상품 141: Carelive Latex Surgical Glove (무분말)[케어라이브] - 31,000원
+2025-07-15 02:17:23,489 - scraper - INFO - 이덴트 상품 142: Carelive Latex Surgical Glove (무분말)[케어라이브] - 31,000원
+2025-07-15 02:17:23,491 - scraper - INFO - 이덴트 상품 143: Carelive Latex Surgical Glove (무분말)[케어라이브] - 31,000원
+2025-07-15 02:17:23,492 - scraper - INFO - 이덴트 상품 144: SafeTouch Platinum Surgical Gloves[Medicom] - 38,000원
+2025-07-15 02:17:23,494 - scraper - INFO - 이덴트 상품 145: SafeTouch Platinum Surgical Gloves[Medicom] - 38,000원
+2025-07-15 02:17:23,496 - scraper - INFO - 이덴트 상품 146: SafeTouch Platinum Surgical Gloves[Medicom] - 38,000원
+2025-07-15 02:17:23,497 - scraper - INFO - 이덴트 상품 147: SafeTouch Platinum Surgical Gloves[Medicom] - 38,000원
+2025-07-15 02:17:23,499 - scraper - INFO - 이덴트 상품 148: SafeTouch Platinum Surgical Gloves[Medicom] - 38,000원
+2025-07-15 02:17:23,501 - scraper - INFO - 이덴트 상품 149: Pro Surgical PF Gloves (무분말)[프로덴티] - 36,000원
+2025-07-15 02:17:23,503 - scraper - INFO - 이덴트 상품 150: Pro Surgical PF Gloves (무분말)[프로덴티] - 36,000원
+2025-07-15 02:17:23,505 - scraper - INFO - 이덴트 상품 151: Pro Surgical PF Gloves (무분말)[프로덴티] - 36,000원
+2025-07-15 02:17:23,507 - scraper - INFO - 이덴트 상품 152: Pro Surgical PF Gloves (무분말)[프로덴티] - 36,000원
+2025-07-15 02:17:23,509 - scraper - INFO - 이덴트 상품 153: Pro Surgical PF Gloves (무분말)[프로덴티] - 36,000원
+2025-07-15 02:17:23,510 - scraper - INFO - 이덴트 상품 154: Pro Surgical PF Gloves (무분말)[프로덴티] - 36,000원
+2025-07-15 02:17:23,512 - scraper - INFO - 이덴트 상품 155: [교환/반품불가]유한킴벌리 라텍스 수술용 글러브 (무분말)[유한킴벌리] - 42,000원
+2025-07-15 02:17:23,513 - scraper - INFO - 이덴트 상품 156: [교환/반품불가]유한킴벌리 라텍스 수술용 글러브 (무분말)[유한킴벌리] - 42,000원
+2025-07-15 02:17:23,515 - scraper - INFO - 이덴트 상품 157: [교환/반품불가]유한킴벌리 라텍스 수술용 글러브 (무분말)[유한킴벌리] - 42,000원
+2025-07-15 02:17:23,517 - scraper - INFO - 이덴트 상품 158: [교환/반품불가]유한킴벌리 라텍스 수술용 글러브 (무분말)[유한킴벌리] - 42,000원
+2025-07-15 02:17:23,519 - scraper - INFO - 이덴트 상품 159: Dream Top Surgical Gloves (무분말)[Top Glove] - 31,000원
+2025-07-15 02:17:23,521 - scraper - INFO - 이덴트 상품 160: Dream Top Surgical Gloves (무분말)[Top Glove] - 31,000원
+2025-07-15 02:17:23,524 - scraper - INFO - 이덴트 상품 161: Dream Top Surgical Gloves (무분말)[Top Glove] - 31,000원
+2025-07-15 02:17:23,525 - scraper - INFO - 이덴트 상품 162: Dream Top Surgical Gloves (무분말)[Top Glove] - 31,000원
+2025-07-15 02:17:23,527 - scraper - INFO - 이덴트 상품 163: Dream Top Surgical Gloves (무분말)[Top Glove] - 31,000원
+2025-07-15 02:17:23,553 - scraper - INFO - 이덴트 상품 164: Top Surgical Gloves (무분말)[Top Glove] - 29,000원
+2025-07-15 02:17:23,620 - scraper - INFO - 이덴트 상품 165: Top Surgical Gloves (무분말)[Top Glove] - 29,000원
+2025-07-15 02:17:23,628 - scraper - INFO - 이덴트 상품 166: Top Surgical Gloves (무분말)[Top Glove] - 29,000원
+2025-07-15 02:17:23,630 - scraper - INFO - 이덴트 상품 167: Top Surgical Gloves (무분말)[Top Glove] - 29,000원
+2025-07-15 02:17:23,633 - scraper - INFO - 이덴트 상품 168: Top Surgical Gloves (무분말)[Top Glove] - 29,000원
+2025-07-15 02:17:23,635 - scraper - INFO - 이덴트 상품 169: BLOSSOM latex surgical gloves (무분말)[Mexpo International] - 32,000원
+2025-07-15 02:17:23,637 - scraper - INFO - 이덴트 상품 170: BLOSSOM latex surgical gloves (무분말)[Mexpo International] - 32,000원
+2025-07-15 02:17:23,639 - scraper - INFO - 이덴트 상품 171: BLOSSOM latex surgical gloves (무분말)[Mexpo International] - 32,000원
+2025-07-15 02:17:23,641 - scraper - INFO - 이덴트 상품 172: BLOSSOM latex surgical gloves (무분말)[Mexpo International] - 32,000원
+2025-07-15 02:17:23,642 - scraper - INFO - 이덴트 상품 173: Gammex Surgical Glove PF[Ansell] - 73,000원
+2025-07-15 02:17:23,660 - scraper - INFO - 이덴트 상품 174: Gammex Surgical Glove PF[Ansell] - 73,000원
+2025-07-15 02:17:23,662 - scraper - INFO - 이덴트 상품 175: Gammex Surgical Glove PF[Ansell] - 73,000원
+2025-07-15 02:17:23,664 - scraper - INFO - 이덴트 상품 176: Gammex Surgical Glove PF[Ansell] - 73,000원
+2025-07-15 02:17:23,665 - scraper - INFO - 이덴트 상품 177: Gammex Surgical Glove PF[Ansell] - 73,000원
+2025-07-15 02:17:23,667 - scraper - INFO - 이덴트 상품 178: [무분말] #6 - 84,000원
+2025-07-15 02:17:23,669 - scraper - INFO - 이덴트 상품 179: [무분말] #6 1/2 - 84,000원
+2025-07-15 02:17:23,671 - scraper - INFO - 이덴트 상품 180: [무분말] #7 - 84,000원
+2025-07-15 02:17:23,672 - scraper - INFO - 이덴트 상품 181: [무분말] #7 1/2 - 84,000원
+2025-07-15 02:17:23,674 - scraper - INFO - 이덴트 상품 182: [무분말] #8 - 84,000원
+2025-07-15 02:17:23,676 - scraper - INFO - 이덴트 상품 183: Biogel 무분말 수술장갑[Molnlycke] - 75,000원
+2025-07-15 02:17:23,677 - scraper - INFO - 이덴트 상품 184: Biogel 무분말 수술장갑[Molnlycke] - 75,000원
+2025-07-15 02:17:23,679 - scraper - INFO - 이덴트 상품 185: Biogel 무분말 수술장갑[Molnlycke] - 75,000원
+2025-07-15 02:17:23,681 - scraper - INFO - 이덴트 상품 186: Biogel 무분말 수술장갑[Molnlycke] - 75,000원
+2025-07-15 02:17:23,683 - scraper - INFO - 이덴트 상품 187: [한진양행] Poly-Glove[한진양행] - 2,100원
+2025-07-15 02:17:23,684 - scraper - INFO - 이덴트 상품 188: [고려양행] Poly Glove 10통[고려양행] - 19,000원
+2025-07-15 02:17:23,687 - scraper - INFO - 이덴트 상품 189: [고려양행] Poly Glove 10통[고려양행] - 19,000원
+2025-07-15 02:17:23,689 - scraper - INFO - 이덴트 상품 190: [고려양행] Poly Glove 10통[고려양행] - 21,000원
+2025-07-15 02:17:23,690 - scraper - INFO - 이덴트 상품 191: Latex Finger Cots (지골무)[수입] - 13,000원
+2025-07-15 02:17:23,692 - scraper - INFO - 이덴트 상품 192: Latex Finger Cots (지골무)[수입] - 13,000원
+2025-07-15 02:17:23,694 - scraper - INFO - 이덴트 상품 193: Latex Finger Cots (지골무)[수입] - 12,000원
+2025-07-15 02:17:23,695 - scraper - INFO - 이덴트 상품 194: [멸균] Poly-Glove (2매씩 개별 멸균포장)[고려양행] - 8,200원
+2025-07-15 02:17:23,697 - scraper - INFO - 이덴트 상품 195: [교환/반품불가]소독장갑포[국산] - 10,000원
+2025-07-15 02:17:23,699 - scraper - INFO - 이덴트 상품 196: [교환/반품불가]X-ray Protection XP gloves  (납장갑)[Agsa Gomma] - 150,000원
+2025-07-15 02:17:23,701 - scraper - INFO - 이덴트 상품 197: [교환/반품불가]X-ray Protection XP gloves  (납장갑)[Agsa Gomma] - 150,000원
+2025-07-15 02:17:23,703 - scraper - INFO - 이덴트 상품 198: [교환/반품불가]X-ray Protection XP gloves  (납장갑)[Agsa Gomma] - 150,000원
+2025-07-15 02:17:23,705 - scraper - INFO - 이덴트 상품 199: [교환/반품불가]X-ray Protection XP gloves  (납장갑)[Agsa Gomma] - 1,023원
+2025-07-15 02:17:23,706 - scraper - INFO - 이덴트 상품 200: [교환/반품불가]PROGUARD RR2 GLOVE (납장갑)[Proguard] - 143,000원
+2025-07-15 02:17:23,707 - scraper - INFO - 이덴트 총 200개 상품 중 200개 파싱 성공
+2025-07-15 02:17:23,707 - scraper - INFO - 이덴트 검색 완료: 200개 결과
+2025-07-15 02:17:23,707 - __main__ - INFO - 이덴트 결과: 200개
+2025-07-15 02:17:23,707 - __main__ - INFO -   1. [기구세척용] Vitals Household Latex Glove[Medicom] - 516원
+2025-07-15 02:17:23,707 - __main__ - INFO -   2. [기구세척용] Vitals Industrial Latex Glove[Medicom] - 1,570원
+2025-07-15 02:17:23,708 - __main__ - INFO -   3. [기구세척용] Vitals Industrial Latex Glove[Medicom] - 1,570원
+2025-07-15 02:17:23,708 - __main__ - INFO - 📋 메디컴몰 검색 테스트
+2025-07-15 02:17:23,708 - scraper - INFO - 메디컴몰 고속 검색 시작: 글러브

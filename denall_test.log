@@ -1,0 +1,303 @@
+2025-07-12 10:05:27,186 - INFO - === 덴올 사이트 접근 테스트 시작 ===
+2025-07-12 10:05:28,388 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:05:28,388 - INFO - 덴올 메인 페이지 접근...
+2025-07-12 10:05:39,471 - ERROR - ❌ 덴올 사이트 접근 테스트 실패: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c4a250]
+	(No symbol) [0x0x7ff712c3e4ff]
+	(No symbol) [0x0x7ff712c3fb66]
+	(No symbol) [0x0x7ff712c3e769]
+	(No symbol) [0x0x7ff712c3e36c]
+	(No symbol) [0x0x7ff712c3e0b8]
+	(No symbol) [0x0x7ff712c3c0b9]
+	(No symbol) [0x0x7ff712c3c68c]
+	(No symbol) [0x0x7ff712c5057a]
+	(No symbol) [0x0x7ff712cd7ade]
+	(No symbol) [0x0x7ff712cba6ba]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:05:39,474 - INFO - === 덴올 사이트 구조 분석 시작 ===
+2025-07-12 10:05:40,664 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:06:07,891 - ERROR - ❌ 덴올 사이트 구조 분석 실패: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c4a250]
+	(No symbol) [0x0x7ff712c3e4ff]
+	(No symbol) [0x0x7ff712c3fb66]
+	(No symbol) [0x0x7ff712c3e769]
+	(No symbol) [0x0x7ff712c3e36c]
+	(No symbol) [0x0x7ff712c3e0b8]
+	(No symbol) [0x0x7ff712c3c0b9]
+	(No symbol) [0x0x7ff712c3c68c]
+	(No symbol) [0x0x7ff712c5057a]
+	(No symbol) [0x0x7ff712cd7ade]
+	(No symbol) [0x0x7ff712cba6ba]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:06:07,893 - INFO - === 덴올 검색 테스트 시작 ===
+2025-07-12 10:06:09,122 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:06:38,376 - ERROR - ❌ 덴올 검색 테스트 실패: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c4a250]
+	(No symbol) [0x0x7ff712c3e4ff]
+	(No symbol) [0x0x7ff712c3fb66]
+	(No symbol) [0x0x7ff712c3e769]
+	(No symbol) [0x0x7ff712c3e36c]
+	(No symbol) [0x0x7ff712c3e0b8]
+	(No symbol) [0x0x7ff712c3c0b9]
+	(No symbol) [0x0x7ff712c3c68c]
+	(No symbol) [0x0x7ff712c5057a]
+	(No symbol) [0x0x7ff712cd7ade]
+	(No symbol) [0x0x7ff712cba6ba]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:08:00,937 - INFO - === 덴올 사이트 접근 테스트 시작 ===
+2025-07-12 10:08:02,193 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:08:02,194 - INFO - 덴올 메인 페이지 접근...
+2025-07-12 10:08:27,393 - ERROR - ❌ 덴올 사이트 접근 테스트 실패: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c4a250]
+	(No symbol) [0x0x7ff712c3e4ff]
+	(No symbol) [0x0x7ff712c3fb66]
+	(No symbol) [0x0x7ff712c3e769]
+	(No symbol) [0x0x7ff712c3e36c]
+	(No symbol) [0x0x7ff712c3e0b8]
+	(No symbol) [0x0x7ff712c3c0b9]
+	(No symbol) [0x0x7ff712c3c68c]
+	(No symbol) [0x0x7ff712c5057a]
+	(No symbol) [0x0x7ff712cd7ade]
+	(No symbol) [0x0x7ff712cba6ba]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:08:27,395 - INFO - === 덴올 사이트 구조 분석 시작 ===
+2025-07-12 10:08:28,667 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:08:55,831 - ERROR - ❌ 덴올 사이트 구조 분석 실패: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c4a250]
+	(No symbol) [0x0x7ff712c3e4ff]
+	(No symbol) [0x0x7ff712c3fb66]
+	(No symbol) [0x0x7ff712c3e769]
+	(No symbol) [0x0x7ff712c3e36c]
+	(No symbol) [0x0x7ff712c3e0b8]
+	(No symbol) [0x0x7ff712c3c0b9]
+	(No symbol) [0x0x7ff712c3c68c]
+	(No symbol) [0x0x7ff712c5057a]
+	(No symbol) [0x0x7ff712cd7ade]
+	(No symbol) [0x0x7ff712cba6ba]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:08:55,834 - INFO - === 덴올 검색 테스트 시작 ===
+2025-07-12 10:08:57,200 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:09:10,803 - ERROR - ❌ 덴올 검색 테스트 실패: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c4a250]
+	(No symbol) [0x0x7ff712c3e4ff]
+	(No symbol) [0x0x7ff712c3fb66]
+	(No symbol) [0x0x7ff712c3e769]
+	(No symbol) [0x0x7ff712c3e36c]
+	(No symbol) [0x0x7ff712c3e0b8]
+	(No symbol) [0x0x7ff712c3c0b9]
+	(No symbol) [0x0x7ff712c3c68c]
+	(No symbol) [0x0x7ff712c5057a]
+	(No symbol) [0x0x7ff712cd7ade]
+	(No symbol) [0x0x7ff712cba6ba]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:26:19,766 - INFO - === 덴올 사이트 접근 테스트 시작 ===
+2025-07-12 10:26:21,118 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:26:21,118 - INFO - 덴올 메인 페이지 접근...
+2025-07-12 10:26:28,240 - INFO - ✅ 덴올 메인 페이지 접근 성공
+2025-07-12 10:26:28,240 - INFO - 페이지 제목: DENALL | 치과 포털 사이트
+2025-07-12 10:26:28,240 - INFO - 현재 URL: https://mall.denall.com/main/main.do?method=main
+2025-07-12 10:26:28,240 - INFO - 로그인 페이지 접근 시도...
+2025-07-12 10:26:38,380 - INFO - 로그인 버튼 클릭 성공: .login
+2025-07-12 10:26:41,386 - INFO - ✅ 로그인 페이지 접근 성공
+2025-07-12 10:26:41,386 - INFO - 로그인 페이지 제목: DENALL | 치과 포털 사이트
+2025-07-12 10:26:41,387 - INFO - 로그인 페이지 URL: https://mall.denall.com/main/main.do?method=main
+2025-07-12 10:26:43,561 - INFO - === 덴올 사이트 구조 분석 시작 ===
+2025-07-12 10:26:44,872 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:26:52,007 - INFO - 페이지 제목: DENALL | 치과 포털 사이트
+2025-07-12 10:26:52,007 - INFO - 현재 URL: https://mall.denall.com/main/main.do?method=main
+2025-07-12 10:26:52,007 - INFO - 페이지 소스 길이: 264722
+2025-07-12 10:26:52,017 - INFO - 검색 관련 입력 필드 수: 1
+2025-07-12 10:26:52,055 - INFO - 검색 요소 1: placeholder='', name='search_word', id='search_word'
+2025-07-12 10:26:52,065 - INFO - 가격 관련 요소 수: 47
+2025-07-12 10:26:52,090 - ERROR - ❌ 덴올 사이트 구조 분석 실패: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c5381c]
+	(No symbol) [0x0x7ff712c560ac]
+	(No symbol) [0x0x7ff712c5617f]
+	(No symbol) [0x0x7ff712c98d2b]
+	(No symbol) [0x0x7ff712c9946b]
+	(No symbol) [0x0x7ff712cd9a97]
+	(No symbol) [0x0x7ff712cba6ff]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:26:52,092 - INFO - === 덴올 검색 테스트 시작 ===
+2025-07-12 10:26:53,388 - INFO - Edge WebDriver 초기화 성공
+2025-07-12 10:26:58,510 - INFO - 덴올에서 '임플란트' 검색 시도...
+2025-07-12 10:26:58,510 - INFO - 검색 시작: 덴올에서 '임플란트' 검색
+2025-07-12 10:26:58,511 - INFO - 덴올 검색 시작: 임플란트
+2025-07-12 10:26:58,554 - INFO - 검색창 찾음: input[name='search_word']
+2025-07-12 10:26:58,669 - INFO - 검색어 입력 완료
+2025-07-12 10:28:29,046 - INFO - 검색 버튼 찾음: a[onclick*='search']
+2025-07-12 10:28:29,098 - INFO - 검색 버튼 클릭 완료
+2025-07-12 10:28:32,101 - ERROR - 덴올 검색 실패: Alert Text: 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.
+Message: unexpected alert open: {Alert text : 해당 서비스는 로그인 후 이용 가능 합니다.
+로그인 후 이용해 주세요.}
+  (Session info: MicrosoftEdge=138.0.3351.83)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712cd7a0a]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 10:28:32,102 - INFO - 덴올 검색 완료: 0개 결과
+2025-07-12 10:28:32,102 - WARNING - ⚠️ 덴올 검색 결과 없음 (로그인이 필요하거나 검색어가 없을 수 있음)

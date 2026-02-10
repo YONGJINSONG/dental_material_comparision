@@ -1,0 +1,40 @@
+2025-07-12 11:05:10,078 - INFO - 블루팜코리아 로그인 후 검색 기능 테스트 시작
+2025-07-12 11:05:11,337 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 11:05:16,589 - INFO - 수동 로그인을 위해 60초 대기 중...
+2025-07-12 11:05:16,590 - INFO - 브라우저에서 직접 로그인을 완료해주세요.
+2025-07-12 11:06:26,837 - INFO - ✅ 로그인 완료 감지!
+2025-07-12 11:06:26,837 - INFO - 로그인 완료! 검색 기능 분석 시작...
+2025-07-12 11:06:28,838 - INFO - === 로그인 후 검색 기능 찾기 ===
+2025-07-12 11:06:28,848 - INFO - 검색 관련 input 요소 수: 19
+2025-07-12 11:06:29,048 - INFO - 검색 후보 11: type='text', name='login_id', id='login_id', placeholder='아이디'
+2025-07-12 11:06:29,179 - ERROR - 테스트 중 오류 발생: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=138.0.3351.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff712f281f5+23461]
+	(No symbol) [0x0x7ff712e7c2e0]
+	GetHandleVerifier [0x0x7ff7131a0128+2611928]
+	(No symbol) [0x0x7ff712c5381c]
+	(No symbol) [0x0x7ff712c560ac]
+	(No symbol) [0x0x7ff712c5617f]
+	(No symbol) [0x0x7ff712c98d2b]
+	(No symbol) [0x0x7ff712c9946b]
+	(No symbol) [0x0x7ff712cd9a97]
+	(No symbol) [0x0x7ff712cba6ff]
+	(No symbol) [0x0x7ff712c8f58d]
+	(No symbol) [0x0x7ff712cd754f]
+	(No symbol) [0x0x7ff712cba423]
+	(No symbol) [0x0x7ff712c8ea86]
+	(No symbol) [0x0x7ff712c8dd11]
+	(No symbol) [0x0x7ff712c8e8b3]
+	(No symbol) [0x0x7ff712d8dd3d]
+	(No symbol) [0x0x7ff712d9b0c8]
+	GetHandleVerifier [0x0x7ff71300803b+940523]
+	GetHandleVerifier [0x0x7ff713010d91+976705]
+	(No symbol) [0x0x7ff712e89ed1]
+	(No symbol) [0x0x7ff712e828b4]
+	(No symbol) [0x0x7ff712e82a03]
+	(No symbol) [0x0x7ff712e744a6]
+	BaseThreadInitThunk [0x0x7ff8093c7374+20]
+	RtlUserThreadStart [0x0x7ff80b3dcc91+33]
+
+2025-07-12 11:06:29,179 - INFO - 테스트 완료. 브라우저는 수동으로 닫아주세요.

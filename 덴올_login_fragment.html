@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<!-- pop_head -->
+
+<div class="pop_wrap new-window members_login_pop_wrap" id="dialog">
+<div class="btn_close" id="close"><img src="/idp/img/comm/btn-close.png" onclick="javascript:$.postMessageClosePopup();" /></div>
+<!-- pop_cont -->
+    <div class="pop_cont new-login-pop-cont">
+        <div class="members_login_pop_logo">
+            <picture>
+                <source srcset="/idp/images/OSSTEM_LOGO.png" media="(max-device-width: 990px)"/>
+                <img style="height:43px;" src="/idp/images/BI_DENALL@3x.png"/>
+            </picture>
+        </div>
+        <div class="new-login-utext">치과에서 필요한 모든 서비스를 <br>이용 할 수 있는 <span class='point-orange point'>치과 포털 사이트</span> 입니다.</div>
+        <div class="new-login-container">
+            <div class="new-login-box">
+                <div class="pop_tit">로그인</div>
+                <div class="chang_pw">
+                    <div class="login_input">
+                        <input class="new-login" type="text" name="username" id="username" autocomplete="on" placeholder="아이디" />
+                        <input class="new-login" type="password" name="password" id="password" autocomplete="on" placeholder="비밀번호" />
+                        <div class="point" id="error-message" style="display:none;"></div>
+                    </div>
+                    <div class="text-left mgt20 ui_check">
+                        <input type="checkbox" name="remember" id="remember"/>
+                        <label class="rememberme mt-checkbox mt-checkbox-outline" for="remember">
+                            아이디 저장
+                            <span></span>
+                        </label>
+                    </div>
+                    <div class="find-account">
+                        <a onclick="$.findAccount()">아이디/비밀번호 찾기</a>
+                    </div>
+                    <div class="btn_area">
+                        <button type="button" class="btn_mid btn_black btn_login" onClick="$.Login()">로그인</button>
+                        <div class="social-text">소셜 계정으로 간편 로그인</div>
+                        <button class="social_account_btn" onclick="loginWithNaver()">
+                            <img src="/idp/img/social/icn-naver-n.png" style="
+                                height: 58px;">
+                        </button>
+                        <button class="social_account_btn" onclick="loginWithKakao()" style="margin-left:17px;">
+                            <img src="/idp/img/social/icn-kakao-n.png" style="
+                                height: 58px;">
+                        </button>
+                    </div>
+                    <div class="register-area">
+                        <a onclick="$.changeSignup()">회원가입</a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+<!-- pop_wrap -->
+<div class="pop_wrap" id="modal-contents"></div>
+<script type="text/javascript">
+    /*<![CDATA[*/
+    $(document).ready(function () {
+        // $.postMessageResizePopup(736, 640);
+        let popupWidth = 720;
+        let popupHeight = 540;
+        let loginPopupFilePath = null;
+        if (loginPopupFilePath === null) {
+            popupWidth = 384;
+        }
+        $.postMessageResizePopup(popupWidth + 28, popupHeight + 74);
+
+        if (Cookies.get('rememberId')) {
+            var rememberId = Cookies.get('rememberId');
+            $("#username").val(rememberId);
+            $("#remember").prop("checked", true);
+        }
+
+        if(!navigator.cookieEnabled) {
+            $.showErrorMessage("\uC815\uC0C1\uC801\uC778 \uB85C\uADF8\uC778\uC744 \uC704\uD558\uC5EC \uCFE0\uD0A4\uB97C \uD5C8\uC6A9\uD574\uC8FC\uC138\uC694.");
+        }
+    });
+
+    $.Login = function () {
+        // Vaild
+        credential.username = $("#username").val();
+        credential.password = $("#password").val();
+        credential.remember = $("#remember").prop("checked");
+
+        if (credential.username == "") {
+            $("#username").attr('placeholder',"\uC544\uC774\uB514\uB97C \uC785\uB825\uD574\uC8FC\uC138\uC694");
+            $("#username").focus();
+            return false;
+        }
+
+        if (credential.password == "") {
+            $("#password").attr('placeholder',"\uBE44\uBC00\uBC88\uD638\uB97C \uC785\uB825\uD574\uC8FC\uC138\uC694");
+            $("#password").focus();
+            return false;
+        }
+
+        $.LoginIntegrated();
+    }
+
+    // 통합회원 로그인 처리
+    $.LoginIntegrated = function (sequence) {
+        if (sequence == null)
+            sequence = 0;
+        var uri = "\/idp\/api\/auth\/token";
+        uri += "?user-name=" + credential.username + "&sequence=" + sequence;
+        $.ajax({
+            url: uri,
+            type: 'POST',
+            dataType : 'json',
+            async: false,
+            data: $("#password").val(),
+            contentType:'application/json; charset=utf-8',
+            success: function (data) {
+                credential.access_token = data.access_token;
+                // ID Save
+                if (credential.remember) {
+                    Cookies.set('rememberId', credential.username, {expires: 7}); // 7 days
+                }
+                else {
+                    Cookies.remove('rememberId');
+                }
+                // modifyPasswdDate
+                if (modifyPasswdDate > new Date(data.passwordModifiedDate) && data.passwordModifiedDate != null) {
+                    $.postMessageLoginSuccess(false);
+                    $.postMessageResizePopup(800, 900);
+                    credential.password = $("#password").val();
+                    $.getContents('password-expire');
+                } else {
+                    // Staff First access
+                    if (data.authorities.length == 0) {
+                        $.getContents('staff-certification');
+                    } else {
+                        $.postMessageLoginSuccess(true);
+                    }
+                }
+            },
+            error: function (xhr) {
+                var result = JSON.parse(xhr.responseText);
+                if (result!=null && result.error == 'un_integrated') {
+                    $.postMessageResizePopup(800, 900);
+                    $.getContents("notice");
+                } else if (result!=null && result.error == 'unauthorized' && result.error_description == 'Try next staff search sequence.') {
+                    sequence++;
+                    $.LoginIntegrated(sequence);
+                } else if (result!=null && result.error == 'unauthorized' && result.error_description == 'User account is suspended') {
+                    $("#password").val("");
+                    $("#password").focus();
+                    $.showErrorMessage("5\uD68C \uC774\uC0C1\uC758 \uB85C\uADF8\uC778 \uC2E4\uD328\uB85C \uC815\uC9C0\uB41C \uAD00\uB9AC\uC790 \uACC4\uC815\uC785\uB2C8\uB2E4. \uC815\uC9C0 \uD574\uC81C\uB97C \uC704\uD574 \uD1B5\uD569\uD68C\uC6D0 \uC11C\uBE44\uC2A4 \uC6B4\uC601 \uB2F4\uB2F9\uC790\uC5D0\uAC8C \uBB38\uC758\uD574\uC8FC\uC2DC\uAE30 \uBC14\uB78D\uB2C8\uB2E4.");
+                } else {
+                    $("#password").val("");
+                    $("#password").focus();
+                    $.showErrorMessage("\uC544\uC774\uB514 \uB610\uB294 \uBE44\uBC00\uBC88\uD638\uAC00 \uC77C\uCE58\uD558\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.");
+                }
+            }
+        });
+    }
+
+    $("#username, #password").keyup(function (e) {
+        $.hideErrorMessage();
+        if (e.keyCode === 13) {
+            $.Login();
+        }
+    });
+
+    $("#username").keydown(function (e) {
+        if (e.keyCode === 32)
+            e.preventDefault();
+    });
+
+    $.findAccount = function () {
+        $.getContents('find-account');
+    }
+
+    var state = localStorage.getItem("state");
+    if (state === null) {
+        state = Math.random().toString(36).substring(2);
+        localStorage.setItem("state", state);
+    }
+
+    recieveMessageFromSocialLoginPopup = function(message) {
+        if (message.data.event === 'login-success') {
+            parent.postMessage({
+                event: "login-success",
+                access_token: message.data.access_token,
+                close: message.data.close,
+                expired: message.data.expired
+            }, openerDomain);
+        } else if (message.data.event === 'location-href') {
+            parent.postMessage({
+                event: "location-href",
+                url: message.data.url
+            }, openerDomain);
+        }
+    }
+
+    if (!windowPopup) {
+        var eventMethod = window.addEventListener ? "addEventListener" : "attachEvent";
+        var eventer = window[eventMethod];
+        var messageEvent = eventMethod === "attachEvent" ? "onmessage" : "message";
+        eventer(messageEvent, recieveMessageFromSocialLoginPopup, false);
+    }
+
+    $(".not-login").click(function (e) {
+        $.postMessageClosePopup();
+    });
+
+    /* 네이버 로그인 API */
+    function loginWithNaver() {
+        if (!windowPopup) {
+            window.open("https:\/\/nid.naver.com\/oauth2.0\/authorize"
+                    + "?client_id=" + "ao2BYXov8TPhKpgegMjQ"
+                    + "&response_type=code"
+                    + "&redirect_uri=" + location.origin + "\/idp\/login\/social-login\/naver"
+                    + "&state=" + state, "_blank", "width=556, height=830, top=50, left=500");
+        } else {
+            parent.location.href = "https:\/\/nid.naver.com\/oauth2.0\/authorize"
+                    + "?client_id=" + "ao2BYXov8TPhKpgegMjQ"
+                    + "&response_type=code"
+                    + "&redirect_uri=" + location.origin + "\/idp\/login\/social-login\/naver"
+                    + "&state=" + state;
+        }
+    }
+
+    /* 카카오 로그인 API */
+    function loginWithKakao() {
+        if (!windowPopup) {
+            window.open("https:\/\/kauth.kakao.com\/oauth\/authorize"
+                    + "?client_id=" + "ef5ac607b8e486037c8e6812e0597f8f"
+                    + "&response_type=code"
+                    + "&redirect_uri=" + location.origin + "\/idp\/login\/social-login\/kakao"
+                    + "&state=" + state, "_blank", "width=556, height=830, top=50, left=500");
+        } else {
+            parent.location.href = "https:\/\/kauth.kakao.com\/oauth\/authorize"
+                    + "?client_id=" + "ef5ac607b8e486037c8e6812e0597f8f"
+                    + "&response_type=code"
+                    + "&redirect_uri=" + location.origin + "\/idp\/login\/social-login\/kakao"
+                    + "&state=" + state;
+        }
+    }
+    /*]]>*/
+</script>
+</html>

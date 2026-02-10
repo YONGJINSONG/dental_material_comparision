@@ -1,0 +1,2182 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="Content-Script-Type" content="text/javascript">
+    <meta http-equiv="Content-Style-Type" content="text/css">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>DENALL | 치과 포털 사이트</title>
+    <link rel="stylesheet" type="text/css" href="/js/jquery/resources/css/jquery.loader.css">
+    <link rel="stylesheet" type="text/css" href="/css/base.css">
+    <link rel="stylesheet" type="text/css" href="/css/easy.css">
+    <link rel="stylesheet" type="text/css" href="/css/layout.css">
+    <link rel="stylesheet" type="text/css" href="/css/layout-dds.css">
+    <link rel="stylesheet" type="text/css" href="/static/css/font.css">
+    <link rel="stylesheet" type="text/css" href="/static/css/integ-header.css?ver=20240725">
+    <link rel="stylesheet" type="text/css" href="/static/css/integ-footer.css">
+    <link rel="stylesheet" type="text/css" href="/static/css/integ-mypage.css">
+    <link rel="shortcut icon" href="/images/favicon/favicon.ico?version=20240730">
+    <script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-WC1G444662&amp;cx=c&amp;gtm=457e57g1za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211"></script><script type="text/javascript" src="/js/jquery/jquery-1.12.2.min.js"></script>
+    <script type="text/javascript" src="/js/jquery/jquery-ui-1.10.2.custom.min.js"></script>
+    <script type="text/javascript" src="/js/jquery/plugin/jquery.validate.min.js"></script>
+    <script type="text/javascript" src="/js/jquery/plugin/jquery.form.js"></script>
+    <script type="text/javascript" src="/js/jquery/plugin/jquery.loader.js"></script>
+    <script type="text/javascript" src="/js/jquery/plugin/jquery.vticker-min.js"></script>
+    <script type="text/javascript" src="/js/base.js?timestamp=1"></script>
+    <script type="text/javascript" src="/js/time.js"></script>
+    <script src="/static/js/header-menu-custom.js"></script>
+    
+    <script type="text/javascript" src="/js/jquery/jquery.serialize-object.js"></script>
+    
+    <!-- <script src="/static/js/footer-menu-custom.js"></script> -->
+        <script type="text/javascript">
+                    <!--
+        $(document).ready(function () {
+                            var mainSlide = $('.m_evnet').bxSlider({
+                    pagerCustom: '.main-pager',
+                    mode: 'fade',
+                    pause: 10000,
+                    speed: 400,
+                    auto: true
+                    //autoHover:true
+                });
+
+                //버튼 마우스 오버시 배너 바뀌게 변경
+                $('.main-pager li a').hover(function () {
+                    mainSlide.goToSlide($(this).attr('data-slide-index'));
+                    mainSlide.stopAuto();
+                    //console.log($(this).attr('data-slide-index'));
+                }, function () {
+                    mainSlide.startAuto();
+                });
+
+                //메인 제품관련 탭
+                $('.m_tab_con').tabs();
+
+                // B2B, 덴올라이프, 덴올메디컬를 제외하고 실행. (덴올라이프는 카테고리 목록(전체 품목보기)에 탭이 없으므로 의도치 않은 ajax 호출 방지)
+                                    //상단 카테고리 관련 탭
+                    $('.all_cate').tabs();
+                                    });
+
+        // 웹루트
+        var WEB_ROOT = "";
+
+        // 브랜드별 상품보기 열기닫기
+        function fn_show_brand() {
+            //열기닫기
+            jQuery("#div_bland").slideToggle(300);
+            // 이미지변경
+            if (jQuery("#btn_brand").attr("src").indexOf("btn_brand.png") > -1) {
+                jQuery("#btn_brand").attr("src", "/images/btn_brand_close.png");
+            } else {
+                jQuery("#btn_brand").attr("src", "/images/btn_brand.png");
+            }
+        }
+
+        // 전체카테고리 열기닫기
+        function fn_show_category() {
+            // 열기닫기
+            jQuery("#div_category").slideToggle(300);
+            // 이미지변경
+            if (jQuery("#btn_category").attr("src").indexOf("btn_category.jpg") > -1) {
+                jQuery("#btn_category").attr("src", "/images/btn_category_close.jpg");
+            } else {
+                jQuery("#btn_category").attr("src", "/images/btn_category.jpg");
+            }
+        }
+
+        //-->
+    </script>
+    <!--16년리뉴얼작업추가-->
+    <script type="text/javascript" src="/js/jquery/jquery.bxslider.won.js"></script>
+    <script type="text/javascript" src="/js/jquery/jquery-ui.js"></script>
+    <script type="text/javascript" src="/js/jquery/jquery.modal.js"></script>
+    <link rel="stylesheet" type="text/css" href="/css/jquery.modal.css">
+    <script type="text/javascript" src="/js/jquery/common.js"></script>
+    <link rel="stylesheet" type="text/css" href="/css/magnific-popup.css">
+    <script type="text/javascript" src="/js/jquery/jquery.magnific-popup.min.js"></script>
+    <!-- 240403 반응형 non_version
+    <link rel="stylesheet" type="text/css" href="/css/mediaquery_mall.css"/>
+    <script type="text/javascript" src="/js/mediaquery_mall.js"></script> 
+    -->
+            <link rel="stylesheet" type="text/css" href="/css/easy.css">
+        
+    <!-- 240621 반응형 version 추가 -->
+		<script type="text/javascript" src="/js/jquery/jquery.rwdImageMaps.min.js"></script>
+	
+    <!-- Google Analytics 20231011-->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-27218848-1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-27218848-1');
+    </script>   
+    <!-- End Google Analytics -->
+
+</head>
+<body onclick="noneSearch();">
+<!--전체영역-->
+    <div id="wrap"> <!--2016.12.09 wrap_b2b 클래스 추가-->
+    <!--TOP영역-->
+        
+<!-- 240624 반응형 체크 추가 -->
+<script type="text/javascript" src="/js/mobile_check.js"></script>
+<style>
+    .sso-login-wrap {
+        z-index: 9999999;
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+</style>
+<script type="text/javascript">
+    <!--
+    var ta = 0;
+    var hab = 0;
+
+    // 최근 본 상품 페이지 수
+    var recentStartPage = 0;
+    var intervalID = 0;
+
+    $(window).on("beforeunload", function (e) {
+        document.cookie = "MALL_REDIRECT=true; path=/;domain=denall.com; max-age=86400";
+    });
+
+    // 문서로딩후
+    $(document).ready(function () {
+
+        var menuTabOnUriValue = "method=wishList";
+        var subPjtTypeValue = "";
+        if(menuTabOnUriValue.includes('req-login=true')){
+            membersLogin();
+        }
+
+        // 서브메뉴(submenu) 활성화 표시
+        if (subPjtTypeValue == "DEN" || menuTabOnUriValue.indexOf("subPjtType=DEN") > -1) {
+            $("#homeSub").addClass("selected");
+            $("#homeSubM").addClass("active");
+        } else if (subPjtTypeValue == "DSC" || menuTabOnUriValue.indexOf("subPjtType=DSC") > -1) {
+            $("#dscSub").addClass("selected");
+            $("#dscSubM").addClass("active");
+        } else if (subPjtTypeValue == "DDS" || menuTabOnUriValue.indexOf("subPjtType=DDS") > -1) {
+            $("#ddsSub").addClass("selected");
+            $("#ddsSubM").addClass("active");
+        } else if (subPjtTypeValue == "IMP" || menuTabOnUriValue.indexOf("subPjtType=IMP") > -1) {
+            $("#impSub").addClass("selected");
+            $("#impSubM").addClass("active");
+        } else if (subPjtTypeValue == "MTL" || menuTabOnUriValue.indexOf("subPjtType=MTL") > -1) {
+            $("#mtlSub").addClass("selected");
+            $("#mtlSubM").addClass("active");
+        } else if (subPjtTypeValue == "MDC" || menuTabOnUriValue.indexOf("subPjtType=MDC") > -1) {
+            $("#medicalSub").addClass("selected");
+            $("#medicalSubM").addClass("active");
+        } else if(subPjtTypeValue == "LVC" || menuTabOnUriValue.indexOf("subPjtType=LVC") > -1){
+            $("#lvcSub").addClass("selected");
+            $("#lvcSubM").addClass("active");
+        }
+
+
+        $('.gnb li a ').addClass('gnb_a');
+
+
+        // 상품 미존재
+        
+        // 로딩바제거
+        $.ajaxSetup({
+            beforeSend: function () {
+            },
+            complete: function () {
+            }
+        });
+
+        // 인기검색어 슬라이더
+        $(".search_ranking_slider").bxSlider({
+            mode: 'vertical',
+            pause: 5000,
+            speed: 500,
+            auto: true,
+            autoDelay: 0,
+            pager: false,
+            controls: false
+        });
+
+        // 인기검색어 : 전체 목록 보임 또는 숨김.
+        $(".search_ranking_slider, .search_ranking_banners").hover(
+                function () {
+                    $(".search_ranking_banners").show();
+                },
+                function () {
+                    $(".search_ranking_banners").hide();
+                }
+        );
+
+        // b2b 회원일 경우
+        $("#b2bBanner").click(function () {
+                            window.location.href = "/main/main.do?method=main&subPjtType=B2B&b2b_type=Y"
+            
+        });
+
+        // 2018best10Banner
+        $("#2018best10Banner").click(function () {
+            window.location.href = "http://bit.ly/2QSERqJ";
+        });
+
+        // 스크롤이벤트
+        $(window).scroll(function () {
+
+        });
+
+        // 주문서,관심상품,최근본상품 조회
+        $.ajax({
+            url: '/main/main.do?method=getQuickCnt',
+            type: 'POST',
+            dataType: 'json',
+            data: '',
+            success: function (res) {
+                // 결과값처리
+                $(res.quickList).each(function (idx) {
+                    // 주문서
+                    if (idx == 0) {
+                        $(".r_quick_cart").html(this);
+                    }
+                    // 관심상품
+                    else if (idx == 1) {
+                        $("#r_quick_wish").html(this);
+                    }
+                    // 최근본상품
+                    else if (idx == 2) {
+                        var html = "";
+
+                        $(this).each(function (idx) {
+                            html += "<div>";
+                            html += "	<a href='/prd/prd.do?method=prdContent&category_cd=" + this.category_cd + "&product_cd=" + this.product_cd + "'>";
+                            html += "		<img src='/upload/" + this.image_url + "' class='img' title='" + this.product_nm + "'/>";
+                            html += "	</a>";
+                            html += "</div>";
+                        });
+
+                        if (html == "") {
+                            html = "";
+                            html += "최근 본 상품이<br> 없습니다.";
+
+                            $("#lately_product_list").html(html);
+
+                            $(".last_list").css("height", "42px");
+                        } else {
+                            $("#lately_product_list").html(html);
+
+                            $("#lately_product_list").bxSlider({
+                                mode: "vertical",
+                                infiniteLoop: false,
+                                pager: false,
+                                moveSlides: 1,
+                                minSlides: 3,
+                                slideMargin: 5
+                            });
+                            $('.last_list .bx-viewport').css('height', '202px');
+                        }
+                    }
+                });
+            }
+        });
+
+        // 홈페이지 최 상단으로 가기
+        $('#goScrollTop').on('click', function () {
+            window.scrollTo(0, 0);
+        });
+
+        //DDS 바로가기
+        $('#goDdsOrderSheet').on('click', function () {
+            window.location.href = "/ordDds/ord.do?method=ddsEasyOrdSheet"
+        });
+
+        if ($("#top_banner").is(":visible")) {
+            $(".btn_top_open").hide();
+        }
+
+        $('.gnb .on').parent().css('box-shadow', '0px -8px 16px 0px rgba(0, 0, 0, 0.3)');
+
+        
+        
+        // 로그인 여부에 따라 동적으로 그려지는 화면
+        // 우측상단GNB배너가 submenu2 항목을 가리지 않도록 한다.
+                                    var mediaValue = window.matchMedia("(max-width: 1320px)");
+                adjustGnbBannerIndex(mediaValue);
+                            
+        //패키지간편주문 클릭 : 비로그인 시 팝업창,모바일용 추가 
+        $("#linkSub1,#mtlSubM").on('click',function(){
+        	var is_login = "songynjn8";
+        	if( isNull(is_login) != "") {
+        		var chk_id = $(this).attr('id');
+        		if(chk_id != "mtlSubM")	$(this).attr("href",'https://owmall.denall.com');
+        		else $(this).attr("href","https://owmall.denall.com/mb/easyOrderSheet");
+        	}else{
+        		alert('로그인이 필요한 서비스입니다.\n로그인 후 이용해 주세요.');
+        		fnOsmPopUp('login');
+        		return;
+        	}
+        });
+                
+    });
+
+    function fnSSOCheck() {
+        $.ajax({
+            type: "GET",
+            dataType: "jsonp",
+            cache: false,
+            async: false,
+            url: "https://member.denall.com/idp/api/auth/sso-token/DenALL",
+            success: function (data) {
+                var param = {};
+
+                param.accessToken = data.access_token;
+                // 토큰이 있는경우 예) 덴플
+                $.ajax({
+                    type: "POST",
+                    cache: false,
+                    async: false,
+                    url: '/osm/osm.do?method=getTokenData',
+                    data: param,
+                    beforeSend: function (xhr) {
+                        xhr.setRequestHeader("Authorization","Bearer " + param.accessToken);
+                    },
+                    success: function (data) {
+                        var obj = {};
+
+                        obj.user_id = data.user_id;
+                        obj.userAuthorities = data.userAuthorities;
+                        obj.authenticated = data.authenticated;
+                        obj.rollIsNot = data.rollIsNot;
+
+                        //20220617 덴잡 > 덴올몰 로그인후 이동시 스텝데이터는없어서 추가
+                        obj.staffId = data.staffId;
+                        obj.staffName = data.staffName;
+                        obj.accessToken = param.accessToken;
+                        fnCallbackLogin(obj, true);
+                    },
+                    error: function (request, x, e) {
+                    }
+                });
+            },
+            error: function (request, x, e) {
+                $('#emptyModal').modal('hide');
+            }
+        });
+
+    }
+
+    // 상단이벤트열기닫기
+    function closeEvent() {
+        if ($("#top_banner").is(":visible")) {
+            // 열기,닫기
+            $("#top_banner").slideToggle(300);
+        }
+        $(".btn_top_open").show();
+    }
+
+    function openEvent() {
+        if (!$("#top_banner").is(":visible")) {
+            // 열기,닫기
+            $("#top_banner").slideToggle(300);
+        }
+        $(".btn_top_open").hide();
+    }
+
+    // 로그아웃
+    function logout() {
+        if (confirm("로그아웃을 하시겠습니까?")) {
+            //fnBasicLogout();
+            fnSSOLogout();
+        }
+    }
+
+    // 덴올 채널 로그아웃
+    function fnBasicLogout() {
+        $.ajax({
+            url: '/main/main.do?method=logout',
+            cache: false,
+            success: function (result) {
+                if (result.ErrorCode < 0) {
+                    alert("로그아웃 처리중 에러가 발생하였습니다");
+                } else {
+                    // 사원으로 로그인했을경우 사원로그아웃도 해줍니다.
+                                            window.location.href = "/";
+                                    }
+            }
+        });
+    }
+
+    // SSO 타 채널 로그아웃
+    function fnSSOLogout() {
+        $.ajax({
+            type: "GET",
+            dataType: "jsonp",
+            cache: false,
+            async: false,
+            url: "https://member.denall.com/idp/api/auth/sso-logout",
+            success: function (data) {
+                setTimeout("fnBasicLogout()", 1000);
+
+                for (var i = 0; i < data.length; i++) {
+                    if (data[i].indexOf("mall") > 0) {
+                        continue;
+                    } else {
+                        $("#logout" + i).attr("src", data[i]);
+                    }
+
+                }
+            },
+            error: function (request, x, e) {
+                location.href = "/logout";
+                fnBasicLogout();
+            }
+        });
+    }
+
+    //즐겨찾기
+    function fn_bookmark() {
+        window.external.AddFavorite('https://mall.denall.com', '인터넷치과백화점 덴올')
+    }
+
+    var listlen = 0;
+    var denallMemChk = "";
+
+    function search_top() {
+
+                            if (denallMemChk == "") {
+
+                denallMemChk = "DEN";
+
+                                                                                                denallMemChk = "DDS";
+                                                                        
+                            } else {
+
+                search_top2();
+            }
+            }
+
+    function search_top2() {
+
+        var search_word = $('#search_word').val();
+        var search_word_m = $.trim($('#search_word_m').val());
+
+        if(search_word_m != ""){
+            search_word = search_word_m;
+        }
+
+        if (event.keyCode == 38) ta = ta - 1;
+        else if (event.keyCode == 40) ta = ta + 1;
+        else ta = 0;
+
+        if (ta < 0) ta = 0; // -값안되게
+        if (hab < ta) ta = hab;
+
+        if (search_word != "") {
+
+            if(search_word_m != ""){
+                $('.search-auto-warp').show();
+                $('#search_down').hide();
+            } else {
+                $('#search_down').show();
+                $('.search-auto-warp').hide();
+            }
+            goPage(ta);
+        } else {
+            $('#search_down').hide();
+            $('.search-auto-warp').hide();
+        }
+    }
+
+    function noneSearch() {
+        $('#search_down').hide();
+        $('#search_area_box').hide();
+        $('.search-auto-warp').hide();
+    }
+
+    function goPage(ta) {
+        var search_word = "";
+        search_word = $('#search_word').val();
+        var search_word_m = $.trim($('#search_word_m').val());
+
+        if(search_word_m != ""){
+            search_word = search_word_m;
+        }
+
+        if (search_word != "") {
+            var html = "";
+            // 검색
+            $.ajax({
+                url: "/search/auto.do?method=searchPrd",
+                data: "search_word=" + search_word + "&denallMemChk=" + denallMemChk,
+                type: "POST",
+                dataType: "json",
+                beforeSend: function () {
+                    if (loadingbar) {
+                        loadingbar.remove();
+                    }
+                },
+                success: function (res) {
+                    var oneData = "";
+                    if (res.searchList == "") goSearch(" ");
+
+                    hab = res.searchList.length - 1;
+
+                    $(res.searchList).each(function (index) {
+                        if (index == ta) {
+                            listlen = hab;
+                            goSearch(this.productNm);
+
+                            //덴올라이프
+                            if (this.rootCategoryCd == '2900') {
+                                html += "<li class='top_color'style='width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap' onclick=\"dq_keywordSearch('" + this.productNm + "', '" + this.categoryCd + "','" + this.productCd + "', 'DSC')\" mouseout=\"noneSearch()\" onmouseover=\"goSearch('" + this.productNm + "'); $('.top_color').attr('class','');\" ><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=DSC \">" + this.productNm + "</a></li>";
+
+                                //B2B
+                            } else if (this.rootCategoryCd == '2901') {
+
+                                //DDS
+                            } else if (this.rootCategoryCd == '2899') {
+                                html += "<li class='top_color'style='width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap' onclick=\"dq_keywordSearch('" + this.productNm + "', '" + this.categoryCd + "','" + this.productCd + "', 'DDS')\" mouseout=\"noneSearch()\" onmouseover=\"goSearch('" + this.productNm + "'); $('.top_color').attr('class','');\" ><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=DDS \">" + this.productNm + "</a></li>";
+
+                                //메디컬
+                            } else if (this.rootCategoryCd == '13896') {
+                                html += "<li class='top_color'style='width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap' onclick=\"dq_keywordSearch('" + this.productNm + "', '" + this.categoryCd + "','" + this.productCd + "', 'MDC')\" mouseout=\"noneSearch()\" onmouseover=\"goSearch('" + this.productNm + "'); $('.top_color').attr('class','');\" ><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=MDC \">" + this.productNm + "</a></li>";
+
+                                //덴올
+                            } else {
+                                html += "<li class='top_color'style='width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap' onclick=\"dq_keywordSearch('" + this.productNm + "', '" + this.categoryCd + "','" + this.productCd + "', 'DEN')\" mouseout=\"noneSearch()\" onmouseover=\"goSearch('" + this.productNm + "'); $('.top_color').attr('class','');\" ><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=DEN \">" + this.productNm + "</a></li>";
+                            }
+
+                        } else {
+
+                            //덴올라이프
+                            if (this.rootCategoryCd == '2900') {
+                                html += "<li style='width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap' onclick=\"dq_keywordSearch('" + this.productNm + "', '" + this.categoryCd + "','" + this.productCd + "', 'DSC')\" mouseout=\"noneSearch()\" onmouseover=\"goSearch('" + this.productNm + "'); $('.top_color').attr('class',''); \" ><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=DSC \">" + this.productNm + "</a></li>";
+
+                                //B2B
+                            } else if (this.rootCategoryCd == '2901') {
+
+                                //DDS
+                            } else if (this.rootCategoryCd == '2899') {
+                                html += "<li style='width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap' onclick=\"dq_keywordSearch('" + this.productNm + "', '" + this.categoryCd + "','" + this.productCd + "', 'DDS')\" mouseout=\"noneSearch()\" onmouseover=\"goSearch('" + this.productNm + "'); $('.top_color').attr('class',''); \" ><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=DDS \">" + this.productNm + "</a></li>";
+
+                                //메디컬
+                            } else if (this.rootCategoryCd == '13896') {
+                                html += "<li style='width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap' onclick=\"dq_keywordSearch('" + this.productNm + "', '" + this.categoryCd + "','" + this.productCd + "', 'MDC')\" mouseout=\"noneSearch()\" onmouseover=\"goSearch('" + this.productNm + "'); $('.top_color').attr('class',''); \" ><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=MDC \">" + this.productNm + "</a></li>";
+
+                                //덴올
+                            } else {
+                                html += "<li style='width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap' onclick=\"dq_keywordSearch('" + this.productNm + "', '" + this.categoryCd + "','" + this.productCd + "', 'DEN')\" mouseout=\"noneSearch()\" onmouseover=\"goSearch('" + this.productNm + "'); $('.top_color').attr('class',''); \" ><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=DEN \">" + this.productNm + "</a></li>";
+                            }
+
+                        }
+                    });
+                    if(search_word_m != ""){
+                        $("#auto_m").html(html);
+                    } else {
+                        $("#auto").html(html);
+                    }
+
+                }
+            });
+        }
+    }
+
+    //마우스클릭시검색
+    function dq_keywordSearch(keyword, categoryCd, productCd, subPjtType) {
+        location.href = '/prd/prd.do?method=prdContent&category_cd=' + categoryCd + '&product_cd=' + productCd + '&subPjtType=' + subPjtType;
+    }
+
+    function goSearch(value) {
+
+        var search_word = $('#search_word_m').val();
+
+        var autoSearchTerm = $('#autoSearchTerm').val();
+        if(search_word != ""){
+            $('#autoSearchTermMobile').val(value);
+            autoSearchTerm = $('#autoSearchTerm').val();
+        } else {
+            $('#search_down').show();
+            $('#autoSearchTerm').val(value);
+        }
+
+
+        if (autoSearchTerm != "") {
+            // 검색
+            $.ajax({
+                url: "/search/auto.do?method=searchAutoPrd",
+                data: "autoSearchTerm=" + autoSearchTerm + "&denallMemChk=" + denallMemChk,
+                type: "POST",
+                dataType: "json",
+                beforeSend: function () {
+                    if (loadingbar) {
+                        loadingbar.remove();
+                    }
+                },
+                success: function (res) {
+                    html = "";
+                    $(res.searchAutoList).each(function () {
+
+                        //덴올라이프
+                        if (this.rootCategoryCd == '2900') {
+                            html += "<li><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=DSC \"><img src=\"/upload/" + this.imageUrl + "\" /><br>" + this.productNm + "<br>" + comma(this.salePrice) + "</a></li>";
+
+                        } else if (this.rootCategoryCd == '2901') {
+
+                        } else if (this.rootCategoryCd == '2899') {
+                            html += "<li><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=DDS \"><img src=\"/upload/" + this.imageUrl + "\" /><br>" + this.productNm + "<br>" + comma(this.salePrice) + "</a></li>";
+
+                        } else if (this.rootCategoryCd == '13896') {
+                            html += "<li><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "&subPjtType=MDC \"><img src=\"/upload/" + this.imageUrl + "\" /><br>" + this.productNm + "<br>" + comma(this.salePrice) + "</a></li>";
+
+                        } else {
+                            html += "<li><a href=\"/prd/prd.do?method=prdContent&category_cd=" + this.categoryCd + "&product_cd=" + this.productCd + "\"><img src=\"/upload/" + this.imageUrl + "\" /><div class='s_prd_tit'>" + this.productNm + "</div>" + comma(this.salePrice) + "</a></li>";
+                        }
+
+                    });
+                    if(search_word != ""){
+                        $("#autoPrd_m").html(html);
+                    } else {
+                        $("#autoPrd").html(html);
+                    }
+
+                }
+            });
+        }
+    }
+
+    function search_submit(pc_or_mobile) {
+        if (pc_or_mobile == 'mobile'){
+            if ($.trim($('#search_word_m').val()) == '') {
+                alert('검색어를 입력해주세요.');
+                $('#search_word_m').blur();
+                return false;
+            }
+            $("#denallMemChkMobile").val(denallMemChk);
+            document.prdSearchFrmMobile.submit();
+        } else {
+            if ($.trim($('#search_word').val()) == '') {
+                alert('검색어를 입력해주세요.');
+                return false;
+            }
+            $("#denallMemChk").val(denallMemChk);
+            document.prdSearchFrm.submit();
+        }
+
+
+    }
+
+    function doLoginAlert() {
+        alert('고객정보의 안전한 관리를 위해 로그아웃 되었습니다.\n재로그인 후 이용해 주세요.');
+        fnOsmPopUp("login");
+    }
+
+    function doImpLoginAlert() {
+        $.ajax({
+            url: "/main/main.do?method=checkImpMain",
+            type: "POST",
+            dataType: "json",
+            beforeSend: function () {
+                if (loadingbar) {
+                    loadingbar.remove();
+                }
+            },
+            success: function (res) {
+                if (res.checkImpMain == 'Y') {
+                    window.location.href = "/main/main.do?method=main&subPjtType=IMP";
+                } else if (res.checkImpMain == 'N') {
+                    alert('임플란트 패키지 계약 회원만 이용 가능합니다.');
+                } else {
+                    alert('병원회원만 이용가능합니다.');
+                }
+            }
+        });
+    }
+
+    function loginHtml() {
+        document.location.href = "/main/main.do?method=main";
+    }
+
+    function fnCallbackLogin(obj, showMessage) {
+        var loadingbar;
+
+        jQuery.ajax({
+            url: '/main/main.do?method=loginProcess',
+            data: obj,
+            /*            headers: {
+                            "Authorization" : "Bearer "+obj.accessToken
+                        },*/
+            beforeSend: function (xhr) {
+                xhr.setRequestHeader("Authorization", "Bearer "+obj.accessToken);
+                if (!showMessage) {
+                    loadingbar = new ajaxLoader($(document.body), {classOveride: 'blue-loader', bgColor: '#000000', opacity: '0.3'});
+                }
+            },
+            complete: function () {
+                //로딩이 일찍 해지되서 딜레이 1.5초 셋팅
+                setTimeout(function () {
+                    if (loadingbar) {
+                        loadingbar.remove();
+                    }
+                }, 1000);
+            },
+            success: function (res) {
+                var result = res;
+                var login_type = Number(result.login_type);
+                var userAuth = res.userAuthorities;
+
+                if (login_type < 0) {
+                    if (login_type == -6) {
+                        $('#auth_manage_seq').val(result.auth_manage_seq);
+                        $('#user_id').val(obj.user_id);
+                        $('#passwd').val(obj.passwd);
+                        document.staffLogin.action = "/main/main.do?method=stfFirstLogin";
+                        document.staffLogin.submit();
+                    } else if (login_type == -4) {
+                        if (!showMessage) {
+                            alert("대기회원으로써 관리자가 확인중에 있습니다.\n\n빠른 시간내 확인하겠습니다. 감사합니다.", "에러", "error");
+                        }
+                        //window.location.href = "/mem/mem.do?method=updateUserInfo";
+                    } else if (login_type == -7) {
+
+                        if(userAuth == "ROLE_CUSTOMER_JOB") {
+                            alert('사업자(병원) 회원은 Mall 서비스 이용을 위해서 사업자 정보 등록 후 사용이 가능합니다.');
+                            window.location.href = "/osm/osm.do?method=oid_add_cims_info&cims_cst_gb=etc";
+                        } else {
+                            alert('덴올몰을 이용하기 위해서는 추가정보 입력이 필요합니다.');
+                            window.location.href = "/osm/osm.do?method=oid_gubun_yn";
+                        }
+
+                    }
+
+                    return;
+                } else {
+                    if ("" != "" && "".indexOf("ord.do?method=orderWrite") == -1) {
+                        var post = "";
+                        if (post != "" && post.length > 0) {
+                            document.login_return_frm.submit();
+                        }
+                        else {
+                            window.location.href = "https://mall.denall.com/";
+                        }
+                    }
+                    else {
+                        var redirectURL = window.location.href; //var redirectURL = "";
+                        var login_url = (redirectURL != "" ? redirectURL : "/main/main.do?method=main");
+
+                        // 카테고리 프론트 반영 테이블 저장
+                        $.ajax({
+                            url: "/main/main.do?method=selectFrontTbCodeAutoDeploy",
+                            data: "user_id=" + $("#user_id").val(),
+                            dataType: 'json',
+                            async: false, // 동기 형태로 데이터 추출
+                            success: function (res) {
+                            }
+                        });
+
+                        window.location.href = login_url;
+                    }
+                }
+            }
+            , error: function (XMLHttpRequest, textStatus, errorThrown) {
+                if (loadingbar) {
+                    loadingbar.remove();
+                }
+                $('#loading_b').hide();
+                $('.login_layer').fadeOut();	//'bg' 클래스가 존재하면 레이어가 나타나고 배경은 dimmed 된다.
+            }
+        });
+    }
+
+    function fnCallbackStfLoginAfter(login_url, staffData) {
+        $('#auth_manage_seq').val(staffData.auth_manage_seq);
+        $('#user_id').val(staffData.user_id);
+        $('#passwd').val(staffData.passwd);
+        document.staffLogin.action = "/main/main.do?method=stfFirstLogin";
+        document.staffLogin.submit();
+    }
+
+    function doNotMstAlert() {
+        alert('PKG 권한설정을 하실 수 없습니다.\n고객센터(1544-2275)로 문의 하세요.');
+    }
+
+    function fn_hotkey_top(value) {
+        //인기검색어 검색하기
+        $('#search_word').val(value);
+        $('#searchRootCategory').val("ALL");
+
+                            if (denallMemChk == "") {
+                denallMemChk = "DEN";
+                                                                                                denallMemChk = "DDS";
+                                                                                    }
+        
+        search_submit('pc');
+        //search_top();
+    }
+
+    // TV탭 링크 열기
+    function fn_openDenallPage(type) {
+        if(type == "mall") {
+            //window.open("https://www.denall.com" + "/?mall_redirect=false", "_self");
+            window.open("" + "/", "_self");
+        } else if(type == "edu") {
+            window.open("https://education.denall.com", "_self");
+            //window.open("https://education.denall.com", "_self");
+        } else if(type == "job") {
+            //url check
+            var chk_url = window.location.host;
+            window.open("https://job.denall.com", "_self");
+            /*
+            if(chk_url.startsWith("mall") == true){
+                window.open("https://job.denall.com" + "/members.do?method=ssoLogin&trans_url=%2F", "_self");
+        	}else{
+        		window.open("https://job.denall.com", "_self");
+        	}
+            */
+        } else if(type == "software") {
+            window.open("https://software.denall.com" + "/members.do?method=ssoLogin&trans_url=%2F7522%2Fproduct%2Fproduct.do%3Fcmd%3Dmain", "_self");
+        } else if(type == "denall_tv") {
+            window.open("https://www.denall.com" + "/members/sso-login?trans-url=%2F&mall_redirect=false", "_self");
+        } else if(type == "ems") {
+            window.open("https://eduonline.denall.com" + "/sso-login?returnUrl=", "_self");
+        } else if(type == "interior") {
+            window.open("https://interior.denall.com", "_self");
+        }
+
+    }
+
+    // GNB배너 초기위치 설정 및 리스너 등록
+    function adjustGnbBannerIndex(mediaValue){
+        if (mediaValue.matches) {
+            $(".sub_gnb_button_wrap").css("left","820px");
+        }
+
+        mediaValue.addListener(function(){
+            if (mediaValue.matches) {
+                $(".sub_gnb_button_wrap").css("left","820px");
+            } else {
+                $(".sub_gnb_button_wrap").css("left","");
+            }
+        });
+    }
+
+    //상단메뉴 회원정보 드롭다운 모바일
+    function btntopMenuMobile(){
+        $("#topMenuMobile").css("display", $("#topMenuMobile").css("display") === 'none' ? '' : 'none');
+    }
+
+    function openTopSrch(){
+        $('.header-srch-box.pop-top-srch').show();
+    }
+    function closeTopSrch(){
+        $('.header-srch-box.pop-top-srch').hide();
+    }
+</script>
+
+<div id="denallHeader" role="banner" class="denall-mall-integ-wrap" alt="denall tv menu">
+    <!-- 로그인 iframe 모달 -->
+    <!-- https://www.denall.com -->
+    <div class="sso-login-wrap" id="sso-login-wrap" style="display: none;">
+        <div style="width:100%; max-width:392px; height: 514px;">
+           <div style="overflow: auto; width: 100%; height: 100%; background-color: rgb(255, 255, 255);">
+              <iframe src="/osm/osm.do?method=popup_oid&amp;type=login" style="width: 100%; height: 514px; border: 0px;"></iframe>
+           </div>
+        </div>
+    </div>
+    <!-- //로그인 iframe 모달 -->
+    <!-- 로그인 iframe postMessage -->
+    <script type="text/javascript">
+        function fnCallbackLoginAfter(login_url) {
+            window.location.href = login_url;
+        }
+    </script>
+    <!-- //로그인 iframe postMessage -->
+    <div class="mainHeader">
+        <div class="header-left">
+            <!-- Header - logo area -->
+            <h1 class="denall_logo">
+                <a href="javascript:fn_openDenallPage('denall_tv');">
+                    <img src="https://denall-esg-jenkins.s3.ap-northeast-2.amazonaws.com/bi-denall.png?ver=20240725" alt="logo" onerror="this.src='https://denall-esg-jenkins.s3.ap-northeast-2.amazonaws.com/bi-denall.gif'">
+                </a>
+            </h1>
+            <!-- Header - Main Gnb area -->
+            <div id="denallGnb">
+                <h2 class="screen_out">DenALL 메인 메뉴</h2>
+                <ul class="list_gnb" role="navigation">
+                    <li class="list_gnb_item fst vod_home">
+                        <a class="list_gnb_link" href="javascript:fn_openDenallPage('denall_tv');" title="">
+                            <span class="gnb_maintitle">TV</span>
+                        </a>
+                    </li>
+                    <li class="list_gnb_item mall active">
+                        <a class="list_gnb_link" href="javascript:fn_openDenallPage('mall');" title="">
+                            <!-- (구)덴올로 이동-->
+                            <span class="gnb_maintitle">Mall</span>
+                        </a>
+                    </li>
+                    <li class="list_gnb_item denple">
+                        <a class="list_gnb_link" href="javascript:fn_openDenallPage('edu');" title="">
+                            <!-- (구)덴플로 이동 -->
+                            <span class="gnb_maintitle">Education</span>
+                        </a>
+                    </li>
+                    <li class="list_gnb_item denjob">
+                        <a class="list_gnb_link" href="javascript:fn_openDenallPage('job');" title="">
+                            <!-- (구)덴잡로 이동 -->
+                            <span class="gnb_maintitle">Job</span>
+                        </a>
+                    </li>
+                    <li class="list_gnb_item software">
+                        <a class="list_gnb_link" href="javascript:fn_openDenallPage('software');" title="">
+                            <span class="gnb_maintitle">Software</span>
+                        </a>
+                    </li>
+                    <!-- [온라인디자인팀_21_72] 덴올 GNB 영역 Interior 메뉴 추가 및 임시 사이트 연결 요청 -->
+                    <li class="list_gnb_item">
+                        <a class="list_gnb_link" href="javascript:fn_openDenallPage('interior');" title="">
+                            <span class="gnb_maintitle">Interior</span>
+                        </a>
+                    </li>
+                    <li class="list_gnb_item ems">
+                        <a class="list_gnb_link" href="javascript:fn_openDenallPage('ems');" title="">
+                            <span class="gnb_maintitle">협회-학회 학술행사</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!--Header - 오른쪽 상단 mini Gnb area --> <!-- 반응형 코드들이 혼재되어 있는데 기본 css 에서 차단처리 했음 -->
+        <div class="mini_gnb_list">
+            <div class="mini_gnb_2">
+                <ul class="search_alert">
+                    <li class="search_alert_item">
+                        <!--<form name="prdSearchFrm" id="prdSearchFrm" action="/search/search.do?method=searchResult" method="post" onsubmit="return false;">    -->
+                        <form name="prdSearchFrm" id="prdSearchFrm" action="/search/search.do?method=searchTotResult" method="post" onsubmit="return false;">
+                            <input type="hidden" id="formCk" name="formCk" value="">
+                            <input type="hidden" id="autoSearchTerm" name="autoSearchTerm" value="">
+                            <input type="hidden" id="denallMemChk" name="denallMemChk">
+                            <!-- 20220927 검색결과 페이지에맞춰서 32개로 고정 -->
+                            <input type="hidden" name="list_div" id="list_div" value="32">
+                            <div class="top_search_area">
+                                <div class="search_detail">
+                                    <!-- <button class="search_detail_button" id="header_search_detail_button">Mall 검색</button> -->
+                                    <select class="search_top_select" name="searchRootCategory" id="searchRootCategory">
+                                        <option value="ALL">Mall 전체</option>
+                                        <option value="DEN">덴올/덴올라이프</option>
+                                        <option value="DDS">덴올정기배송</option>
+                                        <option value="IMP">임플란트패키지</option>
+                                        <option value="MAT">재료패키지</option>
+                                    </select>
+                                </div>
+                                                                <input type="text" class="searchinput" id="search_word" name="search_word" value="" onclick="search_top();" onkeyup="if(event.keyCode == 13){search_submit('pc'); return false;}else{ search_top();}">
+                                <a class="btn_top_search" id="header_search_btn" onclick="search_submit('pc');">
+                                    <span class="icon_search"></span>
+                                </a>
+                                                                <!--
+                              <a class="btn_top_search" id="header_search_btn" onclick="gtag('event', 'Button_Click', {'event_category': 'Utility', 'event_label': 'search video', 'value': 11});">
+                                <span class="icon_search"></span>
+                              </a>
+                              -->
+                                                            </div>
+                        </form>
+                        <!-- 검색 pull down -->
+                        <div class="search_down" id="search_down" style="display:none;">
+                            <!-- 검색어관련 list-->
+                            <ul class="sd_list" id="auto" name="auto">
+                            </ul>
+                            <ul class="img_list" id="autoPrd" name="autoPrd">
+                            </ul>
+                            <!--  //검색어관련 list -->
+                        </div>
+                    </li>
+                </ul>
+                <!-- 인기 검색어 -->
+                <div class="search_ranking">
+                    <div class="search_ranking_banners">
+                                                    <div>
+                                <a href="javascript:fn_hotkey_top('글러브');">글러브</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">1</span>
+                                </div>
+                            </div>
+                                                    <div>
+                                <a href="javascript:fn_hotkey_top('칫솔');">칫솔</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">2</span>
+                                </div>
+                            </div>
+                                                    <div>
+                                <a href="javascript:fn_hotkey_top('뷰센');">뷰센</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">3</span>
+                                </div>
+                            </div>
+                                                    <div>
+                                <a href="javascript:fn_hotkey_top('리도카인');">리도카인</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">4</span>
+                                </div>
+                            </div>
+                                                    <div>
+                                <a href="javascript:fn_hotkey_top('치약');">치약</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">5</span>
+                                </div>
+                            </div>
+                                            </div>
+                    <div class="bx-wrapper" style="max-width: 100%; margin: 0px auto;"><div class="bx-viewport" style="width: 100%; overflow: hidden; position: relative; height: 16px;"><div class="search_ranking_slider" style="width: auto; position: relative; transition-duration: 0s; transform: translate3d(0px, -16px, 0px);"><div style="float: none; list-style: none; position: relative; width: 142px;" class="bx-clone">
+                                <a href="javascript:fn_hotkey_top('치약');">치약</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">5</span>
+                                </div>
+                            </div>
+                                                    <div style="float: none; list-style: none; position: relative; width: 142px;">
+                                <a href="javascript:fn_hotkey_top('글러브');">글러브</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">1</span>
+                                </div>
+                            </div>
+                                                    <div style="float: none; list-style: none; position: relative; width: 142px;">
+                                <a href="javascript:fn_hotkey_top('칫솔');">칫솔</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">2</span>
+                                </div>
+                            </div>
+                                                    <div style="float: none; list-style: none; position: relative; width: 142px;">
+                                <a href="javascript:fn_hotkey_top('뷰센');">뷰센</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">3</span>
+                                </div>
+                            </div>
+                                                    <div style="float: none; list-style: none; position: relative; width: 142px;">
+                                <a href="javascript:fn_hotkey_top('리도카인');">리도카인</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">4</span>
+                                </div>
+                            </div>
+                                                    <div style="float: none; list-style: none; position: relative; width: 142px;">
+                                <a href="javascript:fn_hotkey_top('치약');">치약</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">5</span>
+                                </div>
+                            </div>
+                                            <div style="float: none; list-style: none; position: relative; width: 142px;" class="bx-clone">
+                                <a href="javascript:fn_hotkey_top('글러브');">글러브</a>
+                                <div>
+                                    <img src="/images/icn-arrow-up.png?ver=20240725"><span class="strong">1</span>
+                                </div>
+                            </div></div></div></div>
+                </div>
+                <!--// 인기 검색어 -->
+                <!-- 팝업창 영역 -->
+                <div class="popup_area" id="logoutPopup">
+                    <!--팝업창 :  -->
+                    <!-- <div class="each_popup popup_logout_confirm">
+                      <p>알림</p>
+                      <div>
+                        <strong id="confirmText">로그아웃 하시겠습니까?</strong>
+                        <button class="confirm" id="logoutConfirm">확인</button>
+                        <button class="cancel" id="logoutCancel">취소</button>
+                      </div>
+                      <img class="btn_close" id="btnClose" src="../../../static/images/btn-popup-close-n.png" alt="">
+                    </div> -->
+                </div>
+                <!-- 플로팅 메뉴 start -->
+                <div class="side_menu" id="float_menu">
+                    <div class="home_menu">
+                        <a href="/main" class="link_home"></a>
+                    </div>
+                    <div id="move_to_top" class="goto goto_top"></div>
+                    <div id="move_to_bottom" class="goto goto_bottom"></div>
+                </div>
+                <!-- 플로팅 메뉴 end -->
+            </div>
+            <ul class="mini_gnb">
+                                    <li class="login_name">
+                        <a id="userName">
+                                                    송용진
+                                                </a>
+                        <span name="name_toggle" class="logout-toggle-open"> <img class="alert_logout_toggle" src="/static/images/icn-gnb-account-open.png" alt="닫힘 "></span>
+                        <span name="name_toggle" class="logout-toggle-close" style="display: none;"><img class="alert_logout_toggle" src="/static/images/icn-gnb-account-close.png" alt="열림 "></span>
+                        <div class="alert_logout" style="display: none;">
+                            <ul class="alert_logout_inner">
+                                <li id="mallMyPage"><a href="/mpg/mpg.do?method=mypage">마이페이지</a></li>
+                                <li id="membersPage"><a href="javascript:fnOsmPopUp(isMobile?'account-mobile':'account');">계정정보 관리</a></li>
+                                <li id="logout"><a href="javascript:logout();">로그아웃</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                                <li class="service_center"><a href="/cst/cst.do?method=customer">고객센터</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="subHeader">
+        <div class="subHeader_program">
+            <a id="homeSub" class="subHeader_program_item" href="/main/main.do?method=main">홈</a>
+            <a id="dscSub" class="subHeader_program_item" href="/main/main.do?method=main&amp;subPjtType=DSC">덴올라이프</a>
+                                                <a id="ddsSub" class="subHeader_program_item" href="/main/main.do?method=main&amp;subPjtType=DDS">덴올정기배송(DDS)</a>
+                                <!-- api test을 위해 주석
+                <a id="impSub" class="subHeader_program_item" href="/main/main.do?method=main&subPjtType=IMP">임플란트 패키지</a> 
+                -->
+                <a id="linkSub1" class="subHeader_program_item" href="#">패키지간편주문</a>
+                <!--  <a id="mtlSub" class="subHeader_program_item" href="/main/main.do?method=main&subPjtType=MTL">재료 패키지</a>-->
+                        <a id="medicalSub" class="subHeader_program_item" href="/main/main.do?method=main&amp;subPjtType=MDC">덴올메디컬</a>
+                            <a id="lvcSub" class="subHeader_program_item" href="/main/main.do?method=main&amp;subPjtType=LVC">라이브쇼</a>
+            				<a id="linkSub2" class="subHeader_program_item" href="https://owmall.denall.com/equipmentMain">체어·영상장비</a>
+        </div>
+        <!-- <div style="clear: both;"></div> -->
+        <div class="sub_gnb_button_wrap">
+            <!--상단이벤트 시작-->
+
+                            <div class="top_event_expandable">
+                    <!-- 전체 목록 영역 시작 -->
+                    <div class="top_event_banners">
+                                                                                    <div>
+                                    <a href="https://mall.denall.com/event/event.do?method=eventDetail&amp;event_cd=1541&amp;subPjtType=DEN">
+                                        <img src="/upload/202506/1751271078170_68449365.png">
+                                    </a>
+                                </div>
+                                                                                                                <div>
+                                    <a href="https://mall.denall.com/prd/prd.do?method=prdContent&amp;category_cd=11131&amp;product_cd=24079842&amp;subPjtType=DEN">
+                                        <img src="/upload/202506/1751268494127_14147132.png">
+                                    </a>
+                                </div>
+                                                                                                                <div>
+                                    <a href="https://mall.denall.com/prd/prd.do?method=prdList&amp;category_cd=18555&amp;subPjtType=DEN">
+                                        <img src="/upload/202506/1751271468114_92657629.png">
+                                    </a>
+                                </div>
+                                                                                                                <div>
+                                    <a href="https://mall.denall.com/prd/prd.do?method=prdContent&amp;category_cd=10888&amp;product_cd=25084657&amp;subPjtType=DEN">
+                                        <img src="/upload/202506/1751271561375_98991469.png">
+                                    </a>
+                                </div>
+                                                                                                                <div>
+                                    <a href="https://mall.denall.com//event/event.do?method=eventDetail&amp;subPjtType=DEN&amp;event_cd=1538">
+                                        <img src="/upload/202506/1751271379229_48616620.png">
+                                    </a>
+                                </div>
+                                                                                                                <div>
+                                    <a href="https://mall.denall.com//event/event.do?method=eventDetail&amp;subPjtType=DEN&amp;event_cd=1222">
+                                        <img src="/upload/202506/1751274303270_97981365.png">
+                                    </a>
+                                </div>
+                                                                                                                <div>
+                                    <a href="https://mall.denall.com/prd/prd.do?method=prdContent&amp;category_cd=14855&amp;product_cd=25085137&amp;subPjtType=MDC">
+                                        <img src="/upload/202506/1751274348146_44321458.png">
+                                    </a>
+                                </div>
+                                                                        </div>
+                    <!-- 전체 목록 영역 끝 -->
+                    <!-- 롤링 슬라이드 영역 시작 -->
+                    <div class="bx-wrapper" style="max-width: 100%; margin: 0px auto;"><div class="bx-viewport" style="width: 100%; overflow: hidden; position: relative; height: 42px;"><div class="top_event_slider" style="width: auto; position: relative; transition-duration: 0s; transform: translate3d(0px, -42px, 0px);"><div style="float: none; list-style: none; position: relative; width: 333px;" class="bx-clone">
+                                    <a href="https://mall.denall.com/prd/prd.do?method=prdContent&amp;category_cd=14855&amp;product_cd=25085137&amp;subPjtType=MDC">
+                                        <img src="/upload/202506/1751274348146_44321458.png">
+                                    </a>
+                                </div>
+                                                                                    <div style="float: none; list-style: none; position: relative; width: 333px;">
+                                    <a href="https://mall.denall.com/event/event.do?method=eventDetail&amp;event_cd=1541&amp;subPjtType=DEN">
+                                        <img src="/upload/202506/1751271078170_68449365.png">
+                                    </a>
+                                </div>
+                                                                                                                <div style="float: none; list-style: none; position: relative; width: 333px;">
+                                    <a href="https://mall.denall.com/prd/prd.do?method=prdContent&amp;category_cd=11131&amp;product_cd=24079842&amp;subPjtType=DEN">
+                                        <img src="/upload/202506/1751268494127_14147132.png">
+                                    </a>
+                                </div>
+                                                                                                                <div style="float: none; list-style: none; position: relative; width: 333px;">
+                                    <a href="https://mall.denall.com/prd/prd.do?method=prdList&amp;category_cd=18555&amp;subPjtType=DEN">
+                                        <img src="/upload/202506/1751271468114_92657629.png">
+                                    </a>
+                                </div>
+                                                                                                                <div style="float: none; list-style: none; position: relative; width: 333px;">
+                                    <a href="https://mall.denall.com/prd/prd.do?method=prdContent&amp;category_cd=10888&amp;product_cd=25084657&amp;subPjtType=DEN">
+                                        <img src="/upload/202506/1751271561375_98991469.png">
+                                    </a>
+                                </div>
+                                                                                                                <div style="float: none; list-style: none; position: relative; width: 333px;">
+                                    <a href="https://mall.denall.com//event/event.do?method=eventDetail&amp;subPjtType=DEN&amp;event_cd=1538">
+                                        <img src="/upload/202506/1751271379229_48616620.png">
+                                    </a>
+                                </div>
+                                                                                                                <div style="float: none; list-style: none; position: relative; width: 333px;">
+                                    <a href="https://mall.denall.com//event/event.do?method=eventDetail&amp;subPjtType=DEN&amp;event_cd=1222">
+                                        <img src="/upload/202506/1751274303270_97981365.png">
+                                    </a>
+                                </div>
+                                                                                                                <div style="float: none; list-style: none; position: relative; width: 333px;">
+                                    <a href="https://mall.denall.com/prd/prd.do?method=prdContent&amp;category_cd=14855&amp;product_cd=25085137&amp;subPjtType=MDC">
+                                        <img src="/upload/202506/1751274348146_44321458.png">
+                                    </a>
+                                </div>
+                                                                        <div style="float: none; list-style: none; position: relative; width: 333px;" class="bx-clone">
+                                    <a href="https://mall.denall.com/event/event.do?method=eventDetail&amp;event_cd=1541&amp;subPjtType=DEN">
+                                        <img src="/upload/202506/1751271078170_68449365.png">
+                                    </a>
+                                </div></div></div></div>
+                    <!-- 롤링 슬라이드 영역 끝 -->
+                </div>
+                        <!--상단이벤트 끝//-->
+                            <a class="subHeader_submit_button mall_shbtn" href="/ord/ord.do?method=cart">주문서
+                    <!--<span class="alert_num r_quick_cart">0</span>-->
+                </a>
+                        <a href="https://mcs.denall.com" target="_blank" class="button_find_map"><img src="/images/icon_button_osstem.png"></a>
+            <a href="http://www.osstem.com/" target="_blank" class="button_about_osstem"><span>About </span>OSSTEM IMPLANT</a>
+        </div>
+    </div>
+	</div>
+<form name="staffLogin" id="staffLogin" method="post">
+    <input type="hidden" name="auth_manage_seq" id="auth_manage_seq">
+</form>
+
+<iframe id="logout1" style="display:none;" sandbox="allow-same-origin allow-scripts allow-forms"></iframe>
+<iframe id="logout2" style="display:none;" sandbox="allow-same-origin allow-scripts allow-forms"></iframe>
+<iframe id="logout3" style="display:none;" sandbox="allow-same-origin allow-scripts allow-forms"></iframe>
+<iframe id="logout4" style="display:none;" sandbox="allow-same-origin allow-scripts allow-forms"></iframe>
+<iframe id="logout5" style="display:none;" sandbox="allow-same-origin allow-scripts allow-forms"></iframe>
+<iframe id="logout6" style="display:none;" sandbox="allow-same-origin allow-scripts allow-forms"></iframe>
+<iframe id="logout7" style="display:none;" sandbox="allow-same-origin allow-scripts allow-forms"></iframe>
+<iframe id="logout8" style="display:none;" sandbox="allow-same-origin allow-scripts allow-forms"></iframe>
+<iframe id="logout0" style="display:none;" sandbox="allow-same-origin allow-scripts allow-forms"></iframe>    <!--///TOP영역-->
+
+    <!--상단카테고리메뉴영역-->
+            <!--//상단카테고리메뉴영역-->
+    <!--CONTENTS영역-->
+                    <div id="container" class="sub integ_container">
+                <!-- 메인화면에서만 -->
+            <!-- 좌측 배너 -->
+            <!-- 좌측 배너 -->
+
+			<div class="l_ban outer_banner common">
+	    	    	<div class="aside item_banner">
+							<div class="bx-wrapper" style="max-width: 82px; margin: 0px auto;"><div class="bx-viewport" style="width: 100%; overflow: hidden; position: relative; height: 144px;"><div class="left_banner_slider" style="width: 515%; position: relative; transition-duration: 0.5s; transform: translate3d(-164px, 0px, 0px);"><a href="https://mall.denall.com/event/event.do?method=eventDetail&amp;event_cd=644&amp;subPjtType=DEN" title="임플란트 패키지 간편주문" style="float: left; list-style: none; position: relative; width: 82px;" class="bx-clone">
+            					<div><img src="/upload/202506/1751270142723_97790290.gif" alt="임플란트 패키지 간편주문" style="width:82px;height:144px"></div>
+            				</a>
+			    				    					            				<a href="https://mall.denall.com/event/event.do?method=eventDetail&amp;event_cd=1547&amp;subPjtType=DEN" title="7월 덴올 퀴즈 이벤트" style="float: left; list-style: none; position: relative; width: 82px;">
+            					<div><img src="/upload/202506/1751276003074_01051472.gif" alt="7월 덴올 퀴즈 이벤트" style="width:82px;height:144px"></div>
+            				</a>
+    					    				    					            				<a href="https://mall.denall.com//event/event.do?method=eventDetail&amp;subPjtType=DEN&amp;event_cd=432" title="7월 구매혜택" style="float: left; list-style: none; position: relative; width: 82px;">
+            					<div><img src="/upload/202506/1751273467336_59471161.png" alt="7월 구매혜택" style="width:82px;height:144px"></div>
+            				</a>
+    					    				    					            				<a href="https://mall.denall.com/event/event.do?method=eventDetail&amp;event_cd=644&amp;subPjtType=DEN" title="임플란트 패키지 간편주문" style="float: left; list-style: none; position: relative; width: 82px;">
+            					<div><img src="/upload/202506/1751270142723_97790290.gif" alt="임플란트 패키지 간편주문" style="width:82px;height:144px"></div>
+            				</a>
+    					    											<a href="https://mall.denall.com/event/event.do?method=eventDetail&amp;event_cd=1547&amp;subPjtType=DEN" title="7월 덴올 퀴즈 이벤트" style="float: left; list-style: none; position: relative; width: 82px;" class="bx-clone">
+            					<div><img src="/upload/202506/1751276003074_01051472.gif" alt="7월 덴올 퀴즈 이벤트" style="width:82px;height:144px"></div>
+            				</a></div></div><div class="bx-controls bx-has-controls-direction"><div class="bx-controls-direction"><a class="bx-prev" href="">Prev</a><a class="bx-next" href="">Next</a></div></div></div>
+			        </div>
+		    	<ul class="aside item_list">
+    		    		    	</ul>
+		<a href="#" id="b2bBanner" class="aside">
+    		<img src="../images/bn-b-2-b.png">
+    	</a>
+    	<ul class="aside item_list no_bg">
+    		<li>
+    			<a href="/cst/cst.do?method=bbsCsWrite&amp;categoryNum=83">개원 상담신청</a>
+    		</li>
+    		<li>
+    			<a href="/cst/cst.do?method=bbsCsWrite&amp;categoryNum=90">상품입점 문의</a>
+    		</li>
+    		<li>
+    			<a href="/cst/cst.do?method=bbsCsWrite&amp;categoryNum=86">협력업체 문의</a>
+    		</li>
+    	</ul>
+		<a href="#" id="callBanner" class="aside">
+    		<img src="../images/bn_left_call.png">
+    	</a>
+    </div>
+    
+    <script>
+	// 좌측 배너
+    $('.left_banner_slider').bxSlider({
+		pager: false,
+		slideWidth: 82,
+		auto: true,
+		pause: 3000,
+        speed: 500
+	});
+    </script>        <!-- //좌측 배너 -->
+
+        <!-- 우측 배너 -->
+        							<div class="r_ban outer_banner common">
+						<!--  쇼핑백 -->
+						                <div class="aside item_banner">
+											<div class="bx-wrapper" style="max-width: 82px; margin: 0px auto;"><div class="bx-viewport" style="width: 100%; overflow: hidden; position: relative; height: 144px;"><div class="right_banner_slider" style="width: 415%; position: relative; transition-duration: 0.5s; transform: translate3d(-164px, 0px, 0px);"><a href="https://mall.denall.com/cst/cst.do?method=bbsNoticeDetail&amp;bbs_seq=35694" title="카카오톡 상담" style="float: left; list-style: none; position: relative; width: 82px;" class="bx-clone">
+                                        <div><img src="/upload/202007/1594890986215_73326542.png" alt="카카오톡 상담" style="width:82px;height:144px"></div>
+                                    </a>
+					    						            					                                    <a href="https://mall.denall.com/cst/cst.do?method=bbsNoticeDetail&amp;bbs_seq=39161" title="조직이식 결과 기록서" style="float: left; list-style: none; position: relative; width: 82px;">
+                                        <div><img src="/upload/202208/1661941722010_83713598.gif" alt="조직이식 결과 기록서" style="width:82px;height:144px"></div>
+                                    </a>
+    							    						            					                                    <a href="https://mall.denall.com/cst/cst.do?method=bbsNoticeDetail&amp;bbs_seq=35694" title="카카오톡 상담" style="float: left; list-style: none; position: relative; width: 82px;">
+                                        <div><img src="/upload/202007/1594890986215_73326542.png" alt="카카오톡 상담" style="width:82px;height:144px"></div>
+                                    </a>
+    							    																	<a href="https://mall.denall.com/cst/cst.do?method=bbsNoticeDetail&amp;bbs_seq=39161" title="조직이식 결과 기록서" style="float: left; list-style: none; position: relative; width: 82px;" class="bx-clone">
+                                        <div><img src="/upload/202208/1661941722010_83713598.gif" alt="조직이식 결과 기록서" style="width:82px;height:144px"></div>
+                                    </a></div></div><div class="bx-controls bx-has-controls-direction"><div class="bx-controls-direction"><a class="bx-prev" href="">Prev</a><a class="bx-next" href="">Next</a></div></div></div>
+					                </div>
+						<ul class="aside item_list">
+				<li class="dcheck">
+					<a href="/mpg/mpg.do?method=ordSendList">주문배송조회</a>
+				</li>
+				<li class="order">
+					<a href="/ord/ord.do?method=cart">주문서</a>
+					<!--
+					<span class="num r_quick_cart">0</span>
+					-->
+				</li>
+				<li class="favorite">
+					<a href="/mpg/mpg.do?method=wishList">관심상품</a>
+					<!--
+					<span class="num" id="r_quick_wish">0</span>
+					-->
+				</li>
+				<li class="">
+					<span class="tit">최근본상품</span>
+    				<!-- 로그인 했을 경우 -->
+    				    					<div class="last_list">
+    						<div class="bx-wrapper" style="max-width: 100%; margin: 0px auto;"><div class="bx-viewport" style="width: 100%; overflow: hidden; position: relative; height: 202px;"><div id="lately_product_list" style="width: auto; position: relative; transition-duration: 0s; transform: translate3d(0px, 0px, 0px);"><div style="float: none; list-style: none; position: relative; width: 80px; margin-bottom: 5px;">	<a href="/prd/prd.do?method=prdContent&amp;category_cd=17858&amp;product_cd=16012554">		<img src="/upload/201602/1455866946300_92119380.png" class="img" title="<font color=red>반품불가</font>교육용 덴티폼 - 칫솔포함 (Hanil)">	</a></div><div style="float: none; list-style: none; position: relative; width: 80px; margin-bottom: 5px;">	<a href="/prd/prd.do?method=prdContent&amp;category_cd=14119&amp;product_cd=22069616">		<img src="/upload/202212/1669963940516_46458545.jpg" class="img" title="<FONT COLOR=BLUE>[신규 입점]</FONT>[나스코] 의료용원심분리기 (6홀) HW6M">	</a></div><div style="float: none; list-style: none; position: relative; width: 80px; margin-bottom: 5px;">	<a href="/prd/prd.do?method=prdContent&amp;category_cd=2339&amp;product_cd=19043083">		<img src="/upload/201906/1559719978460_82742401.png" class="img" title="[MCT BIO] M-Torque Driver Kit 및 단품">	</a></div><div style="float: none; list-style: none; position: relative; width: 80px; margin-bottom: 5px;">	<a href="/prd/prd.do?method=prdContent&amp;category_cd=5253&amp;product_cd=22065084">		<img src="/upload/202203/1648019869164_37415398.png" class="img" title="[EPDENT] UC CUT *블랙오렌지*">	</a></div><div style="float: none; list-style: none; position: relative; width: 80px; margin-bottom: 5px;">	<a href="/prd/prd.do?method=prdContent&amp;category_cd=15015&amp;product_cd=23071097">		<img src="/upload/202302/1677052661732_56016232.png" class="img" title="오투 일회용 칫솔 1,000개입 (OPP 개별포장)">	</a></div></div></div><div class="bx-controls bx-has-controls-direction"><div class="bx-controls-direction"><a class="bx-prev" href="">Prev</a><a class="bx-next" href="">Next</a></div></div></div>
+    					</div>
+    								</li>
+			</ul>
+			<a href="#denallHeader" class="aside" title="top"><img src="/images/bn-top.png" alt="top"></a>
+			<!-- // 쇼핑백 -->
+	
+			<!-- DDS 배너
+	
+			<a href="#"><img src="/images/ban_dds.png" class="m_t10"></a>
+	
+			//DDS 배너 -->
+
+</div>
+	
+<script>
+// 우측 배너
+$('.right_banner_slider').bxSlider({
+	pager: false,
+	slideWidth: 82,
+	auto: true,
+	pause: 3000,
+    speed: 500
+});
+</script>    
+            <!-- left가 마이페이지일 경우 -->
+        
+<!-- XPay 현금영수증 Script -->
+<script type="text/javascript" src="https://pgweb.tosspayments.com/WEB_SERVER/js/receipt_link.js"></script>
+
+<!-- 마이페이지 공통 script -->
+<script>
+
+    $(document).ready(function () {
+        // 모바일여부따라 메뉴링크 분기
+        if(navigator.userAgent.match(/Android|Mobile|iP(hone|od|ad)|BlackBerry|IEMobile|Kindle|NetFront|Silk-Accelerated|(hpw|web)OS|Fennec|Minimo|Opera M(obi|ini)|Blazer|Dolfin|Dolphin|Skyfire|Zune/)){
+			var aTag1 = document.querySelector('.aTag1');			
+        	aTag1.setAttribute('href', "/mpg/mpg.do?method=mypage");
+			var aTag2 = document.querySelector('.aTag2');
+        	aTag2.setAttribute('href', "/mpg/mpg.do?method=wishList");        	
+        } else {
+        	var aTag1 = document.querySelector('.aTag1');
+			aTag1.removeAttribute('href');
+        	var aTag2 = document.querySelector('.aTag2');
+			aTag2.removeAttribute('href');			
+        }
+    });
+    
+	// 날짜 검증 
+	function is_valid_date(startDate, endDate) {
+		if (!is_pattern_date(startDate)) {
+			alert("시작 날짜 형식에 맞지 않습니다\n(예: 2019-01-01)");
+			return false;
+		}
+
+		if (!is_exist_date(startDate)) {
+			alert("시작 날짜가 유효하지 않습니다.");
+			return false;
+		}
+
+		if (!is_pattern_date(endDate)) {
+			alert("종료 날짜 형식에 맞지 않습니다\n(예: 2019-01-01)");
+			return false;
+		}
+
+		if (!is_exist_date(endDate)) {
+			alert("종료 날짜가 유효하지 않습니다.");
+			return false;
+		}
+
+		return true;
+	}
+
+	// 날짜 형식 검사
+	function is_pattern_date(date) {
+		// 날짜 형식 패턴 (ex : 2019-01-01)
+		var date_pattern = /^(20)\d{2}-(0[1-9]|1[012])-(0[1-9]|[12][0-9]|3[0-1])$/;
+
+		return date_pattern.test(date);
+	}
+
+	// 날짜 유효 검사
+	function is_exist_date(date) {
+		var isValid = false;
+
+		var month_day = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+		var dateToken = date.split('-');
+		var year = Number(dateToken[0]);
+		var month = Number(dateToken[1]);
+		var day = Number(dateToken[2]);
+
+		// 윤년 여부
+		var isLeafYear = false;
+
+		if (year % 4 == 0) {
+			isLeafYear = true;
+
+			if (year % 100 == 0) {
+				isLeafYear = false;
+			}
+
+			if (year % 400 == 0) {
+				isLeafYear = true;
+			}
+		}
+
+		// 윤년이고, 2월일때
+		if (isLeafYear && month == 2) {
+			isValid = (day <= month_day[month-1] + 1) ? true : false;
+		} else {
+			isValid = (day <= month_day[month-1]) ? true : false;
+		}
+
+		return isValid;
+	}
+
+	function fn_openDenallMyPage(type) {
+		var hostUrl = window.location.hostname;
+
+		if(type == "mall") {
+			//window.open("https://www.denall.com" + "/?mall_redirect=false", "_self");
+		} else if(type == "edu") {
+			window.open("https://education.denall.com" + "/members.do?method=ssoLogin&trans_url=%2Fhuntersvc.do%3Fcmd%3DpastInfoAPage", "_self");
+			//window.open("https://education.denall.com" + "/members.do?method=ssoLogin&trans_url=%2Fhuntersvc.do%3Fcmd%3DpastInfoAPage", "_self");
+		} else if(type == "job") {
+			if(hostUrl.indexOf('stage-mall.denall.com') != -1 || hostUrl.indexOf('localhost') != -1){
+				window.open("https://job.denall.com", "_self");
+			}
+			else {
+				window.open("https://job.denall.com" + "/my-page/inquiry", "_self");
+			}
+		} else if(type == "software") {
+			window.open("https://software.denall.com" + "/members.do?method=ssoLogin&trans_url=%2Fbbs.do%3Fcmd%3DreqGetSelfBbsPage", "_self");
+		} else if(type == "denall_tv") {
+			window.open("https://www.denall.com" + "/members/sso-login?trans-url=%2Fmypage", "_self");
+		}
+	}
+
+</script>
+
+<div id="cont" class="integ_mall_wrap">
+	<!--마이페이지 덴올 통합 공통 메뉴 시작-->
+	<div class="denall_integ_button_area">
+		<div class="denall_integ_button_wrap">
+			<p class="integ_link_wrap"><a class="integ_link_btn" href="javascript:fn_openDenallMyPage('denall_tv')" title="">TV</a></p>
+			<p class="integ_link_wrap"><a class="integ_link_btn" href="javascript:fn_openDenallMyPage('edu')" title="">Education</a></p>
+			<p class="integ_link_wrap"><a class="integ_link_btn" href="javascript:fn_openDenallMyPage('job')" title="">Job</a></p>
+			<p class="integ_link_wrap"><a class="integ_link_btn" href="javascript:fn_openDenallMyPage('software')" title="">Software</a></p>
+		</div>
+	</div>
+	<!--마이페이지 덴올 통합 공통 메뉴 끝//-->
+	<!-- 컨텐츠 top -->
+	<div class="con_top"></div>
+	<!-- //컨텐츠 top -->
+
+	<!-- 경로 -->
+	<!--
+	<div class="route">
+		<img src="/images/icon_home.gif"> 홈 &nbsp;<img src="/images/arrow.png" align="absmiddle">&nbsp; 마이페이지
+	</div>
+	-->
+	<!-- //경로 -->
+
+	<!-- left -->
+	<div id="left" class="integ_lnb_mall">
+		<!-- left_title -->
+		<div class="left_title">
+			<a href="/mpg/mpg.do?method=mypage"><span class="left_title_link">Mall 마이페이지</span></a>
+		</div>
+		<!-- //left_title -->
+
+		<div class="left_area">
+
+			
+
+			<div class="left_menu ">
+				<!-- 나의 쇼핑내역 -->
+				<div class="d_1"><a class="aTag1">나의 쇼핑 내역</a></div>
+				<div class="d_p_2">
+					<ul>
+						<li><a href="/mpg/mpg.do?method=ordSendList">주문/배송 조회</a></li>
+																			<li><a href="/mpg/mpg.do?method=receiptList">카드전표/거래명세서</a></li>
+															<li><a href="/mpg/mpgDds.do?method=ddsContractList">DDS 정기배송 계약조회</a></li>
+																			<li><a href="/mpg/mpg.do?method=readyList">취소/반품요청</a></li>
+						<li><a href="/mpg/mpg.do?method=returnList">취소/반품조회</a></li>
+													<li><a href="/mpg/mpg.do?method=pointList">적립금 내역</a></li>
+												<li><a href="/mpg/mpg.do?method=deliveryList">배송지 관리</a></li>
+						<li><a href="/mpg/mpg.do?method=ordPromoList">판촉물 주문/배송 조회</a></li>
+						<!--
+																				<li ><a href="javascript:doNotMstAlert();">스탭 관리 설정</a></li>
+																			-->
+					</ul>
+				</div>
+			</div>
+
+			<!-- 관심상품 -->
+			<div class="left_menu ">
+				<div class="d_1"><a class="aTag2">나의 관심 목록</a></div>
+				<div class="d_p_2">
+					<ul>
+						<li class="on"><a href="/mpg/mpg.do?method=wishList">관심상품</a></li>
+						<li><a href="/mpg/mpg.do?method=latelyList">최근 본 상품</a></li>
+						<li><a href="/mpg/mpg.do?method=buyList">최근 구매 상품</a></li>
+						<li><a href="/mpg/mpg.do?method=insureList">보험청구 구매 상품</a></li>
+					</ul>
+				</div>
+			</div>
+
+			<!-- 나의 문의 내역 -->
+						<div class="left_menu " style="padding-bottom:10px;">
+							<div class="d_1"><a href="/cst/cst.do?method=bbsCsList">나의 문의 내역</a></div>
+			</div>
+			<!-- 내 정보 -->
+			<div class="left_menu " style="border-bottom: 0px none;">
+				<div class="d_1"><a href="javascript:fnOsmPopUp(isMobile?'account-mobile':'account');">회원 정보 관리</a></div>
+				<!--
+				<div class="d_p_2">
+					<ul>
+						<!--<li ><a href="/mpg/mpg.do?method=counselList">1:1 고객상담</a></li> ->
+						<!--<li ><a href='/cst/cst.do?method=bbsFrontList&db=cs'>1:1 고객상담</a></li> ->
+						<li ><a href='/cst/cst.do?method=bbsCsList'>나의 문의내역</a></li>
+											
+										</ul>			
+				</div>
+				-->
+			</div>
+			<!-- 고객센터 배너
+			 <div class="left_ban_area">
+				 <li><img src="../images/ban_return.gif"></li>
+				 <li><img src="../images/ban_guide.gif"></li>
+			 </div>
+			 //고객센터 배너 -->
+		</div>
+	</div>
+</div>
+
+<script>
+$(window).on('load', function () {
+    if(navigator.userAgent.match(/Android|Mobile|iP(hone|od|ad)|BlackBerry|IEMobile|Kindle|NetFront|Silk-Accelerated|(hpw|web)OS|Fennec|Minimo|Opera M(obi|ini)|Blazer|Dolfin|Dolphin|Skyfire|Zune/)){
+                    if($('.left_menu:eq(1)').hasClass('active')){
+                $('.left_menu').removeClass('active');
+                $('.left_menu:eq(1)').addClass('active');
+            } else if($('.left_menu:eq(2)').hasClass('active')){
+                $('.left_menu').removeClass('active');
+                $('.left_menu:eq(2)').addClass('active');
+            }
+	        }
+});
+</script>
+    
+    <!--본문영역-->
+    
+<script type="text/javascript">
+<!--
+	jQuery(document).ready(function() {
+		// 항목수 변경시
+		jQuery(".list_div").change(function() {
+			jQuery("#frm3 #list_div").val(jQuery(this).val());
+			jQuery("#frm3 #page").val("1");
+			jQuery("#frm3").submit();
+		});
+		
+		// 리스트보기 클릭시
+		jQuery("#btn_list_view_type1").click(function() {
+			jQuery("#frm3 #list_view_type").val("02");
+			jQuery("#frm3").submit();
+		});
+		
+		// 이미지보기 클릭시
+		jQuery("#btn_list_view_type2").click(function() {
+			jQuery("#frm3 #list_view_type").val("01");
+			jQuery("#frm3").submit();
+		});
+		
+		// 결과내 재검색
+		jQuery("#btn_re_search").click(function() {
+			fn_re_search();
+		});
+		
+		// 전체체크 클릭시
+		jQuery("#chk_all").click(function() {
+			if(jQuery(this).is(":checked")) {	// 체크시
+				jQuery("[name='product_cd_list']").each(function(idx) {
+					this.checked = true;
+				});
+			} else {	// 체크해제시
+				jQuery("[name='product_cd_list']").each(function(idx) {
+					this.checked = false;
+				});
+			}
+		});
+		
+		// 선택상품삭제 버튼클릭
+		jQuery("#btn_select_del").click(function() {
+			var param = "wish_gb=01";
+			var num = 0;
+			jQuery("[name='product_cd_list']").each(function(idx) {
+				if(this.checked) {
+					param += "&product_cd_list=" + this.value;
+					num++;
+				}
+			});
+
+			if(num > 0) {
+				if(confirm("선택하신 관심상품을 삭제 하시겠습니까?")) {
+        			jQuery.ajax({
+            			url : '/mpg/mpg.do?method=deleteWishLatelyProduct',
+            			data : param,
+            			success : function(res) {
+        					pageMove(1);
+            			}
+            		});
+        		}
+			} else {
+				alert("삭제할 관심상품을 선택하세요.");
+				return false;
+			}
+		});
+	});
+	
+	// 페이지이동
+	function pageMove(page) {
+		jQuery("#frm3 #page").val(page);
+		jQuery("#frm3").submit();
+	}
+	
+	// 카테고리변경
+	function category_change(category_cd) {
+		if(category_cd != "") {
+			window.location.href = "./prd.do?method=prdList&category_cd=" + category_cd;
+		}
+	}
+	
+	// 상품정렬탭변경
+	function fn_change_tap(idx) {
+		// 모든 탭이미지 off
+		jQuery("[name=tab_img]").each(function (index){
+			var img_idx = index + 1;
+			jQuery(this).attr("src", "/images/tab_align_0" + img_idx + ".gif");
+			
+			// 클릭한 탭이미지 on
+			if(img_idx == idx) {
+				jQuery(this).attr("src", "/images/tab_align_0" + img_idx + "_on.gif");
+			}
+		});
+		// 검색타입 변경후 재조회
+		jQuery("#order_type").val(idx);
+		jQuery("#frm3").submit();
+	}
+	
+	// 결과내재검색
+	function fn_re_search() {
+		// 결과내 재검색 체크박스 체크
+		if(jQuery("#re_search_type").is(":checked") == false) {
+			jQuery("#re_search_type").attr("checked","checked");
+		}
+		jQuery("#frm3 #re_search_type").val(jQuery("#re_search_type").val());
+		jQuery("#frm3 #re_search_word").val(jQuery("#re_search_word").val());
+		jQuery("#frm3").submit();
+	}
+	
+	// 삭제버튼클릭
+	function fn_del(product_cd) {
+		if(confirm("선택하신 관심상품을 삭제 하시겠습니까?")) {
+			jQuery.ajax({
+    			url : '/mpg/mpg.do?method=deleteWishLatelyProduct',
+    			data : "wish_gb=01&product_cd=" + product_cd,
+    			success : function(res) {
+					pageMove(1);
+    			}
+    		});
+		}
+	}
+	
+	// 삭제버튼클릭
+	function fn_del_check() {
+		if($("input[name='product_cd_list']:checked").length == 0){
+            alert('선택된 상품이 없습니다');
+            return;
+        }else{
+			if(confirm("선택하신 관심상품을 삭제 하시겠습니까?")) {
+    			var product_cd = new Array();
+    			$(".order_list [name='product_cd_list']").each(function(idx) {
+    				if($(this).is(":checked")){
+    					product_cd.push($(this).val());
+    				}
+    			});
+    			jQuery.ajax({
+        			url : '/mpg/mpg.do?method=deleteWishLatelyProduct',
+        			data : "wish_gb=01&product_cd=" + product_cd,
+        			success : function(res) {
+    					pageMove(1);
+        			}
+        		});
+    		}
+		}
+	}
+	
+//-->
+</script>
+<!-- main contents -->
+<div id="cont_s">
+	
+	<div class="my_title">관심상품</div>
+	<!-- 조회기간 -->
+		<ul class="my_tab">
+			<li><a href="javascript:fn_change_tap(1);" class="on">최신순</a></li>
+			<li><a href="javascript:fn_change_tap(2);">인기순</a></li>
+			<li><a href="javascript:fn_change_tap(3);">상품명순</a></li>
+			<li><a href="javascript:fn_change_tap(4);">낮은가격순</a></li>
+			<li><a href="javascript:fn_change_tap(5);">높은가격순</a></li>
+		</ul>
+		<table class="my_search">
+		<tbody><tr>
+			<td>
+				<ul>
+					<li><select name="re_search_type" id="re_search_type" style="border:1px solid #ccc; width: 100px;">
+							<option value="product_nm">상품명</option>
+							<option value="maker">제조사</option>
+							<option value="order_cd">주문번호</option>
+					 	</select>
+					 </li>
+					 <li><input type="text" name="re_search_word" id="re_search_word" value="" class="input" style="width:400px;" onkeyup="if(event.keyCode==13){fn_re_search();}"></li>
+					 <li>&nbsp; <a href="javascript:fn_re_search();" class="btn_dr_s">조회</a></li>
+				</ul>
+			</td>
+		</tr>				
+		</tbody></table>
+	<!-- //조회기간 -->
+	<!-- list  -->
+	<!-- 총갯수 -->
+		<div class="m_b4 m_t20 ov_auto">
+		<!-- 총상품 갯수 -->
+			<span class="fl"><img src="/images/bullet_all.png" align="absmiddle"> 총 <span class="f_r_b">5</span>개의 상품이 있습니다.</span>
+		<!-- //총상품 갯수 -->				 
+		<select name="list_div" class="list_div fr" style="border:1px solid #ccc;">
+			<option value="10" selected="">10개씩 보기</option>
+			<option value="20">20개씩 보기</option>
+			<option value="30">30개씩 보기</option>
+			<option value="40">40개씩 보기</option>
+		</select></div>
+	<!-- //총갯수 -->
+		<table border="0" cellpadding="0" cellspacing="0" class="order_list">
+				<colgroup>
+				<col width="30px">
+				<col width="70px">
+				<col width="*">
+				<col width="130px">
+				<col width="120px">
+				<col width="120px">
+				<col width="100px">
+				</colgroup>
+			<tbody><tr>
+				<th><input id="chk_all" type="checkbox" value=""></th>
+				<th colspan="2">상품명/규격</th>
+				<th>주문자</th>
+				<th>제조사</th>
+				<th>판매가격</th>
+				<th>삭제</th>
+			</tr>
+						<tr>
+				<td><input type="checkbox" name="product_cd_list" id="product_cd_list" value="23071097"></td>
+				<td class="t_l"><img src="/upload/202302/1677052661732_56016232.png" class="img1"></td>
+				<td class="t_l"><div class="name"><a href="/prd/prd.do?method=prdContent&amp;category_cd=15015&amp;product_cd=23071097">오투 일회용 칫솔 1,000개입 (OPP 개별포장)</a></div></td>
+				<td class="t_c">
+					<li class="order_name">바른송치과의원</li>
+					<li class="order_name"></li>
+				</td>
+				<td class="t_c"></td>
+				<td class="t_r">63,000원</td>
+				<td class="t_c">					
+					<a href="javascript:fn_del('23071097');" class="btn_1_s"><img src="/images/icon_del.png" align="absmiddle"> 삭제</a></td>
+			</tr>
+						<tr>
+				<td><input type="checkbox" name="product_cd_list" id="product_cd_list" value="22065084"></td>
+				<td class="t_l"><img src="/upload/202203/1648019869164_37415398.png" class="img1"></td>
+				<td class="t_l"><div class="name"><a href="/prd/prd.do?method=prdContent&amp;category_cd=5253&amp;product_cd=22065084">[EPDENT] UC CUT *블랙오렌지*</a></div></td>
+				<td class="t_c">
+					<li class="order_name">바른송치과의원</li>
+					<li class="order_name"></li>
+				</td>
+				<td class="t_c">EPDENT</td>
+				<td class="t_r">440,000원</td>
+				<td class="t_c">					
+					<a href="javascript:fn_del('22065084');" class="btn_1_s"><img src="/images/icon_del.png" align="absmiddle"> 삭제</a></td>
+			</tr>
+						<tr>
+				<td><input type="checkbox" name="product_cd_list" id="product_cd_list" value="19043083"></td>
+				<td class="t_l"><img src="/upload/201906/1559719978460_82742401.png" class="img1"></td>
+				<td class="t_l"><div class="name"><a href="/prd/prd.do?method=prdContent&amp;category_cd=2339&amp;product_cd=19043083">[MCT BIO] M-Torque Driver Kit 및 단품</a></div></td>
+				<td class="t_c">
+					<li class="order_name">바른송치과의원</li>
+					<li class="order_name"></li>
+				</td>
+				<td class="t_c">MCT BIO (MR.CURETTE)</td>
+				<td class="t_r">330,000원</td>
+				<td class="t_c">					
+					<a href="javascript:fn_del('19043083');" class="btn_1_s"><img src="/images/icon_del.png" align="absmiddle"> 삭제</a></td>
+			</tr>
+						<tr>
+				<td><input type="checkbox" name="product_cd_list" id="product_cd_list" value="22069616"></td>
+				<td class="t_l"><img src="/upload/202212/1669963940516_46458545.jpg" class="img1"></td>
+				<td class="t_l"><div class="name"><a href="/prd/prd.do?method=prdContent&amp;category_cd=14119&amp;product_cd=22069616"><font color="BLUE">[신규 입점]</font>[나스코] 의료용원심분리기 (6홀) HW6M</a></div></td>
+				<td class="t_c">
+					<li class="order_name">바른송치과의원</li>
+					<li class="order_name"></li>
+				</td>
+				<td class="t_c"></td>
+				<td class="t_r">396,000원</td>
+				<td class="t_c">					
+					<a href="javascript:fn_del('22069616');" class="btn_1_s"><img src="/images/icon_del.png" align="absmiddle"> 삭제</a></td>
+			</tr>
+						<tr>
+				<td><input type="checkbox" name="product_cd_list" id="product_cd_list" value="16012554"></td>
+				<td class="t_l"><img src="/upload/201602/1455866946300_92119380.png" class="img1"></td>
+				<td class="t_l"><div class="name"><a href="/prd/prd.do?method=prdContent&amp;category_cd=17858&amp;product_cd=16012554"><font color="red">반품불가</font>교육용 덴티폼 - 칫솔포함 (Hanil)</a></div></td>
+				<td class="t_c">
+					<li class="order_name">바른송치과의원</li>
+					<li class="order_name"></li>
+				</td>
+				<td class="t_c">한일</td>
+				<td class="t_r">74,700원</td>
+				<td class="t_c">					
+					<a href="javascript:fn_del('16012554');" class="btn_1_s"><img src="/images/icon_del.png" align="absmiddle"> 삭제</a></td>
+			</tr>
+						
+					</tbody></table>
+		<div>
+		    <div class="list_btn_b1">
+                <!-- page button -->
+                                    <style>.board_pg{padding:10px 0 0 0;margin:10px 0 0 0;}.board_pg span{padding: 0 10px 0 10px;}</style>
+ <table cellpadding="0" cellspacing="0" border="0" width="100%">
+ 	<tbody><tr>
+ 		<td align="center">
+ 			<div class="board_pg"> 
+
+ 				<table cellpadding="0" cellspacing="0" border="0" align="center" style="width:auto;">
+
+ 					<tbody><tr> 
+
+ 						<td align="right"> 
+
+ 			<img src="/images/bn_page_first.gif" align="absmiddle" onclick="pageMove(1);" style="cursor:pointer;"> 
+ 				<img src="/images/bn_page_prev.gif" align="absmiddle" style="cursor:pointer;" onclick="alert('첫페이지 입니다.');">
+ 			</td> 
+
+ 			<td id="list_page"> 
+
+ <span id="list_page_on"> 
+ 1 
+ </span> 
+ 			</td> 
+
+ 			<td align="left"> 
+
+ <img name="next" src="/images/bn_page_next.gif" align="absmiddle" onclick="javascript:alert('마지막 페이지 입니다.')" style="cursor:pointer;"> 
+ <img name="next" src="/images/bn_page_end.gif" style="cursor:pointer;" align="absmiddle" onclick="pageMove('1')"> 
+ 						</td> 
+
+ 					</tr> 
+
+ 				</tbody></table> 
+
+ 			</div> 
+ 		</td>
+ 	</tr>
+ </tbody></table>
+                                <!-- //page button -->
+            </div>
+            <div class="list_btn_b t_r">
+                <a href="javascript:fn_del_check();" class="btn_dg">선택상품 삭제하기</a>
+            </div>
+		</div>
+	</div>
+</div>
+<!-- //main contents -->
+
+<form id="frm3" name="frm3" method="post" action="./mpg.do?method=wishList">
+<input type="hidden" name="category_cd" id="category_cd" value="">
+<input type="hidden" name="search_word" id="search_word" value="">
+<input type="hidden" name="search_type" id="search_type" value="">
+<input type="hidden" name="list_div" id="list_div" value="10">
+<input type="hidden" name="page" id="page" value="1">
+<input type="hidden" name="list_view_type" id="list_view_type" value="02">
+<input type="hidden" name="order_type" id="order_type" value="1">
+<input type="hidden" name="re_search_type" id="re_search_type" value="">
+<input type="hidden" name="re_search_word" id="re_search_word" value="">
+<input type="hidden" name="wish_gb" id="wish_gb" value="01">
+</form>
+    <!--//본문영역-->
+
+            <!-- left가 마이페이지일 경우 -->
+    </div>
+    
+
+    <!--//CONTENTS영역--> 
+    <!--FOOTER영역-->
+        <script language="JavaScript">
+   jQuery(document).ready(function() {
+      jQuery.ajax({
+         type: "GET",
+         dataType: "jsonp",
+         cache: false,
+         url: "https://member.denall.com/idp-endpoint/api/channels/DenAll",
+         success: function(data) {
+            jQuery("#integratedFooterMobile").html(data.footerHtml);
+            jQuery("#integratedFooter").html(data.footerHtml);
+         },
+         error: function(request, x, e){
+         }
+      });
+   });
+</script>
+<!-- footer 시작 -->
+<div id="integratedFooter"><div class="newsticker-button" id="news-tooltip" title="뉴스티커 숨기기">
+    <i class="button-arrow-up button-arrow-down" name="newsticker-button-img"></i>
+</div>
+<div class="newsticker-bar newsticker-bar-show">
+    <div class="newsticker-contents">
+        <iframe src="https://www.denall.com/iframe/newsTicker" width="100%" title="news slide contents"></iframe>
+    </div>
+</div>
+<!-- new button //-->
+<footer id="denallFoot">
+    <!-- footer gray box notice area -->
+    <div class="footer_menu">
+      <div class="footer_menu_inner l-inner">
+        <div class="inner_footer_fnb">
+          <!-- footer navigation bar -->
+          <ul class="inner_footer_fnb_list">
+            <li><a href="https://www.osstem.com/" title="" target="_blank">회사소개</a></li>
+            <li><a href="https://member.denall.com/idp/terms-of-services/IDP?directory-id=TERMS_OF_USE&amp;channel-id=DenALL&amp;lang=ko_KR" title="">이용약관</a></li>
+            <li><a href="https://member.denall.com/idp/terms-of-services/IDP?directory-id=TERMS_OF_PRIVACY&amp;channel-id=DenALL&amp;lang=ko_KR" style="font-weight:bold;color:#00008B;" title="">개인정보처리방침</a></li>
+            <!-- 2020.07.01 --><li><a href="https://mall.denall.com/cst/cst.do?method=bbsCsWrite&amp;categoryNum=86" title="" onclick="">입점문의</a></li>
+            <li><a href="/cst/cst.do?method=customer" title="">고객센터</a></li>
+            <!-- box 처리 됨 (방송제보)-->
+            <li class="box"><a href="#" title="" onclick="window.open('https://www.denall.com/report')">방송제보</a></li>
+          </ul>
+        </div>
+        <!-- ossbook button area -->
+        <a style="
+            position: absolute;
+            right: 334px;
+            background-color: #f95900;
+            width: 140px;
+            height: 30px;" href="http://www.ossbook.co.kr/" target="_blank">
+            <div style="
+                font-size: 14px;
+                font-weight: bold;
+                font-style: normal;
+                font-stretch: normal;
+                line-height: normal;
+                letter-spacing: -1.05px;
+                color: #fff;
+                width: 108px;
+                height: 18px;
+                margin: 6px 16px;">전자장부 바로가기
+            </div>
+        </a>
+        <!-- sns link area -->
+        <ul class="sns">
+          <li class="sns_item"><a href="https://www.facebook.com/OSSTEM/" title="" target="_blank"><img src="https://member.denall.com/idp/images/icn-fb.png" alt="facebook"></a></li>
+          <li class="sns_item"><a href="https://pf.kakao.com/_hcqvxb" title="" target="_blank"><img src="https://member.denall.com/idp/images/icn-ka.png" alt="kakao"></a></li>
+        </ul>
+        <!-- family site list option -->
+        <div class="family_site_select">
+          <select id="familyPage" onchange="if(this.value) window.open(this.value);">
+            <option value="">FAMILY SITE</option>
+            <option value="https://www.osstem.com">오스템임플란트</option>
+            <option value="https://osstem.recruiter.co.kr">오스템임플란트 채용</option>
+            <option value="http://oneguide.osstem.com">원가이드 주문</option>
+            <option value="https://interior.denall.com">오스템인테리어</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="inner_footer l-inner">
+      <table>
+        <tbody><tr>
+          <td style="width: 104px;">
+            <!-- footer information/copyright -->
+            <div class="footer-logo"><img src="https://member.denall.com/idp/images/ci-color.png" alt="osstem implant logo"></div>
+          </td>
+          <td>
+            <div class="denall_footer_info">
+              <div>
+                <span class="division"><strong>대표 고객센터</strong> TEL : 1588-7522 (상담가능시간 : 평일 09:00~18:00)</span>
+                <span class="division"><strong>쇼핑몰 고객센터(전자금융거래분쟁처리담당)</strong> TEL : 1544-2275 (상담가능시간 : 평일 09:00~18:00)</span>
+                <span class="division">FAX : 070-4015-0184</span>
+                <span class="division">E-mail: online@denall.com</span>
+                <span class="division">오스템임플란트 주식회사 대표이사 : 김해성</span>
+                <span class="division">사업자등록번호 : 112-81-47103</span>
+                <span class="division">개인정보관리 책임자 : 김태용 이사 </span>
+                <span class="division">E-mail: inno@osstem.com</span>
+                <span class="division">의료기기 판매업 신고번호 : 노원 제183호</span>
+                <span class="division">의약품 도매상 허가번호 : 수원 권선 제2010-3740033-00002호</span>
+                <span class="division">건강기능식품일반판매업 : 제2019-0084650호</span>
+                <span class="division">통신판매업신고 : 서울강서 2751호</span>
+                <span class="division">광고매체 심의번호 : 2011-110-09-0323</span>
+                <span class="division">직업정보제공사업 신고번호 : 서울관악 제2012-22호</span>
+                <span class="division">서울시 강서구 마곡중앙12로 3 오스템임플란트(주)</span>
+                <span class="division">대표전화 : 02-2016-7000</span>
+                <span class="">FAX : 02-2016-7001</span>
+              </div>
+              <p class="denall_footer_info_copyright">COPYRIGHT © OSSTEM IMPLANT CO., LTD. ALL RIGHTS RESERVED.</p>
+            </div>
+          </td>
+          <td>
+            <!--인증로고들-->
+            <div class="certification_wrap">
+              <ul class="certification">
+                <li class="certification_mark" style="text-align: right; align-items: center; display: inline-flex;"><img src="https://member.denall.com/idp/images/footer-mark-03.png" alt="escrow mark"><a href="https://member.denall.com/idp/images/isms-cert.png" target="_blank"><img src="https://member.denall.com/idp/images/isms-logo.png" alt="escrow mark" style="height: 40px;"></a></li>
+              </ul>
+            </div>
+            <!--인증로고들//-->
+          </td>
+        </tr>
+      </tbody></table>
+    </div>
+    
+</footer>
+<script src="//member.denall.com/idp/js/jquery.marquee.min.js"></script>
+<script>
+     //하단 뉴스티커
+    $(document).ready(function () {
+        $(".newsticker-button").click(function () {
+            if($(".newsticker-bar").css("opacity") === "0") {
+                $(".newsticker-bar").addClass("newsticker-bar-show");
+                $("i[name='newsticker-button-img']").addClass("button-arrow-down");
+                $(".newsticker-button").attr("title", "뉴스티커 숨기기");
+            } else {
+                $(".newsticker-bar").removeClass("newsticker-bar-show");
+                $("i[name='newsticker-button-img']").removeClass("button-arrow-down")
+                $("i[name='newsticker-button-img']").addClass("button-arrow-up");
+                $(".newsticker-button").attr("title", "뉴스티커 펼치기");
+            }
+        });
+
+        $("#news-tooltip").tooltip({
+            position: {
+                my: "right bottom20",
+                at: "left bottom"
+            }
+        });
+        $("[role=log].ui-helper-hidden-accessible").remove();
+        $(".newsticker-button").click();
+    });
+</script></div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper2", {
+          pagination: {
+            el: ".swiper2-pagination",
+            type: "progressbar",
+          },
+        });
+    </script>
+
+<script>
+
+var menuTabOnUriValue = "method=wishList";
+var subPjtTypeValue = "";
+
+// console.log("menuTabOnUriValue="+ menuTabOnUriValue);
+// console.log("subPjtTypeValue="+ subPjtTypeValue);
+
+//햄버거메뉴
+const categoryList = document.querySelector(".pop-category");
+
+function btnCategory() {
+    categoryList.style.display = 'block';
+}
+function closeCategory(){
+    categoryList.style.display = 'none';
+    $('#integratedFooterMobile').css('display', 'block');
+}
+
+// category-tab
+function openList(evt, cateName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  document.getElementById(cateName).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+
+// 카테고리 아코디언
+var acc = document.getElementsByClassName("accordion");
+var i;
+
+for (i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function(e) {
+    this.classList.toggle("active");
+    var panel = this.nextElementSibling;
+    if (panel.style.display === "block") {
+      panel.style.display = "none";
+    } else {
+      panel.style.display = "block";
+    }
+    e.preventDefault();
+  });
+}
+
+
+// footer 열고 접기
+function companyBizMobile() {
+  var bizInfo = document.getElementById("integratedFooterMobile");
+  var boxup = document.getElementById("pointer");
+  boxup.classList.toggle("ic-up");
+  if (bizInfo.style.display === "none") {
+    bizInfo.style.display = "block";
+  } else {
+    bizInfo.style.display = "none";
+  }
+}
+</script>
+<!-- footer 끝 //-->
+
+    <!--//FOOTER영역-->
+
+    <!--//전체영역-->
+
+
+
+
+
+</body></html>

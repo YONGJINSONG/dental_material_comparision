@@ -1,0 +1,796 @@
+<html><head><style type="text/css">.swal-icon--error{border-color:#f27474;-webkit-animation:animateErrorIcon .5s;animation:animateErrorIcon .5s}.swal-icon--error__x-mark{position:relative;display:block;-webkit-animation:animateXMark .5s;animation:animateXMark .5s}.swal-icon--error__line{position:absolute;height:5px;width:47px;background-color:#f27474;display:block;top:37px;border-radius:2px}.swal-icon--error__line--left{-webkit-transform:rotate(45deg);transform:rotate(45deg);left:17px}.swal-icon--error__line--right{-webkit-transform:rotate(-45deg);transform:rotate(-45deg);right:16px}@-webkit-keyframes animateErrorIcon{0%{-webkit-transform:rotateX(100deg);transform:rotateX(100deg);opacity:0}to{-webkit-transform:rotateX(0deg);transform:rotateX(0deg);opacity:1}}@keyframes animateErrorIcon{0%{-webkit-transform:rotateX(100deg);transform:rotateX(100deg);opacity:0}to{-webkit-transform:rotateX(0deg);transform:rotateX(0deg);opacity:1}}@-webkit-keyframes animateXMark{0%{-webkit-transform:scale(.4);transform:scale(.4);margin-top:26px;opacity:0}50%{-webkit-transform:scale(.4);transform:scale(.4);margin-top:26px;opacity:0}80%{-webkit-transform:scale(1.15);transform:scale(1.15);margin-top:-6px}to{-webkit-transform:scale(1);transform:scale(1);margin-top:0;opacity:1}}@keyframes animateXMark{0%{-webkit-transform:scale(.4);transform:scale(.4);margin-top:26px;opacity:0}50%{-webkit-transform:scale(.4);transform:scale(.4);margin-top:26px;opacity:0}80%{-webkit-transform:scale(1.15);transform:scale(1.15);margin-top:-6px}to{-webkit-transform:scale(1);transform:scale(1);margin-top:0;opacity:1}}.swal-icon--warning{border-color:#f8bb86;-webkit-animation:pulseWarning .75s infinite alternate;animation:pulseWarning .75s infinite alternate}.swal-icon--warning__body{width:5px;height:47px;top:10px;border-radius:2px;margin-left:-2px}.swal-icon--warning__body,.swal-icon--warning__dot{position:absolute;left:50%;background-color:#f8bb86}.swal-icon--warning__dot{width:7px;height:7px;border-radius:50%;margin-left:-4px;bottom:-11px}@-webkit-keyframes pulseWarning{0%{border-color:#f8d486}to{border-color:#f8bb86}}@keyframes pulseWarning{0%{border-color:#f8d486}to{border-color:#f8bb86}}.swal-icon--success{border-color:#a5dc86}.swal-icon--success:after,.swal-icon--success:before{content:"";border-radius:50%;position:absolute;width:60px;height:120px;background:#fff;-webkit-transform:rotate(45deg);transform:rotate(45deg)}.swal-icon--success:before{border-radius:120px 0 0 120px;top:-7px;left:-33px;-webkit-transform:rotate(-45deg);transform:rotate(-45deg);-webkit-transform-origin:60px 60px;transform-origin:60px 60px}.swal-icon--success:after{border-radius:0 120px 120px 0;top:-11px;left:30px;-webkit-transform:rotate(-45deg);transform:rotate(-45deg);-webkit-transform-origin:0 60px;transform-origin:0 60px;-webkit-animation:rotatePlaceholder 4.25s ease-in;animation:rotatePlaceholder 4.25s ease-in}.swal-icon--success__ring{width:80px;height:80px;border:4px solid hsla(98,55%,69%,.2);border-radius:50%;box-sizing:content-box;position:absolute;left:-4px;top:-4px;z-index:2}.swal-icon--success__hide-corners{width:5px;height:90px;background-color:#fff;padding:1px;position:absolute;left:28px;top:8px;z-index:1;-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}.swal-icon--success__line{height:5px;background-color:#a5dc86;display:block;border-radius:2px;position:absolute;z-index:2}.swal-icon--success__line--tip{width:25px;left:14px;top:46px;-webkit-transform:rotate(45deg);transform:rotate(45deg);-webkit-animation:animateSuccessTip .75s;animation:animateSuccessTip .75s}.swal-icon--success__line--long{width:47px;right:8px;top:38px;-webkit-transform:rotate(-45deg);transform:rotate(-45deg);-webkit-animation:animateSuccessLong .75s;animation:animateSuccessLong .75s}@-webkit-keyframes rotatePlaceholder{0%{-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}5%{-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}12%{-webkit-transform:rotate(-405deg);transform:rotate(-405deg)}to{-webkit-transform:rotate(-405deg);transform:rotate(-405deg)}}@keyframes rotatePlaceholder{0%{-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}5%{-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}12%{-webkit-transform:rotate(-405deg);transform:rotate(-405deg)}to{-webkit-transform:rotate(-405deg);transform:rotate(-405deg)}}@-webkit-keyframes animateSuccessTip{0%{width:0;left:1px;top:19px}54%{width:0;left:1px;top:19px}70%{width:50px;left:-8px;top:37px}84%{width:17px;left:21px;top:48px}to{width:25px;left:14px;top:45px}}@keyframes animateSuccessTip{0%{width:0;left:1px;top:19px}54%{width:0;left:1px;top:19px}70%{width:50px;left:-8px;top:37px}84%{width:17px;left:21px;top:48px}to{width:25px;left:14px;top:45px}}@-webkit-keyframes animateSuccessLong{0%{width:0;right:46px;top:54px}65%{width:0;right:46px;top:54px}84%{width:55px;right:0;top:35px}to{width:47px;right:8px;top:38px}}@keyframes animateSuccessLong{0%{width:0;right:46px;top:54px}65%{width:0;right:46px;top:54px}84%{width:55px;right:0;top:35px}to{width:47px;right:8px;top:38px}}.swal-icon--info{border-color:#c9dae1}.swal-icon--info:before{width:5px;height:29px;bottom:17px;border-radius:2px;margin-left:-2px}.swal-icon--info:after,.swal-icon--info:before{content:"";position:absolute;left:50%;background-color:#c9dae1}.swal-icon--info:after{width:7px;height:7px;border-radius:50%;margin-left:-3px;top:19px}.swal-icon{width:80px;height:80px;border-width:4px;border-style:solid;border-radius:50%;padding:0;position:relative;box-sizing:content-box;margin:20px auto}.swal-icon:first-child{margin-top:32px}.swal-icon--custom{width:auto;height:auto;max-width:100%;border:none;border-radius:0}.swal-icon img{max-width:100%;max-height:100%}.swal-title{color:rgba(0,0,0,.65);font-weight:600;text-transform:none;position:relative;display:block;padding:13px 16px;font-size:27px;line-height:normal;text-align:center;margin-bottom:0}.swal-title:first-child{margin-top:26px}.swal-title:not(:first-child){padding-bottom:0}.swal-title:not(:last-child){margin-bottom:13px}.swal-text{font-size:16px;position:relative;float:none;line-height:normal;vertical-align:top;text-align:left;display:inline-block;margin:0;padding:0 10px;font-weight:400;color:rgba(0,0,0,.64);max-width:calc(100% - 20px);overflow-wrap:break-word;box-sizing:border-box}.swal-text:first-child{margin-top:45px}.swal-text:last-child{margin-bottom:45px}.swal-footer{text-align:right;padding-top:13px;margin-top:13px;padding:13px 16px;border-radius:inherit;border-top-left-radius:0;border-top-right-radius:0}.swal-button-container{margin:5px;display:inline-block;position:relative}.swal-button{background-color:#7cd1f9;color:#fff;border:none;box-shadow:none;border-radius:5px;font-weight:600;font-size:14px;padding:10px 24px;margin:0;cursor:pointer}.swal-button:not([disabled]):hover{background-color:#78cbf2}.swal-button:active{background-color:#70bce0}.swal-button:focus{outline:none;box-shadow:0 0 0 1px #fff,0 0 0 3px rgba(43,114,165,.29)}.swal-button[disabled]{opacity:.5;cursor:default}.swal-button::-moz-focus-inner{border:0}.swal-button--cancel{color:#555;background-color:#efefef}.swal-button--cancel:not([disabled]):hover{background-color:#e8e8e8}.swal-button--cancel:active{background-color:#d7d7d7}.swal-button--cancel:focus{box-shadow:0 0 0 1px #fff,0 0 0 3px rgba(116,136,150,.29)}.swal-button--danger{background-color:#e64942}.swal-button--danger:not([disabled]):hover{background-color:#df4740}.swal-button--danger:active{background-color:#cf423b}.swal-button--danger:focus{box-shadow:0 0 0 1px #fff,0 0 0 3px rgba(165,43,43,.29)}.swal-content{padding:0 20px;margin-top:20px;font-size:medium}.swal-content:last-child{margin-bottom:20px}.swal-content__input,.swal-content__textarea{-webkit-appearance:none;background-color:#fff;border:none;font-size:14px;display:block;box-sizing:border-box;width:100%;border:1px solid rgba(0,0,0,.14);padding:10px 13px;border-radius:2px;transition:border-color .2s}.swal-content__input:focus,.swal-content__textarea:focus{outline:none;border-color:#6db8ff}.swal-content__textarea{resize:vertical}.swal-button--loading{color:transparent}.swal-button--loading~.swal-button__loader{opacity:1}.swal-button__loader{position:absolute;height:auto;width:43px;z-index:2;left:50%;top:50%;-webkit-transform:translateX(-50%) translateY(-50%);transform:translateX(-50%) translateY(-50%);text-align:center;pointer-events:none;opacity:0}.swal-button__loader div{display:inline-block;float:none;vertical-align:baseline;width:9px;height:9px;padding:0;border:none;margin:2px;opacity:.4;border-radius:7px;background-color:hsla(0,0%,100%,.9);transition:background .2s;-webkit-animation:swal-loading-anim 1s infinite;animation:swal-loading-anim 1s infinite}.swal-button__loader div:nth-child(3n+2){-webkit-animation-delay:.15s;animation-delay:.15s}.swal-button__loader div:nth-child(3n+3){-webkit-animation-delay:.3s;animation-delay:.3s}@-webkit-keyframes swal-loading-anim{0%{opacity:.4}20%{opacity:.4}50%{opacity:1}to{opacity:.4}}@keyframes swal-loading-anim{0%{opacity:.4}20%{opacity:.4}50%{opacity:1}to{opacity:.4}}.swal-overlay{position:fixed;top:0;bottom:0;left:0;right:0;text-align:center;font-size:0;overflow-y:auto;background-color:rgba(0,0,0,.4);z-index:10000;pointer-events:none;opacity:0;transition:opacity .3s}.swal-overlay:before{content:" ";display:inline-block;vertical-align:middle;height:100%}.swal-overlay--show-modal{opacity:1;pointer-events:auto}.swal-overlay--show-modal .swal-modal{opacity:1;pointer-events:auto;box-sizing:border-box;-webkit-animation:showSweetAlert .3s;animation:showSweetAlert .3s;will-change:transform}.swal-modal{width:478px;opacity:0;pointer-events:none;background-color:#fff;text-align:center;border-radius:5px;position:static;margin:20px auto;display:inline-block;vertical-align:middle;-webkit-transform:scale(1);transform:scale(1);-webkit-transform-origin:50% 50%;transform-origin:50% 50%;z-index:10001;transition:opacity .2s,-webkit-transform .3s;transition:transform .3s,opacity .2s;transition:transform .3s,opacity .2s,-webkit-transform .3s}@media (max-width:500px){.swal-modal{width:calc(100% - 20px)}}@-webkit-keyframes showSweetAlert{0%{-webkit-transform:scale(1);transform:scale(1)}1%{-webkit-transform:scale(.5);transform:scale(.5)}45%{-webkit-transform:scale(1.05);transform:scale(1.05)}80%{-webkit-transform:scale(.95);transform:scale(.95)}to{-webkit-transform:scale(1);transform:scale(1)}}@keyframes showSweetAlert{0%{-webkit-transform:scale(1);transform:scale(1)}1%{-webkit-transform:scale(.5);transform:scale(.5)}45%{-webkit-transform:scale(1.05);transform:scale(1.05)}80%{-webkit-transform:scale(.95);transform:scale(.95)}to{-webkit-transform:scale(1);transform:scale(1)}}</style>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>DENALL | 치과 포털 사이트</title>
+    <link rel="shortcut icon" href="/idp/favicon.ico">
+    <!-- BEGIN COMMON STYLESHEET -->
+    <link rel="stylesheet" href="/idp/css/reset-f3db179bd10ec0b6b1e5587fed8bcf43.css">
+    <link rel="stylesheet" href="/idp/css/common-54413503d64dcb663d6d5e171e7229db.css">
+    <link rel="stylesheet" href="/idp/css/jquery.modal-85e598a0b6698c95211a458508ea3973.css">
+    <link rel="stylesheet" href="/idp/css/terms-0063f11726790b97287e7d571fb4c30e.css">
+    <link rel="stylesheet" href="/idp/css/integ-header-ca8c2092b80db55bb2fb181f9c176163.css">
+    <link rel="stylesheet" href="/idp/css/integ-footer-caf2fb67af861a96ccb9f7ce10298eec.css">
+    <link rel="stylesheet" href="/idp/css/integ-common-52b6384a9feec70262bbcdba04e05c9b.css">
+    <link rel="stylesheet" href="/idp/css/common-responsive-cc700a0cb746c529ba2d07285d5c719d.css">
+    <link rel="stylesheet" href="/idp/css/common-responsive-temp-508daf1e3c2ec44150ae4a0041afbef3.css">
+    <link rel="stylesheet" href="/idp/css/common-global-baa954b71552a2428eb9db3acd4c0304.css">
+    <link rel="stylesheet" href="/idp/css/common-global-temp-57471092e86b7a375a358b600d6ba0ca.css">
+    <style>
+        .sa-button-container {margin-top:40px;}
+        .sa-confirm-button-container button {color:#fff; border:0px;}
+        .sa-button-container button {width: 80px;  height: 30px;}
+    </style>
+    <!-- END COMMON STYLESHEET -->
+    <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
+    <![endif]-->
+
+    <!-- BEGIN COMMON SCRIPT -->
+    <script src="/idp/js/lab/jquery-1.12.4-618538b4ab9639d444e962729a927f15.js"></script>
+    <script src="/idp/js/lab/jquery-ui-bcad1d60cf9cb3bb180a1a8339ed5529.js"></script>
+    <script src="/idp/js/jquery.modal.min-85dade0b3888bc7d4e4ec21de7cf4cd5.js"></script>
+    <script src="/idp/js/js.cookie.min-dec863c7439351d4618a61bf4646c71e.js"></script>
+    <script src="/idp/js/jquery.bxslider-b09c1e957602c05ce445747b502dea52.js"></script>
+    <script src="/idp/js/header-menu-custom-92c17254a871de4e8e49491aee2d0779.js"></script>
+    <script src="/idp/js/footer-menu-custom-0519439bbef9a1122d05883a2b06b62c.js"></script>
+    
+
+<script type="text/javascript">
+    /*<![CDATA[*/
+
+    //스크롤시 헤더 서브메뉴 상단에 붙임
+    $(window).scroll(function () {
+        var num = $(this).scrollTop();
+        if (num > 49) {
+            $(".subHeader").addClass("subHeader-fixed");
+            $('.allmenu').addClass("allmenu-scroll-fixed");
+        } else {
+            $(".subHeader").removeClass("subHeader-fixed");
+            $('.allmenu').removeClass("allmenu-scroll-fixed");
+        }
+    });
+
+    var localStorage = window.localStorage;
+    if (typeof(localStorage) == 'undefined' ) {
+        alert('브라우저 버전이 너무 낮습니다. 브라우저를 업그레이드해주세요. (ie9, chrome4, firefox3.5, opera 10.5, safari 4 이상)');
+    }
+    if ("DenALLTV" !== null) {
+        localStorage.setItem("channel-id", "DenALLTV");
+        localStorage.setItem("main-resource", "\/members\/sso-login?mall_redirect=false\u0026trans-url=%2F");
+        localStorage.setItem("login-resource", "\/members\/popup?type=LOGIN");
+        localStorage.setItem("return-domain", "https:\/\/www.denall.com");
+    }
+    if (null !== null) {
+        localStorage.setItem("opener-domain", null);
+    }
+
+    if (null !== null) {
+        localStorage.setItem("return-resource", null);
+    }
+
+    $.changeSignup = function (isLocal) {
+        var url = "\/idp\/sign-up";
+        url += "?channel-id=";
+        url += localStorage.getItem("channel-id") !== null? localStorage.getItem("channel-id"): 'DenALLTV';
+        if (!true) {
+            url += "&lang=" + "ko" + "_" + "KR";
+        }
+        if (isLocal) {
+            location.href = url;
+        } else {
+            $.postMessageLocationHref(window.location.protocol + "//" + window.location.host + url);
+        }
+    }
+
+    $._setPhoneNumber = function(numbers) {
+        return numbers.replace(/(^02.{0}|^01.{1}|[0-9]{3})([0-9]+)([0-9]{4})/, "$1-$2-$3");
+    }
+
+    $.callChannelLoginPop = function() {
+        var url = localStorage.getItem("return-domain") + localStorage.getItem("login-resource");
+        if (localStorage.getItem("channel-id") == 'ONEGUIDE') {
+            location.href = url;
+        } else {
+            window.open(url, "logonPop", "width=500, height=710, top=50, left=500, scrollbars=yes, status=no, resizable=yes");
+            $.callChannelMain();
+        }
+    }
+
+    $.callChannelMain = function() {
+        var url = localStorage.getItem("return-domain") + localStorage.getItem("main-resource");
+        location.href= url;
+    }
+
+    $.objectInitialize = function (obj) {
+        var self = this;
+        self.obj = obj;
+        $.each(obj, function (item_name, item) {
+            var datatype = $.type(item);
+            switch (datatype) {
+                case "number": self.obj[item_name] = 0; break;
+                case "string": self.obj[item_name] = 0; break;
+                case "boolean": self.obj[item_name] = 0; break;
+                case "array": self.obj[item_name] = 0; break;
+                case "object": self.obj[item_name] = 0; break;
+                default: break;
+            }
+        });
+    }
+
+    // zipcode validation
+    $.regexZipcode = function(zipcode) {
+        var regexp = /^\d{5}$/g;
+        return regexp.test(zipcode);
+    }
+
+    $.validateAddress = function(addr1, addr2, oldAddr1, oldAddr2) {
+        return !addr1 || !addr2 || !oldAddr1 || !oldAddr2;
+    }
+
+    $._isNumber = function() {
+        if (event.keyCode < 48 || event.keyCode >57) {
+            event.returnValue=false;
+        }
+    }
+
+    var _objects = [];
+
+    $.showValidations = function (obj, cls, text) {
+        _.forEach(_objects, function(value) {
+            if (value.valid.selector == obj.selector) {
+                value.valid.attr('class', cls);
+                value.valid.text(text);
+                value.input.focus();
+            } else {
+                value.valid.attr('class', 'hide');
+            }
+        });
+    }
+
+    $.inputResets = function (type) {
+        _.forEach(_objects, function(value) {
+            if (type) {
+                if (value.type == type) {
+                    value.input.val('')
+                }
+            }
+        });
+    }
+
+    $.goToSsoLogin = function() {
+        var url = "\/idp\/sso-login";
+        url += "?channel-id=";
+        url += localStorage.getItem("channel-id") !== null? localStorage.getItem("channel-id"): 'DenALLTV';
+        if (!true) {
+            url += "&lang=" + "ko" + "_" + "KR";
+        }
+        location.href = url;
+    }
+
+    $.currentLoginPopup = function(moved) {
+        $("#layerPopup").empty();
+        var loginUrl = "\/idp\/login\/current\/layer";
+        if(null!==null) {
+            loginUrl += "?terms-page=true&window-popup=false";
+        } else {
+            loginUrl += "?window-popup=false";
+        }
+        $.ajax({
+            url: loginUrl,
+            type: 'GET',
+            async: false,
+            success: function(data){
+                $("#layerPopup").append(data);
+            }
+        });
+        $("#layerPopup").show();
+        if(moved) {
+            $.rejectMoveUrl();
+        }
+    }
+
+    //임시버튼
+    $.homeLoginPopup = function(moved) {
+        // TODO: 채널 로그인 팝업 오픈
+        $("#layerPopup").empty();
+        var loginUrl = "\/idp\/login\/current\/layer?channel-id=Homepage";
+        if(null!==null)
+            loginUrl += "?terms-page=true";
+        $.ajax({
+            url: loginUrl,
+            type: 'GET',
+            async: false,
+            success: function(data){
+                $("#layerPopup").append(data);
+            }
+        });
+        $("#layerPopup").show();
+        if(moved) {
+            $.rejectMoveUrl();
+        }
+    }
+
+    $.logout = function() {
+        let logoutUrl = "\/idp\/sso-logout";
+            logoutUrl += '?channel-id=' + localStorage.getItem("channel-id");
+        location.href = logoutUrl;
+    }
+
+    $.accountPopup = function() {
+        $("#layerPopup").empty();
+        var url = "\/idp\/members\/account\/current\/layer";
+        url += '?channel-id=' + localStorage.getItem("channel-id");
+        if(null!==null)
+            loginUrl += "?terms-page=true";
+        $.ajax({
+            url: url,
+            type: 'GET',
+            async: false,
+            success: function(data){
+                $("#layerPopup").append(data);
+            }
+        });
+        $("#layerPopup").show();
+    }
+
+    $.gotoChannelMypage = function() {
+        if(localStorage.getItem("channel-id")==="DenALLTV") {
+            if (true) {
+                location.href="https:\/\/www.denall.com" + "\/members\/sso-login?mall_redirect=false\u0026trans-url=%2Fmypage";
+            } else {
+                location.href=null + "\/members\/sso-login?mall_redirect=false\u0026trans-url=%2Fmypage";
+            }
+        }
+        else if(localStorage.getItem("channel-id")==="DenALL") {
+            location.href="https:\/\/mall.denall.com" + "\/osm\/osm.do?method=relate\u0026trans_url=\/mpg\/mpg.do?method=mypage";
+        }
+        else if(localStorage.getItem("channel-id")==="DenJOB") {
+            location.href="https:\/\/job.denall.com" + "\/my-page\/inquiry";
+        }
+        else if(localStorage.getItem("channel-id")==="DenPLE") {
+            location.href="https:\/\/education.denall.com" + "\/members.do?method=ssoLogin\u0026trans_url=%2Fhuntersvc.do%3Fcmd%3DpastInfoAPage";
+        }
+        else if(localStorage.getItem("channel-id")==="Education") {
+            location.href="https:\/\/education.denall.com" + "\/members.do?method=ssoLogin\u0026trans_url=%2Fhuntersvc.do%3Fcmd%3DpastInfoAPage";
+        }
+        else if(localStorage.getItem("channel-id")==="SOFTWARE") {
+            location.href="https:\/\/software.denall.com" + "\/members.do?method=ssoLogin\u0026trans_url=%2Fbbs.do%3Fcmd%3DreqGetSelfBbsPage";
+        }
+    }
+
+    $.rejectMoveUrl =  function() {
+        var url = localStorage.getItem("return-domain") !== null ? localStorage.getItem("return-domain"): "http://www.denall.com";
+        url += localStorage.getItem("main-resource") !== null ? localStorage.getItem("main-resource") : "/";
+        location.href= url;
+    }
+
+    var timer;
+    function setTimer(elementId, minutes, callback) {
+        closeTimer(elementId);
+        document.getElementById(elementId).style.display="inline-block";
+        var element, endTime, hours, mins, msLeft, time;
+
+        function twoDigits(n){
+            return (n <= 9 ? "0" + n : n);
+        }
+
+        function updateTimer(){
+            msLeft = endTime - (+ new Date);
+            if ( msLeft < 1000 ) {
+                callback();
+            } else {
+                time = new Date( msLeft );
+                hours = time.getUTCHours();
+                mins = time.getUTCMinutes();
+                element.innerHTML = (hours ? hours + ':' + twoDigits( mins ) : mins) + ':' + twoDigits( time.getUTCSeconds() );
+                timer = setTimeout( updateTimer, time.getUTCMilliseconds() + 500 );
+            }
+        }
+
+        element = document.getElementById(elementId);
+        endTime = (+new Date) + 1000 * (60*minutes) + 500;
+        updateTimer();
+    }
+
+    function closeTimer(elementId) {
+        var element = document.getElementById(elementId);
+        element.innerHTML = "";
+        document.getElementById(elementId).style.display="none";
+        clearTimeout(timer);
+    }
+
+    redirectToChannel = function() {
+        var redirectUrl;
+        var channelId = "DenALLTV" ? "DenALLTV" : localStorage.getItem("channel-id");
+        if (channelId === 'DenALLTV') {
+            if (Cookies.get('lang') === undefined || Cookies.get('lang') === 'ko_KR' || Cookies.get('lang') === 'ko') {
+                redirectUrl="https:\/\/www.denall.com" + "\/members\/sso-login?mall_redirect=false\u0026trans-url=%2F";
+            } else {
+                let tvGlobalDomainForm = "https:\/\/{country}.denall.com";
+                redirectUrl = tvGlobalDomainForm.replace('{country}', Cookies.get('lang').substring(3)) + "\/members\/sso-login?mall_redirect=false\u0026trans-url=%2F";
+            }
+        } else if (channelId === 'DenALL') {
+            redirectUrl = "https:\/\/mall.denall.com\/osm\/osm.do?method=relate\u0026trans_url=";
+        } else if (channelId === 'DenPLE') {
+            redirectUrl = "https:\/\/education.denall.com\/";
+        } else if (channelId === 'Dns' || localStorage.getItem("channel-id") === 'DenJOB') {
+            redirectUrl = "https:\/\/job.denall.com\/";
+        } else if (channelId === 'Education') {
+            redirectUrl = "https:\/\/education.denall.com\/";
+        } else if (channelId === 'SOFTWARE') {
+            redirectUrl = "https:\/\/software.denall.com\/members.do?method=ssoLogin\u0026trans_url=%2F7522%2Fproduct%2Fproduct.do%3Fcmd%3Dmain";
+        } else if (channelId === 'EMS') {
+            redirectUrl = "https:\/\/eduonline.denall.com\/sso-login?returnUrl=";
+        } else if (channelId === 'Interior') {
+            redirectUrl = "https:\/\/interior.denall.com\/";
+        } else if (channelId === 'Mcs') {
+            redirectUrl = "https:\/\/mcs.denall.com\/";
+        } else if (channelId === 'Homepage') {
+            redirectUrl = "https:\/\/www.osstem.com\/";
+        } else {
+            redirectUrl = openerDomain;
+        }
+        location.href = redirectUrl;
+    }
+
+    var pattenId = /^[A-Za-z0-9_]{5,14}$/;
+    var pattenPassWord = /^(?=.*[a-zA-Z])(?=.*[0-9])(?=.*[!@#$%^*=-]).{10,16}$/;
+    var pattenOverlapWord = /(\w)\1\1\1/;
+    var pattenEmail = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+    var pattenMobilePhone =/^([0-9]).{9,11}$/;
+
+    /*]]>*/
+</script>
+
+
+
+    <!-- END COMMON SCRIPT -->
+    <!-- BEGIN CORE PLUGINS -->
+    <script src="/idp/js/sweetalert.min-f3b8ce97ff6ce324da6232da353adf40.js"></script>
+    <script src="/idp/js/lodash-ee00b170702739ffe966ab87df73af3c.js"></script>
+    <!--<script th:src="@{/js/jquery.marquee.min.js}"></script>-->
+    <!-- END CORE PLUGINS -->
+<link rel="stylesheet" href="/idp/css/font-aafe2b26dcb00c75cf8d2b1553141419.css"><script>
+    /*<![CDATA[*/
+    $(document).ready(function() {
+        // Token expiration check
+        var tokenTimer = setInterval(function() {
+            var currentTime = Math.floor(new Date().getTime() / 1000);
+            var tokenExpiresIn = "";
+            if (tokenExpiresIn !== "" && currentTime > tokenExpiresIn) {
+                clearInterval(tokenTimer);
+                alert("\uC720\uD6A8\uD55C \uC778\uC99D \uC2DC\uAC04\uC774 \uB9CC\uB8CC\uB418\uC5C8\uC2B5\uB2C8\uB2E4. \uB2E4\uC2DC \uB85C\uADF8\uC778\uD558\uC2ED\uC2DC\uC624.");
+                location.href = "\/logout";
+            }
+        }, 5000);
+
+        if(localStorage.getItem("channel-id")==="DenALLTV") {
+            if (true) {
+                $("#member_gnb_center").attr('href', "https:\/\/www.denall.com" + "\/members\/sso-login?trans-url=%2Fcenter%2Fnotice");
+            } else {
+                $("#member_gnb_center").attr('href', null + "\/members\/sso-login?trans-url=%2Fcenter%2Fnotice");
+            }
+        }
+        else if(localStorage.getItem("channel-id")==="DenALL") {
+            $("#member_gnb_center").attr('href', "https:\/\/mall.denall.com" + "\/osm\/osm.do?method=relate\u0026trans_url=\/cst\/cst.do?method=customer");
+        }
+        else if(localStorage.getItem("channel-id")==="DenPLE") {
+            $("#member_gnb_center").attr('href', "https:\/\/education.denall.com" + "\/customer-service\/notice");
+        }
+        else if(localStorage.getItem("channel-id")==="Education") {
+            $("#member_gnb_center").attr('href', "https:\/\/education.denall.com" + "\/customer-service\/notice");
+        }
+        else if(localStorage.getItem("channel-id")==="DenJOB") {
+            $("#member_gnb_center").attr('href', "https:\/\/job.denall.com" + "\/customer-service");
+        }
+        else if(localStorage.getItem("channel-id")==="SOFTWARE") {
+            $("#member_gnb_center").attr('href', "https:\/\/software.denall.com" + "\/members.do?method=ssoLogin\u0026trans_url=%2F7522%2Fboard%2Fboard.do%3Fcmd%3Dboard%26db%3DFAQ");
+        }
+    });
+
+    function loadSwal(icon, text, event, title) {
+        // https://lipis.github.io/bootstrap-sweetalert/
+        // type : info,success,warning,error and custom : confirm 중 택1
+        var swalConfiguration = {
+            icon: icon == 'confirm'? 'warning': icon,
+            title: title,
+            text: text,
+            buttons: icon == 'confirm'? ['취소', '확인']: null
+        }
+
+        swal(swalConfiguration).then(function(res){
+            if (swalConfiguration.icon === 'info' || (res===true || res!==null) && event) {eval(event);}
+        });
+    }
+
+    function loadSwalHtml(icon, content, event, title) {
+        // https://lipis.github.io/bootstrap-sweetalert/
+        // type : info,success,warning,error and custom : confirm 중 택1
+        content.style = "text-align:left;"
+        var swalConfiguration = {
+            icon: icon == 'confirm'? 'warning': icon,
+            title: title,
+            content: content,
+            buttons: icon == 'confirm'? ['취소', '확인']: null
+        }
+
+        swal(swalConfiguration).then(function(res){
+            if ((res===true || res===null) && event) {eval(event);}
+        });
+    }
+
+    /*]]>*/
+</script></head>
+<!--팝업에서만 font 파일 적용-->
+
+
+<body>
+<div class="pop_wrap new-window" id="contents">
+
+<!-- pop_head -->
+
+<div class="pop_wrap new-window members_login_pop_wrap" id="dialog">
+<div class="btn_close" id="close"><img src="/idp/img/comm/btn-close.png" onclick="javascript:$.postMessageClosePopup();"></div>
+<!-- pop_cont -->
+    <div class="pop_cont new-login-pop-cont">
+        <div class="members_login_pop_logo">
+            <picture>
+                <source srcset="/idp/images/OSSTEM_LOGO.png" media="(max-device-width: 990px)">
+                <img style="height:43px;" src="/idp/images/BI_DENALL@3x.png">
+            </picture>
+        </div>
+        <div class="new-login-utext">치과에서 필요한 모든 서비스를 <br>이용 할 수 있는 <span class="point-orange point">치과 포털 사이트</span> 입니다.</div>
+        <div class="new-login-container">
+            <div class="new-login-box">
+                <div class="pop_tit">로그인</div>
+                <div class="chang_pw">
+                    <div class="login_input">
+                        <input class="new-login" type="text" name="username" id="username" autocomplete="on" placeholder="아이디">
+                        <input class="new-login" type="password" name="password" id="password" autocomplete="on" placeholder="비밀번호">
+                        <div class="point" id="error-message" style="display:none;"></div>
+                    </div>
+                    <div class="text-left mgt20 ui_check">
+                        <input type="checkbox" name="remember" id="remember">
+                        <label class="rememberme mt-checkbox mt-checkbox-outline" for="remember">
+                            아이디 저장
+                            <span></span>
+                        </label>
+                    </div>
+                    <div class="find-account">
+                        <a onclick="$.findAccount()">아이디/비밀번호 찾기</a>
+                    </div>
+                    <div class="btn_area">
+                        <button type="button" class="btn_mid btn_black btn_login" onclick="$.Login()">로그인</button>
+                        <div class="social-text">소셜 계정으로 간편 로그인</div>
+                        <button class="social_account_btn" onclick="loginWithNaver()">
+                            <img src="/idp/img/social/icn-naver-n.png" style="
+                                height: 58px;">
+                        </button>
+                        <button class="social_account_btn" onclick="loginWithKakao()" style="margin-left:17px;">
+                            <img src="/idp/img/social/icn-kakao-n.png" style="
+                                height: 58px;">
+                        </button>
+                    </div>
+                    <div class="register-area">
+                        <a onclick="$.changeSignup()">회원가입</a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+<!-- pop_wrap -->
+<div class="pop_wrap" id="modal-contents"></div>
+<script type="text/javascript">
+    /*<![CDATA[*/
+    $(document).ready(function () {
+        // $.postMessageResizePopup(736, 640);
+        let popupWidth = 720;
+        let popupHeight = 540;
+        let loginPopupFilePath = null;
+        if (loginPopupFilePath === null) {
+            popupWidth = 384;
+        }
+        $.postMessageResizePopup(popupWidth + 28, popupHeight + 74);
+
+        if (Cookies.get('rememberId')) {
+            var rememberId = Cookies.get('rememberId');
+            $("#username").val(rememberId);
+            $("#remember").prop("checked", true);
+        }
+
+        if(!navigator.cookieEnabled) {
+            $.showErrorMessage("\uC815\uC0C1\uC801\uC778 \uB85C\uADF8\uC778\uC744 \uC704\uD558\uC5EC \uCFE0\uD0A4\uB97C \uD5C8\uC6A9\uD574\uC8FC\uC138\uC694.");
+        }
+    });
+
+    $.Login = function () {
+        // Vaild
+        credential.username = $("#username").val();
+        credential.password = $("#password").val();
+        credential.remember = $("#remember").prop("checked");
+
+        if (credential.username == "") {
+            $("#username").attr('placeholder',"\uC544\uC774\uB514\uB97C \uC785\uB825\uD574\uC8FC\uC138\uC694");
+            $("#username").focus();
+            return false;
+        }
+
+        if (credential.password == "") {
+            $("#password").attr('placeholder',"\uBE44\uBC00\uBC88\uD638\uB97C \uC785\uB825\uD574\uC8FC\uC138\uC694");
+            $("#password").focus();
+            return false;
+        }
+
+        $.LoginIntegrated();
+    }
+
+    // 통합회원 로그인 처리
+    $.LoginIntegrated = function (sequence) {
+        if (sequence == null)
+            sequence = 0;
+        var uri = "\/idp\/api\/auth\/token";
+        uri += "?user-name=" + credential.username + "&sequence=" + sequence;
+        $.ajax({
+            url: uri,
+            type: 'POST',
+            dataType : 'json',
+            async: false,
+            data: $("#password").val(),
+            contentType:'application/json; charset=utf-8',
+            success: function (data) {
+                credential.access_token = data.access_token;
+                // ID Save
+                if (credential.remember) {
+                    Cookies.set('rememberId', credential.username, {expires: 7}); // 7 days
+                }
+                else {
+                    Cookies.remove('rememberId');
+                }
+                // modifyPasswdDate
+                if (modifyPasswdDate > new Date(data.passwordModifiedDate) && data.passwordModifiedDate != null) {
+                    $.postMessageLoginSuccess(false);
+                    $.postMessageResizePopup(800, 900);
+                    credential.password = $("#password").val();
+                    $.getContents('password-expire');
+                } else {
+                    // Staff First access
+                    if (data.authorities.length == 0) {
+                        $.getContents('staff-certification');
+                    } else {
+                        $.postMessageLoginSuccess(true);
+                    }
+                }
+            },
+            error: function (xhr) {
+                var result = JSON.parse(xhr.responseText);
+                if (result!=null && result.error == 'un_integrated') {
+                    $.postMessageResizePopup(800, 900);
+                    $.getContents("notice");
+                } else if (result!=null && result.error == 'unauthorized' && result.error_description == 'Try next staff search sequence.') {
+                    sequence++;
+                    $.LoginIntegrated(sequence);
+                } else if (result!=null && result.error == 'unauthorized' && result.error_description == 'User account is suspended') {
+                    $("#password").val("");
+                    $("#password").focus();
+                    $.showErrorMessage("5\uD68C \uC774\uC0C1\uC758 \uB85C\uADF8\uC778 \uC2E4\uD328\uB85C \uC815\uC9C0\uB41C \uAD00\uB9AC\uC790 \uACC4\uC815\uC785\uB2C8\uB2E4. \uC815\uC9C0 \uD574\uC81C\uB97C \uC704\uD574 \uD1B5\uD569\uD68C\uC6D0 \uC11C\uBE44\uC2A4 \uC6B4\uC601 \uB2F4\uB2F9\uC790\uC5D0\uAC8C \uBB38\uC758\uD574\uC8FC\uC2DC\uAE30 \uBC14\uB78D\uB2C8\uB2E4.");
+                } else {
+                    $("#password").val("");
+                    $("#password").focus();
+                    $.showErrorMessage("\uC544\uC774\uB514 \uB610\uB294 \uBE44\uBC00\uBC88\uD638\uAC00 \uC77C\uCE58\uD558\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.");
+                }
+            }
+        });
+    }
+
+    $("#username, #password").keyup(function (e) {
+        $.hideErrorMessage();
+        if (e.keyCode === 13) {
+            $.Login();
+        }
+    });
+
+    $("#username").keydown(function (e) {
+        if (e.keyCode === 32)
+            e.preventDefault();
+    });
+
+    $.findAccount = function () {
+        $.getContents('find-account');
+    }
+
+    var state = localStorage.getItem("state");
+    if (state === null) {
+        state = Math.random().toString(36).substring(2);
+        localStorage.setItem("state", state);
+    }
+
+    recieveMessageFromSocialLoginPopup = function(message) {
+        if (message.data.event === 'login-success') {
+            parent.postMessage({
+                event: "login-success",
+                access_token: message.data.access_token,
+                close: message.data.close,
+                expired: message.data.expired
+            }, openerDomain);
+        } else if (message.data.event === 'location-href') {
+            parent.postMessage({
+                event: "location-href",
+                url: message.data.url
+            }, openerDomain);
+        }
+    }
+
+    if (!windowPopup) {
+        var eventMethod = window.addEventListener ? "addEventListener" : "attachEvent";
+        var eventer = window[eventMethod];
+        var messageEvent = eventMethod === "attachEvent" ? "onmessage" : "message";
+        eventer(messageEvent, recieveMessageFromSocialLoginPopup, false);
+    }
+
+    $(".not-login").click(function (e) {
+        $.postMessageClosePopup();
+    });
+
+    /* 네이버 로그인 API */
+    function loginWithNaver() {
+        if (!windowPopup) {
+            window.open("https:\/\/nid.naver.com\/oauth2.0\/authorize"
+                    + "?client_id=" + "ao2BYXov8TPhKpgegMjQ"
+                    + "&response_type=code"
+                    + "&redirect_uri=" + location.origin + "\/idp\/login\/social-login\/naver"
+                    + "&state=" + state, "_blank", "width=556, height=830, top=50, left=500");
+        } else {
+            parent.location.href = "https:\/\/nid.naver.com\/oauth2.0\/authorize"
+                    + "?client_id=" + "ao2BYXov8TPhKpgegMjQ"
+                    + "&response_type=code"
+                    + "&redirect_uri=" + location.origin + "\/idp\/login\/social-login\/naver"
+                    + "&state=" + state;
+        }
+    }
+
+    /* 카카오 로그인 API */
+    function loginWithKakao() {
+        if (!windowPopup) {
+            window.open("https:\/\/kauth.kakao.com\/oauth\/authorize"
+                    + "?client_id=" + "ef5ac607b8e486037c8e6812e0597f8f"
+                    + "&response_type=code"
+                    + "&redirect_uri=" + location.origin + "\/idp\/login\/social-login\/kakao"
+                    + "&state=" + state, "_blank", "width=556, height=830, top=50, left=500");
+        } else {
+            parent.location.href = "https:\/\/kauth.kakao.com\/oauth\/authorize"
+                    + "?client_id=" + "ef5ac607b8e486037c8e6812e0597f8f"
+                    + "&response_type=code"
+                    + "&redirect_uri=" + location.origin + "\/idp\/login\/social-login\/kakao"
+                    + "&state=" + state;
+        }
+    }
+    /*]]>*/
+</script>
+
+</div>
+
+
+    <script type="text/javascript">
+        /*<![CDATA[*/
+
+        var modifyPasswdDate = new Date(1737338388 * 1000); // lastModify Passowrd Durations
+        var openerDomain = window.localStorage.getItem("opener-domain");  // cross-domain issue
+        var contentName = "login";
+        var channelId = "DenALLTV";
+        var socialService = null;
+        var socialAccessToken = null;
+        var country = "KR";
+        var windowPopup = false;
+
+        var credential = {
+            access_token: "",
+            expired: 3/24,
+            password: ""
+        }
+
+        $(document).ready(function() {
+            if (null) {
+                loadSwal("success", null, "$.goToLogin();");
+                return;
+            }
+            if (null) {
+                loadSwal("error", null, "$.goToLogin();");
+                return;
+            }
+            if (contentName === 'login' && channelId === 'Homepage') {
+                $.getContents('login-homepage');
+            } else {
+                if (contentName === 'login' && country !== '' && country !== 'KR') {
+                    $.getContents('login-international');
+                } else {
+                    $.getContents(contentName);
+                }
+            }
+        });
+
+        $.goToLogin = function() {
+            if (channelId === 'Homepage')
+                $.getContents('login-homepage');
+            else
+                $.getContents('login');
+        }
+
+        $.getContents = function(fragmentName) {
+        	$("#contents").empty();
+			// var uri = "\/idp\/login\/fragment\/" + fragmentName + "?channel=" + null;
+            var uri = "\/idp\/login\/fragment\/"
+            $.ajax({
+            	url: uri + fragmentName,
+                type: 'GET',
+                async: false,
+                success: function(data){
+                	$("#contents").append(data);
+                }
+			});
+        }
+
+        $.callBackLogin = function() {
+        	opener.location.reload();
+        	window.close();
+        }
+
+        $.postMessageLoginSuccess = function(close) {
+            parent.postMessage({
+                event: "login-success",
+                access_token: credential.access_token,
+                close: close,
+                expired: credential.expired
+            }, openerDomain);
+        }
+
+        $.postMessageClosePopup = function() {
+            parent.postMessage({
+                event: "close-popup"
+            }, openerDomain);
+        }
+
+        $.postMessageLocationHref = function(url) {
+
+            parent.postMessage({
+                event: "location-href",
+                url: url
+            }, openerDomain);
+        }
+
+        $.postMessageResizePopup = function(width, height) {
+            parent.postMessage({
+                event: "resize-window",
+                width: width,
+                height: height
+            }, openerDomain);
+        }
+
+        window.addEventListener('message', function(e) {
+	       	if(e.data.event === 'login-fail'){
+	       		if (e.data.msg == undefined || e.data.msg == '') {
+	       			$.showErrorMessage("\uC544\uC774\uB514 \uB610\uB294 \uBE44\uBC00\uBC88\uD638\uAC00 \uC77C\uCE58\uD558\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.");
+	       		} else {
+	       			$.showErrorMessage(e.data.msg);
+	       		}
+	       	}
+       	});
+
+        $.showErrorMessage = function(msg) {
+        	$("#error-message").text(msg);
+        	$("#error-message").show();
+        }
+
+        $.hideErrorMessage = function() {
+            $("#error-message").text("");
+            $("#error-message").hide();
+        }
+        /*]]>*/
+    </script>
+
+
+
+</body></html>

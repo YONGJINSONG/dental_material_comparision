@@ -1,0 +1,38 @@
+2025-07-14 12:40:23,753 - INFO - WebDriver 초기화 성공
+2025-07-14 12:40:23,754 - INFO - 검색 시작: DV몰에서 '마스크' 검색
+2025-07-14 12:40:23,754 - INFO - DV몰 검색 시작: 마스크
+2025-07-14 12:40:29,420 - INFO - 검색 URL 접근: https://www.dvmall.co.kr/search-result?query=%EB%A7%88%EC%8A%A4%ED%81%AC&page=1&searchType=0
+2025-07-14 12:40:29,424 - INFO - 현재 URL: https://www.dvmall.co.kr/search-result?query=%EB%A7%88%EC%8A%A4%ED%81%AC&page=1&searchType=0
+2025-07-14 12:40:29,503 - INFO - 페이지 소스 길이: 894992
+2025-07-14 12:40:29,507 - INFO - 상품 컨테이너 발견: 2개
+2025-07-14 12:40:29,513 - INFO - DV몰 상품 1: GSB 신흥 KF94 2D 컬러 마스크 #대형 30매 (새부리형) - 5,300원
+2025-07-14 12:40:29,519 - INFO - DV몰 상품 2: GSB 신흥 KF94 2D 컬러 마스크 #대형 30매 (새부리형) - 5,300원
+2025-07-14 12:40:29,520 - INFO - DV몰 검색 완료: 2개 결과
+2025-07-14 12:40:31,521 - INFO - 검색 시작: DV몰에서 '임플란트' 검색
+2025-07-14 12:40:31,521 - INFO - DV몰 검색 시작: 임플란트
+2025-07-14 12:40:36,721 - INFO - 검색 URL 접근: https://www.dvmall.co.kr/search-result?query=%EC%9E%84%ED%94%8C%EB%9E%80%ED%8A%B8&page=1&searchType=0
+2025-07-14 12:40:36,725 - INFO - 현재 URL: https://www.dvmall.co.kr/search-result?query=%EC%9E%84%ED%94%8C%EB%9E%80%ED%8A%B8&page=1&searchType=0
+2025-07-14 12:40:36,811 - INFO - 페이지 소스 길이: 892188
+2025-07-14 12:40:36,815 - INFO - 상품 컨테이너 발견: 2개
+2025-07-14 12:40:36,821 - INFO - DV몰 상품 1: Parkell Retrieve DC 1팩 구매시, K-Eco Tip 1팩 증정 - 84,000원
+2025-07-14 12:40:36,827 - INFO - DV몰 상품 2: Parkell Retrieve DC 1팩 구매시, K-Eco Tip 1팩 증정 - 84,000원
+2025-07-14 12:40:36,827 - INFO - DV몰 검색 완료: 2개 결과
+2025-07-14 12:40:38,829 - INFO - 검색 시작: DV몰에서 '글러브' 검색
+2025-07-14 12:40:38,829 - INFO - DV몰 검색 시작: 글러브
+2025-07-14 12:40:44,015 - INFO - 검색 URL 접근: https://www.dvmall.co.kr/search-result?query=%EA%B8%80%EB%9F%AC%EB%B8%8C&page=1&searchType=0
+2025-07-14 12:40:44,019 - INFO - 현재 URL: https://www.dvmall.co.kr/search-result?query=%EA%B8%80%EB%9F%AC%EB%B8%8C&page=1&searchType=0
+2025-07-14 12:40:44,140 - INFO - 페이지 소스 길이: 883238
+2025-07-14 12:40:44,146 - INFO - 상품 컨테이너 발견: 2개
+2025-07-14 12:40:44,157 - INFO - DV몰 상품 1: GSB Surgical Gloves PF #Beaded - 30,000원
+2025-07-14 12:40:44,169 - INFO - DV몰 상품 2: GSB Surgical Gloves PF #Beaded - 30,000원
+2025-07-14 12:40:44,169 - INFO - DV몰 검색 완료: 2개 결과
+2025-07-14 12:40:46,171 - INFO - 검색 시작: DV몰에서 '치과용 마스크' 검색
+2025-07-14 12:40:46,171 - INFO - DV몰 검색 시작: 치과용 마스크
+2025-07-14 12:40:51,377 - INFO - 검색 URL 접근: https://www.dvmall.co.kr/search-result?query=%EC%B9%98%EA%B3%BC%EC%9A%A9%20%EB%A7%88%EC%8A%A4%ED%81%AC&page=1&searchType=0
+2025-07-14 12:40:51,380 - INFO - 현재 URL: https://www.dvmall.co.kr/search-result?query=%EC%B9%98%EA%B3%BC%EC%9A%A9%20%EB%A7%88%EC%8A%A4%ED%81%AC&page=1&searchType=0
+2025-07-14 12:40:51,500 - INFO - 페이지 소스 길이: 892533
+2025-07-14 12:40:51,507 - INFO - 상품 컨테이너 발견: 2개
+2025-07-14 12:40:51,521 - INFO - DV몰 상품 1: K-File 25mm / Mani - 6,100원
+2025-07-14 12:40:51,534 - INFO - DV몰 상품 2: K-File 25mm / Mani - 6,100원
+2025-07-14 12:40:51,535 - INFO - DV몰 검색 완료: 2개 결과
+2025-07-14 12:40:55,748 - INFO - WebDriver 종료

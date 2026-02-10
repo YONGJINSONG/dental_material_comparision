@@ -1,0 +1,435 @@
+2025-07-17 12:26:22,183 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 12:26:22,183 - INFO - 덴올 로그인 시작...
+2025-07-17 12:26:31,092 - INFO - 덴올 로그인 성공
+2025-07-17 12:26:31,095 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 12:26:31,399 - INFO - denall 쿠키 테스트 성공
+2025-07-17 12:26:34,400 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 12:26:34,400 - INFO - 블루팜 로그인 시작...
+2025-07-17 12:26:46,482 - ERROR - 블루팜 로그인 중 오류: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7965ee925+77845]
+	GetHandleVerifier [0x0x7ff7965ee980+77936]
+	(No symbol) [0x0x7ff7963a9cda]
+	(No symbol) [0x0x7ff7964006aa]
+	(No symbol) [0x0x7ff79640095c]
+	(No symbol) [0x0x7ff796453d07]
+	(No symbol) [0x0x7ff79642890f]
+	(No symbol) [0x0x7ff796450b07]
+	(No symbol) [0x0x7ff7964286a3]
+	(No symbol) [0x0x7ff7963f1791]
+	(No symbol) [0x0x7ff7963f2523]
+	GetHandleVerifier [0x0x7ff7968c683d+3059501]
+	GetHandleVerifier [0x0x7ff7968c0bfd+3035885]
+	GetHandleVerifier [0x0x7ff7968e03f0+3164896]
+	GetHandleVerifier [0x0x7ff796608c2e+185118]
+	GetHandleVerifier [0x0x7ff79661053f+216111]
+	GetHandleVerifier [0x0x7ff7965f72d4+113092]
+	GetHandleVerifier [0x0x7ff7965f7489+113529]
+	GetHandleVerifier [0x0x7ff7965de288+10616]
+	BaseThreadInitThunk [0x0x7ffa25b47374+20]
+	RtlUserThreadStart [0x0x7ffa2713cc91+33]
+
+2025-07-17 12:26:46,483 - ERROR - bluepharm 로그인 실패
+2025-07-17 12:26:49,484 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 12:26:49,484 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 12:27:12,402 - ERROR - 메디컴몰 로그인 중 오류: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='submit' or @type='button']"}
+  (Session info: chrome=138.0.7204.101); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7965ee925+77845]
+	GetHandleVerifier [0x0x7ff7965ee980+77936]
+	(No symbol) [0x0x7ff7963a9cda]
+	(No symbol) [0x0x7ff7964006aa]
+	(No symbol) [0x0x7ff79640095c]
+	(No symbol) [0x0x7ff796453d07]
+	(No symbol) [0x0x7ff79642890f]
+	(No symbol) [0x0x7ff796450b07]
+	(No symbol) [0x0x7ff7964286a3]
+	(No symbol) [0x0x7ff7963f1791]
+	(No symbol) [0x0x7ff7963f2523]
+	GetHandleVerifier [0x0x7ff7968c683d+3059501]
+	GetHandleVerifier [0x0x7ff7968c0bfd+3035885]
+	GetHandleVerifier [0x0x7ff7968e03f0+3164896]
+	GetHandleVerifier [0x0x7ff796608c2e+185118]
+	GetHandleVerifier [0x0x7ff79661053f+216111]
+	GetHandleVerifier [0x0x7ff7965f72d4+113092]
+	GetHandleVerifier [0x0x7ff7965f7489+113529]
+	GetHandleVerifier [0x0x7ff7965de288+10616]
+	BaseThreadInitThunk [0x0x7ffa25b47374+20]
+	RtlUserThreadStart [0x0x7ffa2713cc91+33]
+
+2025-07-17 12:27:12,403 - ERROR - medicommall 로그인 실패
+2025-07-17 12:27:17,549 - INFO - 브라우저 종료
+2025-07-17 12:34:50,499 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 12:34:50,499 - INFO - 덴올 로그인 시작...
+2025-07-17 12:34:59,261 - INFO - 덴올 로그인 성공
+2025-07-17 12:34:59,264 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 12:34:59,565 - INFO - denall 쿠키 테스트 성공
+2025-07-17 12:35:02,567 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 12:35:02,568 - INFO - 블루팜 로그인 시작...
+2025-07-17 12:35:14,657 - ERROR - 블루팜 로그인 중 오류: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7965ee925+77845]
+	GetHandleVerifier [0x0x7ff7965ee980+77936]
+	(No symbol) [0x0x7ff7963a9cda]
+	(No symbol) [0x0x7ff7964006aa]
+	(No symbol) [0x0x7ff79640095c]
+	(No symbol) [0x0x7ff796453d07]
+	(No symbol) [0x0x7ff79642890f]
+	(No symbol) [0x0x7ff796450b07]
+	(No symbol) [0x0x7ff7964286a3]
+	(No symbol) [0x0x7ff7963f1791]
+	(No symbol) [0x0x7ff7963f2523]
+	GetHandleVerifier [0x0x7ff7968c683d+3059501]
+	GetHandleVerifier [0x0x7ff7968c0bfd+3035885]
+	GetHandleVerifier [0x0x7ff7968e03f0+3164896]
+	GetHandleVerifier [0x0x7ff796608c2e+185118]
+	GetHandleVerifier [0x0x7ff79661053f+216111]
+	GetHandleVerifier [0x0x7ff7965f72d4+113092]
+	GetHandleVerifier [0x0x7ff7965f7489+113529]
+	GetHandleVerifier [0x0x7ff7965de288+10616]
+	BaseThreadInitThunk [0x0x7ffa25b47374+20]
+	RtlUserThreadStart [0x0x7ffa2713cc91+33]
+
+2025-07-17 12:35:14,660 - INFO - 블루팜 로그인 페이지 HTML이 bluepharm_login_debug.html에 저장되었습니다.
+2025-07-17 12:35:14,661 - ERROR - bluepharm 로그인 실패
+2025-07-17 12:35:17,662 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 12:35:17,662 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 12:35:25,488 - INFO - 메디컴몰 로그인 성공
+2025-07-17 12:35:25,492 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 12:35:26,650 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 12:35:31,813 - INFO - 브라우저 종료
+2025-07-17 12:40:41,933 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 12:40:41,934 - INFO - 덴올 로그인 시작...
+2025-07-17 12:40:50,657 - INFO - 덴올 로그인 성공
+2025-07-17 12:40:50,661 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 12:40:50,965 - INFO - denall 쿠키 테스트 성공
+2025-07-17 12:40:53,967 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 12:40:53,967 - INFO - 블루팜 로그인 시작...
+2025-07-17 12:41:06,098 - ERROR - 블루팜 로그인 중 오류: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7965ee925+77845]
+	GetHandleVerifier [0x0x7ff7965ee980+77936]
+	(No symbol) [0x0x7ff7963a9cda]
+	(No symbol) [0x0x7ff7964006aa]
+	(No symbol) [0x0x7ff79640095c]
+	(No symbol) [0x0x7ff796453d07]
+	(No symbol) [0x0x7ff79642890f]
+	(No symbol) [0x0x7ff796450b07]
+	(No symbol) [0x0x7ff7964286a3]
+	(No symbol) [0x0x7ff7963f1791]
+	(No symbol) [0x0x7ff7963f2523]
+	GetHandleVerifier [0x0x7ff7968c683d+3059501]
+	GetHandleVerifier [0x0x7ff7968c0bfd+3035885]
+	GetHandleVerifier [0x0x7ff7968e03f0+3164896]
+	GetHandleVerifier [0x0x7ff796608c2e+185118]
+	GetHandleVerifier [0x0x7ff79661053f+216111]
+	GetHandleVerifier [0x0x7ff7965f72d4+113092]
+	GetHandleVerifier [0x0x7ff7965f7489+113529]
+	GetHandleVerifier [0x0x7ff7965de288+10616]
+	BaseThreadInitThunk [0x0x7ffa25b47374+20]
+	RtlUserThreadStart [0x0x7ffa2713cc91+33]
+
+2025-07-17 12:41:06,101 - ERROR - bluepharm 로그인 실패
+2025-07-17 12:41:09,101 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 12:41:09,102 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 12:41:17,066 - INFO - 메디컴몰 로그인 성공
+2025-07-17 12:41:17,071 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 12:41:18,132 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 12:41:23,291 - INFO - 브라우저 종료
+2025-07-17 12:44:11,162 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 12:44:11,162 - INFO - 덴올 로그인 시작...
+2025-07-17 12:44:19,895 - INFO - 덴올 로그인 성공
+2025-07-17 12:44:19,898 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 12:44:20,208 - INFO - denall 쿠키 테스트 성공
+2025-07-17 12:44:23,210 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 12:44:23,210 - INFO - 블루팜 로그인 시작...
+2025-07-17 12:44:31,777 - INFO - 블루팜 로그인 성공
+2025-07-17 12:44:31,781 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 12:44:32,907 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 12:44:35,908 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 12:44:35,909 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 12:44:43,851 - INFO - 메디컴몰 로그인 성공
+2025-07-17 12:44:43,855 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 12:44:44,908 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 12:44:50,093 - INFO - 브라우저 종료
+2025-07-17 12:48:40,065 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 12:48:40,068 - INFO - 덴올 로그인 시작...
+2025-07-17 12:48:48,750 - INFO - 덴올 로그인 성공
+2025-07-17 12:48:48,754 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 12:48:49,061 - INFO - denall 쿠키 테스트 성공
+2025-07-17 12:48:52,064 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 12:48:52,065 - INFO - 블루팜 로그인 시작...
+2025-07-17 12:49:00,617 - INFO - 블루팜 로그인 성공
+2025-07-17 12:49:00,621 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 12:49:01,547 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 12:49:04,549 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 12:49:04,549 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 12:49:13,029 - INFO - 메디컴몰 로그인 성공
+2025-07-17 12:49:13,033 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 12:49:14,171 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 12:49:19,336 - INFO - 브라우저 종료
+2025-07-17 13:07:53,317 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 13:07:53,317 - INFO - 덴올 로그인 시작...
+2025-07-17 13:08:02,311 - INFO - 덴올 로그인 성공
+2025-07-17 13:08:02,314 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 13:08:02,620 - INFO - denall 쿠키 테스트 성공
+2025-07-17 13:08:05,621 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 13:08:05,621 - INFO - 블루팜 로그인 시작...
+2025-07-17 13:08:16,833 - INFO - 블루팜 로그인 성공
+2025-07-17 13:08:16,837 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 13:08:17,146 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 13:08:20,147 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 13:08:20,147 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 13:08:28,148 - INFO - 메디컴몰 로그인 성공
+2025-07-17 13:08:28,153 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 13:08:29,245 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 13:08:34,419 - INFO - 브라우저 종료
+2025-07-17 13:17:00,187 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 13:17:00,187 - INFO - 덴올 로그인 시작...
+2025-07-17 13:17:09,191 - INFO - 덴올 로그인 성공
+2025-07-17 13:17:09,195 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 13:17:09,549 - INFO - denall 쿠키 테스트 성공
+2025-07-17 13:17:12,550 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 13:17:12,550 - INFO - 블루팜 로그인 시작...
+2025-07-17 13:17:20,986 - INFO - 블루팜 로그인 성공
+2025-07-17 13:17:20,990 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 13:17:22,198 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 13:17:25,200 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 13:17:25,200 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 13:17:33,118 - INFO - 메디컴몰 로그인 성공
+2025-07-17 13:17:33,123 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 13:17:34,216 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 13:17:39,368 - INFO - 브라우저 종료
+2025-07-17 13:20:18,555 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 13:20:18,556 - INFO - 덴올 로그인 시작...
+2025-07-17 13:20:27,352 - INFO - 덴올 로그인 성공
+2025-07-17 13:20:27,355 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 13:20:27,671 - INFO - denall 쿠키 테스트 성공
+2025-07-17 13:20:30,672 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 13:20:30,672 - INFO - 블루팜 로그인 시작...
+2025-07-17 13:20:41,461 - INFO - 블루팜 로그인 성공
+2025-07-17 13:20:41,466 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 13:20:41,774 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 13:20:44,775 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 13:20:44,775 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 13:20:53,535 - INFO - 메디컴몰 로그인 성공
+2025-07-17 13:20:53,540 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 13:20:54,652 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 13:20:59,811 - INFO - 브라우저 종료
+2025-07-17 13:25:13,067 - INFO - ====== WebDriver manager ======
+2025-07-17 13:25:13,898 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:25:14,231 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:25:14,545 - INFO - There is no [win64] chromedriver "138.0.7204.157" for browser google-chrome "138.0.7204" in cache
+2025-07-17 13:25:14,545 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:25:15,279 - INFO - WebDriver version 138.0.7204.157 selected
+2025-07-17 13:25:15,281 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.157/win32/chromedriver-win32.zip
+2025-07-17 13:25:15,281 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.157/win32/chromedriver-win32.zip
+2025-07-17 13:25:15,616 - INFO - Driver downloading response is 200
+2025-07-17 13:25:16,386 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:25:16,906 - INFO - Driver has been saved in cache [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157]
+2025-07-17 13:25:18,241 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 13:25:18,241 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 13:25:18,241 - INFO - 덴올 로그인 시작...
+2025-07-17 13:25:27,217 - INFO - 덴올 로그인 성공
+2025-07-17 13:25:27,221 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 13:25:27,522 - INFO - denall 쿠키 테스트 성공
+2025-07-17 13:25:30,523 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 13:25:30,524 - INFO - 블루팜 로그인 시작...
+2025-07-17 13:25:39,979 - INFO - 블루팜 로그인 성공
+2025-07-17 13:25:39,983 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 13:25:42,176 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 13:25:45,178 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 13:25:45,178 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 13:25:53,042 - INFO - 메디컴몰 로그인 성공
+2025-07-17 13:25:53,046 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 13:25:54,208 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 13:25:59,388 - INFO - 브라우저 종료
+2025-07-17 13:26:14,367 - INFO - ====== WebDriver manager ======
+2025-07-17 13:26:15,111 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:26:15,416 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:26:15,713 - INFO - Driver [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-17 13:26:16,828 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 13:26:16,828 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 13:26:16,828 - INFO - 덴올 로그인 시작...
+2025-07-17 13:26:25,789 - INFO - 덴올 로그인 성공
+2025-07-17 13:26:25,792 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 13:26:26,075 - INFO - denall 쿠키 테스트 성공
+2025-07-17 13:26:29,076 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 13:26:29,077 - INFO - 블루팜 로그인 시작...
+2025-07-17 13:26:37,707 - INFO - 블루팜 로그인 성공
+2025-07-17 13:26:37,711 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 13:26:38,968 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 13:26:41,969 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 13:26:41,969 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 13:26:49,907 - INFO - 메디컴몰 로그인 성공
+2025-07-17 13:26:49,911 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 13:26:51,069 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 13:26:56,237 - INFO - 브라우저 종료
+2025-07-17 13:34:25,435 - INFO - ====== WebDriver manager ======
+2025-07-17 13:34:26,228 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:34:26,543 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:34:26,842 - INFO - Driver [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-17 13:34:27,961 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 13:34:27,961 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 13:34:27,961 - INFO - 덴올 로그인 시작...
+2025-07-17 13:34:37,109 - INFO - 덴올 로그인 성공
+2025-07-17 13:34:37,112 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 13:34:37,640 - INFO - denall 쿠키 테스트 성공
+2025-07-17 13:34:40,642 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 13:34:40,642 - INFO - 블루팜 로그인 시작...
+2025-07-17 13:34:51,741 - INFO - 블루팜 로그인 성공
+2025-07-17 13:34:51,746 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 13:34:52,303 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 13:34:55,305 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 13:34:55,305 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 13:35:03,188 - INFO - 메디컴몰 로그인 성공
+2025-07-17 13:35:03,192 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 13:35:04,514 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 13:35:09,730 - INFO - 브라우저 종료
+2025-07-17 13:41:40,742 - INFO - ====== WebDriver manager ======
+2025-07-17 13:41:41,526 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:41:41,834 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:41:42,144 - INFO - Driver [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-17 13:41:43,253 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 13:41:43,253 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 13:41:43,253 - INFO - 덴올 로그인 시작...
+2025-07-17 13:41:52,153 - INFO - 덴올 로그인 성공
+2025-07-17 13:41:52,156 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 13:41:52,452 - INFO - denall 쿠키 테스트 성공
+2025-07-17 13:41:55,454 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 13:41:55,454 - INFO - 블루팜 로그인 시작...
+2025-07-17 13:42:06,818 - INFO - 블루팜 로그인 성공
+2025-07-17 13:42:06,822 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 13:42:07,142 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 13:42:10,144 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 13:42:10,144 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 13:42:18,040 - INFO - 메디컴몰 로그인 성공
+2025-07-17 13:42:18,045 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 13:42:19,221 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 13:42:24,386 - INFO - 브라우저 종료
+2025-07-17 13:50:51,278 - INFO - ====== WebDriver manager ======
+2025-07-17 13:50:52,108 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:50:52,413 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 13:50:52,712 - INFO - Driver [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-17 13:50:53,776 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 13:50:53,776 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 13:50:53,776 - INFO - 덴올 로그인 시작...
+2025-07-17 13:51:02,530 - INFO - 덴올 로그인 성공
+2025-07-17 13:51:02,533 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 13:51:02,827 - INFO - denall 쿠키 테스트 성공
+2025-07-17 13:51:05,829 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 13:51:05,829 - INFO - 블루팜 로그인 시작...
+2025-07-17 13:51:15,023 - INFO - 블루팜 로그인 성공
+2025-07-17 13:51:15,028 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 13:51:16,251 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 13:51:19,252 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 13:51:19,253 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 13:51:27,190 - INFO - 메디컴몰 로그인 성공
+2025-07-17 13:51:27,195 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 13:51:28,290 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 13:51:33,473 - INFO - 브라우저 종료
+2025-07-17 14:01:56,559 - INFO - ====== WebDriver manager ======
+2025-07-17 14:01:57,341 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 14:01:57,650 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 14:01:57,959 - INFO - Driver [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-17 14:01:59,053 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 14:01:59,053 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 14:01:59,053 - INFO - 덴올 로그인 시작...
+2025-07-17 14:02:07,938 - INFO - 덴올 로그인 성공
+2025-07-17 14:02:07,942 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 14:02:08,281 - INFO - denall 쿠키 테스트 성공
+2025-07-17 14:02:11,282 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 14:02:11,282 - INFO - 블루팜 로그인 시작...
+2025-07-17 14:02:19,801 - INFO - 블루팜 로그인 성공
+2025-07-17 14:02:19,812 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 14:02:21,093 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 14:02:24,094 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 14:02:24,094 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 14:02:32,169 - INFO - 메디컴몰 로그인 성공
+2025-07-17 14:02:32,174 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 14:02:33,247 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 14:02:38,399 - INFO - 브라우저 종료
+2025-07-17 14:29:07,032 - INFO - ====== WebDriver manager ======
+2025-07-17 14:29:07,935 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 14:29:08,245 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 14:29:08,547 - INFO - Driver [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-17 14:29:09,676 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 14:29:09,676 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 14:29:09,676 - INFO - 덴올 로그인 시작...
+2025-07-17 14:29:18,526 - INFO - 덴올 로그인 성공
+2025-07-17 14:29:18,529 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 14:29:18,824 - INFO - denall 쿠키 테스트 성공
+2025-07-17 14:29:21,825 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 14:29:21,825 - INFO - 블루팜 로그인 시작...
+2025-07-17 14:29:33,143 - INFO - 블루팜 로그인 성공
+2025-07-17 14:29:33,148 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 14:29:33,473 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 14:29:36,474 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 14:29:36,474 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 14:29:44,516 - INFO - 메디컴몰 로그인 성공
+2025-07-17 14:29:44,520 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 14:29:45,555 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 14:29:50,726 - INFO - 브라우저 종료
+2025-07-17 17:43:52,760 - INFO - ====== WebDriver manager ======
+2025-07-17 17:43:53,538 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 17:43:53,853 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 17:43:54,157 - INFO - Driver [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-17 17:43:55,299 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 17:43:55,299 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 17:43:55,299 - INFO - 덴올 로그인 시작...
+2025-07-17 17:44:04,587 - INFO - 덴올 로그인 성공
+2025-07-17 17:44:04,591 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 17:44:05,202 - INFO - denall 쿠키 테스트 성공
+2025-07-17 17:44:08,203 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 17:44:08,203 - INFO - 블루팜 로그인 시작...
+2025-07-17 17:44:16,698 - INFO - 블루팜 로그인 성공
+2025-07-17 17:44:16,704 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 17:44:17,409 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 17:44:20,411 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 17:44:20,411 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 17:44:28,263 - INFO - 메디컴몰 로그인 성공
+2025-07-17 17:44:28,267 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 17:44:29,600 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 17:44:34,827 - INFO - 브라우저 종료
+2025-07-17 17:53:04,585 - INFO - ====== WebDriver manager ======
+2025-07-17 17:53:05,571 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 17:53:05,904 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 17:53:06,250 - INFO - Driver [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-17 17:53:10,508 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 17:53:10,508 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 17:53:10,508 - INFO - 덴올 로그인 시작...
+2025-07-17 17:53:19,529 - INFO - 덴올 로그인 성공
+2025-07-17 17:53:19,532 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 17:53:20,074 - INFO - denall 쿠키 테스트 성공
+2025-07-17 17:53:23,076 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 17:53:23,076 - INFO - 블루팜 로그인 시작...
+2025-07-17 17:53:31,618 - INFO - 블루팜 로그인 성공
+2025-07-17 17:53:31,625 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 17:53:32,985 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 17:53:35,988 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 17:53:35,988 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 17:53:43,846 - INFO - 메디컴몰 로그인 성공
+2025-07-17 17:53:43,850 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 17:53:45,121 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 17:53:50,373 - INFO - 브라우저 종료
+2025-07-17 18:05:18,795 - INFO - ====== WebDriver manager ======
+2025-07-17 18:05:19,655 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 18:05:19,963 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-17 18:05:20,267 - INFO - Driver [C:\Users\SONG\.wdm\drivers\chromedriver\win64\138.0.7204.157\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-17 18:05:21,359 - INFO - Chrome 드라이버 설정 완료
+2025-07-17 18:05:21,359 - INFO - === DENALL 로그인 시작 ===
+2025-07-17 18:05:21,359 - INFO - 덴올 로그인 시작...
+2025-07-17 18:05:30,106 - INFO - 덴올 로그인 성공
+2025-07-17 18:05:30,110 - INFO - denall 쿠키 추출 완료: 2개
+2025-07-17 18:05:30,431 - INFO - denall 쿠키 테스트 성공
+2025-07-17 18:05:33,432 - INFO - === BLUEPHARM 로그인 시작 ===
+2025-07-17 18:05:33,432 - INFO - 블루팜 로그인 시작...
+2025-07-17 18:05:41,913 - INFO - 블루팜 로그인 성공
+2025-07-17 18:05:41,918 - INFO - bluepharm 쿠키 추출 완료: 27개
+2025-07-17 18:05:42,991 - INFO - bluepharm 쿠키 테스트 성공
+2025-07-17 18:05:45,994 - INFO - === MEDICOMMALL 로그인 시작 ===
+2025-07-17 18:05:45,994 - INFO - 메디컴몰 로그인 시작...
+2025-07-17 18:05:53,966 - INFO - 메디컴몰 로그인 성공
+2025-07-17 18:05:53,971 - INFO - medicommall 쿠키 추출 완료: 14개
+2025-07-17 18:05:55,278 - INFO - medicommall 쿠키 테스트 성공
+2025-07-17 18:06:00,489 - INFO - 브라우저 종료

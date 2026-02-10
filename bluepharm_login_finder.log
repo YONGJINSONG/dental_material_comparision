@@ -1,0 +1,109 @@
+2025-07-12 11:26:25,689 - INFO - 블루팜코리아 로그인 페이지 찾기 시작
+2025-07-12 11:26:26,922 - INFO - === 메인 페이지에서 로그인 버튼 찾기 ===
+2025-07-12 11:26:26,923 - INFO - 블루팜코리아 메인 페이지 접근...
+2025-07-12 11:26:33,464 - INFO - 페이지 제목: 전문의약품 인공지능형 온라인스토어 블루팜코리아
+2025-07-12 11:26:33,464 - INFO - 현재 URL: https://bluepharmkorea.co.kr/
+2025-07-12 11:26:33,472 - INFO - 전체 링크 수: 69
+2025-07-12 11:26:34,362 - INFO - 전체 버튼 수: 11
+2025-07-12 11:26:34,485 - INFO - 로그인 관련 요소 수: 11
+2025-07-12 11:26:34,485 - INFO - 로그인 요소 1:
+2025-07-12 11:26:34,486 - INFO -   - type: link
+2025-07-12 11:26:34,486 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.find.form
+2025-07-12 11:26:34,486 - INFO -   - text: 아이디/비밀번호 찾기
+2025-07-12 11:26:34,486 - INFO -   - class: 
+2025-07-12 11:26:34,486 - INFO -   - id: 
+2025-07-12 11:26:34,487 - INFO -   - displayed: True
+2025-07-12 11:26:34,487 - INFO - 
+2025-07-12 11:26:34,487 - INFO - 로그인 요소 2:
+2025-07-12 11:26:34,487 - INFO -   - type: link
+2025-07-12 11:26:34,487 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.join.agree.renew&join_type=business
+2025-07-12 11:26:34,487 - INFO -   - text: 
+2025-07-12 11:26:34,487 - INFO -   - class: 
+2025-07-12 11:26:34,487 - INFO -   - id: 
+2025-07-12 11:26:34,487 - INFO -   - displayed: False
+2025-07-12 11:26:34,487 - INFO - 
+2025-07-12 11:26:34,487 - INFO - 로그인 요소 3:
+2025-07-12 11:26:34,488 - INFO -   - type: link
+2025-07-12 11:26:34,488 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.join.agree.renew&join_type=business
+2025-07-12 11:26:34,488 - INFO -   - text: 
+2025-07-12 11:26:34,488 - INFO -   - class: 
+2025-07-12 11:26:34,488 - INFO -   - id: 
+2025-07-12 11:26:34,488 - INFO -   - displayed: False
+2025-07-12 11:26:34,488 - INFO - 
+2025-07-12 11:26:34,488 - INFO - 로그인 요소 4:
+2025-07-12 11:26:34,489 - INFO -   - type: link
+2025-07-12 11:26:34,489 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.join.agree.renew&join_type=individual
+2025-07-12 11:26:34,489 - INFO -   - text: 
+2025-07-12 11:26:34,489 - INFO -   - class: 
+2025-07-12 11:26:34,489 - INFO -   - id: 
+2025-07-12 11:26:34,489 - INFO -   - displayed: False
+2025-07-12 11:26:34,489 - INFO - 
+2025-07-12 11:26:34,489 - INFO - 로그인 요소 5:
+2025-07-12 11:26:34,489 - INFO -   - type: link
+2025-07-12 11:26:34,489 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.join.agree&join_type=business
+2025-07-12 11:26:34,490 - INFO -   - text: 
+2025-07-12 11:26:34,490 - INFO -   - class: 
+2025-07-12 11:26:34,490 - INFO -   - id: 
+2025-07-12 11:26:34,490 - INFO -   - displayed: False
+2025-07-12 11:26:34,490 - INFO - 
+2025-07-12 11:26:34,490 - INFO - 로그인 요소 6:
+2025-07-12 11:26:34,490 - INFO -   - type: link
+2025-07-12 11:26:34,490 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.join.agree&join_type=individual
+2025-07-12 11:26:34,490 - INFO -   - text: 
+2025-07-12 11:26:34,490 - INFO -   - class: 
+2025-07-12 11:26:34,490 - INFO -   - id: 
+2025-07-12 11:26:34,491 - INFO -   - displayed: False
+2025-07-12 11:26:34,491 - INFO - 
+2025-07-12 11:26:34,491 - INFO - 로그인 요소 7:
+2025-07-12 11:26:34,491 - INFO -   - type: link
+2025-07-12 11:26:34,491 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.join.agree&join_type=business
+2025-07-12 11:26:34,491 - INFO -   - text: 
+2025-07-12 11:26:34,491 - INFO -   - class: 
+2025-07-12 11:26:34,491 - INFO -   - id: 
+2025-07-12 11:26:34,491 - INFO -   - displayed: False
+2025-07-12 11:26:34,492 - INFO - 
+2025-07-12 11:26:34,492 - INFO - 로그인 요소 8:
+2025-07-12 11:26:34,492 - INFO -   - type: link
+2025-07-12 11:26:34,492 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.join.agree&join_type=individual
+2025-07-12 11:26:34,492 - INFO -   - text: 
+2025-07-12 11:26:34,492 - INFO -   - class: 
+2025-07-12 11:26:34,492 - INFO -   - id: 
+2025-07-12 11:26:34,492 - INFO -   - displayed: False
+2025-07-12 11:26:34,492 - INFO - 
+2025-07-12 11:26:34,492 - INFO - 로그인 요소 9:
+2025-07-12 11:26:34,493 - INFO -   - type: link
+2025-07-12 11:26:34,493 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.join.agree.renew&join_type=individual
+2025-07-12 11:26:34,493 - INFO -   - text: 
+2025-07-12 11:26:34,493 - INFO -   - class: 
+2025-07-12 11:26:34,493 - INFO -   - id: 
+2025-07-12 11:26:34,493 - INFO -   - displayed: False
+2025-07-12 11:26:34,493 - INFO - 
+2025-07-12 11:26:34,493 - INFO - 로그인 요소 10:
+2025-07-12 11:26:34,493 - INFO -   - type: link
+2025-07-12 11:26:34,493 - INFO -   - href: https://bluepharmkorea.co.kr/?pn=member.join.agree.renew&join_type=business
+2025-07-12 11:26:34,494 - INFO -   - text: 
+2025-07-12 11:26:34,494 - INFO -   - class: 
+2025-07-12 11:26:34,494 - INFO -   - id: 
+2025-07-12 11:26:34,494 - INFO -   - displayed: False
+2025-07-12 11:26:34,494 - INFO - 
+2025-07-12 11:26:34,494 - INFO - 로그인 요소 11:
+2025-07-12 11:26:34,494 - INFO -   - type: button
+2025-07-12 11:26:34,494 - INFO -   - text: 로그인
+2025-07-12 11:26:34,494 - INFO -   - onclick: 
+2025-07-12 11:26:34,494 - INFO -   - class: 
+2025-07-12 11:26:34,495 - INFO -   - id: 
+2025-07-12 11:26:34,495 - INFO -   - displayed: True
+2025-07-12 11:26:34,495 - INFO - 
+2025-07-12 11:26:34,495 - INFO - 
+2025-07-12 11:26:34,495 - INFO - === 로그인 페이지 접근 테스트 ===
+2025-07-12 11:26:34,495 - INFO - 첫 번째 로그인 요소 테스트: link
+2025-07-12 11:26:34,495 - INFO - 링크 클릭: https://bluepharmkorea.co.kr/?pn=member.find.form
+2025-07-12 11:26:40,437 - INFO - 클릭 후 페이지 제목: 아이디/비밀번호 찾기 - 블루팜코리아
+2025-07-12 11:26:40,437 - INFO - 클릭 후 현재 URL: https://bluepharmkorea.co.kr/?pn=member.find.form
+2025-07-12 11:26:40,446 - INFO - 로그인 관련 input 요소 수: 23
+2025-07-12 11:26:40,446 - INFO - ✅ 로그인 폼 발견!
+2025-07-12 11:26:40,459 - INFO -   input 1: type='text', name='name', id='mdg_auth_name', placeholder='이름을 입력해주세요'
+2025-07-12 11:26:40,468 - INFO -   input 2: type='text', name='license_no', id='mdg_auth_lno', placeholder='- 없이 입력해주세요'
+2025-07-12 11:26:40,476 - INFO -   input 3: type='text', name='tel', id='mdg_auth_tel', placeholder='- 없이 입력해주세요'
+2025-07-12 11:26:40,476 - INFO - 🎉 로그인 페이지 찾기 성공!
+2025-07-12 11:26:42,612 - INFO - 분석 완료
